@@ -226,7 +226,7 @@ For a more complex app, you can divide the UI into multiple pages for better org
 
 ## Optional: inspect your first interface {#inspect-your-first-interface}
 
-Open craftforJ over the running app. Use the [component picker](/docs/craftforj/inspector#selecting-a-component) to select the button, then find it in the component tree. In its editable properties, change its text and check that the running button shows the new value.
+Open [craftforJ](/docs/craftforj) over the running app. Use the [component picker](/docs/craftforj/inspector#selecting-a-component) to select the button, then find it in the component tree. In its editable properties, change its text and check that the running button shows the new value.
 
 This property edit is a live preview. Revert it when you're finished, or [review and apply it to source](/docs/craftforj/source-changes#reviewing-and-applying) if you want to keep it. After applying, rebuild and restart the app if your reload setup doesn't do so automatically, and verify the text again.
 

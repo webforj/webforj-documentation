@@ -497,9 +497,9 @@ public class MainView extends Composite<FlexLayout> {
 
 ## Optional: review the app shell with craftforJ {#review-the-app-shell-with-craftforj}
 
-With the completed app running, open craftforJ and select the header and side menu. Follow their parents in the component tree to see how `AppLayout` contains the routed views. Inspect editable layout properties and preview a small spacing adjustment where supported.
+With the completed app running, open [craftforJ](/docs/craftforj) and select the header and side menu. Follow their parents in the component tree to see how `AppLayout` contains the routed views. Inspect editable layout properties and preview a small spacing adjustment where supported.
 
-In the [Theme tab](/docs/craftforj/theme#adjusting-a-theme), try a palette or typography adjustment and check its effect on the table, customer form, and about page. Property edits use the [source change review](/docs/craftforj/source-changes); theme previews are saved separately to your stylesheet through [Saving a theme](/docs/craftforj/theme#saving-a-theme). Review the resulting project diff before keeping either kind of change.
+In the [Theme tab](/docs/craftforj/theme#adjusting-a-theme), try a palette or typography adjustment and check its effect on the table, customer form, and about page. Property edits use the [source change review](/docs/craftforj/source-changes); theme previews are saved separately to your stylesheet as described in [Saving a theme](/docs/craftforj/theme#saving-a-theme). Review the resulting project diff before keeping either kind of change.
 
 For a final source review, ask Claude Code:
 
