@@ -34,7 +34,7 @@ Running the app automatically opens a new browser at `http://localhost:8080`.
 Previously, your app had a single function: displaying a table of existing customer data.
 In this step, your app will also be able to modify the customer data by adding new customers.
 Separating the UIs for display and modification is beneficial for long-term maintenance and testing, so you'll add this feature as a separate page.
-You’ll make your app [routable](/docs/routing/overview) so webforJ can access and load the two UIs individually.
+You'll make your app [routable](/docs/routing/overview) so webforJ can access and load the two UIs individually.
 
 A routable app renders the UI based on the URL. Annotating the class that extends the `App` class with [`@Routify`](https://javadoc.io/doc/com.webforj/webforj-foundation/latest/com/webforj/annotation/Routify.html) enables routing, and the `packages` element tells webforJ which packages contain UI components.
 
@@ -110,7 +110,7 @@ public class FormView {
 ```
 
 :::tip Default behavior
-If you don’t explicitly assign a value for the `@Route` annotation, the URL segment is the class name converted to lowercase, with the `View` suffix removed.
+If you don't explicitly assign a value for the `@Route` annotation, the URL segment is the class name converted to lowercase, with the `View` suffix removed.
 
 - `MainView` would map to `/main`
 - `FormView` would map to `/form`
@@ -265,7 +265,7 @@ The views get access through the Spring service created in [Working with Data](/
 
 ## Creating `MainView` {#creating-mainview}
 
-After making your app routable, giving the views `Composite` component wrappers, and including the `CustomerService`, you’re ready to build the UIs unique to each view. As mentioned previously, `MainView` contains the UI components initially in `Application`. This class also needs a way to navigate to `FormView`.
+After making your app routable, giving the views `Composite` component wrappers, and including the `CustomerService`, you're ready to build the UIs unique to each view. As mentioned previously, `MainView` contains the UI components initially in `Application`. This class also needs a way to navigate to `FormView`.
 
 ### Grouping the `Table` methods {#grouping-the-table-methods}
 
@@ -397,7 +397,7 @@ Naming the components the same as the properties they're representing for the `C
 
 ### Adding a `ChoiceBox` component {#adding-a-choicebox-component}
 
-Using a `TextField` for the `country` property wouldn’t be ideal, because the property can only be one of five enum values: `UNKNOWN`, `GERMANY`, `ENGLAND`, `ITALY`, and `USA`.
+Using a `TextField` for the `country` property wouldn't be ideal, because the property can only be one of five enum values: `UNKNOWN`, `GERMANY`, `ENGLAND`, `ITALY`, and `USA`.
 
 A better component for selecting from a predefined list of options is the [`ChoiceBox`](/docs/components/lists/choicebox).
 
@@ -494,7 +494,7 @@ private void navigateToMain(){
 
 **Cancel button**
 
-Discarding the changes on the form doesn’t require any additional code for the event beyond returning to `MainView`. However, since canceling isn't a primary action, setting the theme of the button to an outline gives the submit button more prominence.
+Discarding the changes on the form doesn't require any additional code for the event beyond returning to `MainView`. However, since canceling isn't a primary action, setting the theme of the button to an outline gives the submit button more prominence.
 The [Themes](/docs/components/button#themes) section of the `Button` component page lists all available themes.
 
 
@@ -673,4 +673,4 @@ The complete test also opens the form directly, enters an unsaved name, and clic
 
 ## Next step {#next-step}
 
-Since users can now add customers, your app should be able to edit existing customers using the same form. In the next step, [Observers and Route Parameters](/docs/introduction/tutorial/observers-and-route-parameters), you’ll allow the customer `id` to be an initial parameter for `FormView`, so it can fill in the form with that customer's data and allow users to change the properties.
+Since users can now add customers, your app should be able to edit existing customers using the same form. In the next step, [Observers and Route Parameters](/docs/introduction/tutorial/observers-and-route-parameters), you'll allow the customer `id` to be an initial parameter for `FormView`, so it can fill in the form with that customer's data and allow users to change the properties.

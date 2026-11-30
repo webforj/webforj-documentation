@@ -4,7 +4,7 @@ sidebar_position: 3
 description: Step 2 - Use Spring to work with data.
 ---
 
-In this step, you’ll learn how to create a data model using Spring and display that data visually.
+In this step, you'll learn how to create a data model using Spring and display that data visually.
 By the end of this step, the app created in the previous step, [Creating a Basic App](/docs/introduction/tutorial/creating-a-basic-app), will have a table that displays data about customers. Following along will teach you about:
 
 - Spring annotations
@@ -35,7 +35,7 @@ Running the app automatically opens a new browser at `http://localhost:8080`.
 ## Dependencies and configurations {#dependencies-and-configurations}
 
 This tutorial uses [H2 database](https://www.h2database.com/html/main.html) and in a future step, the Jakarta Persistence API (JPA) through
-[Spring Data JPA](https://docs.spring.io/spring-data/jpa/reference/index.html). This requires you to add dependencies to `pom.xml` and update `application.properties`. This will be the last time you’ll need to modify these two files for the rest of the tutorial.
+[Spring Data JPA](https://docs.spring.io/spring-data/jpa/reference/index.html). This requires you to add dependencies to `pom.xml` and update `application.properties`. This will be the last time you'll need to modify these two files for the rest of the tutorial.
 
 In your POM, add the following dependencies:
 
@@ -70,7 +70,7 @@ This tutorial uses an in-memory database and the default credentials for accessi
 
 ## Spring beans {#spring-beans}
 
-One key part of using the Spring framework is understanding what beans are. Beans are objects with defined Spring annotations that make it easier for Spring to configure them by knowing the class's intended purpose. Go to Spring’s [Bean Overview](https://docs.spring.io/spring-framework/reference/core/beans/definition.html) documentation to learn more.
+One key part of using the Spring framework is understanding what beans are. Beans are objects with defined Spring annotations that make it easier for Spring to configure them by knowing the class's intended purpose. Go to Spring's [Bean Overview](https://docs.spring.io/spring-framework/reference/core/beans/definition.html) documentation to learn more.
 
 ## Creating a data model {#creating-a-data-model}
 
@@ -172,15 +172,15 @@ With the `Customer` data model in place, you can now start adding business logic
 
 ## Managing data {#managing-data}
 
-After creating a data model, you’ll create a repository and a service to manage the customer data. Making these types of classes in your app lets you include operations such as adding, deleting, and updating customer records.
+After creating a data model, you'll create a repository and a service to manage the customer data. Making these types of classes in your app lets you include operations such as adding, deleting, and updating customer records.
 
 ### Creating a repository {#creating-a-repository}
 
-Creating a repository makes the entities' data accessible, so your app can contain multiple customers. The goal of this tutorial is to make the data editable, sortable, and validatable. You determine a repository’s capabilities by the Spring Data repository you use.
+Creating a repository makes the entities' data accessible, so your app can contain multiple customers. The goal of this tutorial is to make the data editable, sortable, and validatable. You determine a repository's capabilities by the Spring Data repository you use.
 
-In a future step, [Validating and Binding Data](/docs/introduction/tutorial/validating-and-binding-data), you’ll require access to Spring Data JPA to validate customer properties. Therefore, the appropriate repository to use is the `JpaRepository`.
+In a future step, [Validating and Binding Data](/docs/introduction/tutorial/validating-and-binding-data), you'll require access to Spring Data JPA to validate customer properties. Therefore, the appropriate repository to use is the `JpaRepository`.
 
-In `src/main/java/com/webforj/tutorial/repository`, create a repository interface that has the Spring `@Repository` annotation and extends `JpaRepository`. You’ll need to specify what type of entities are in this repository, and what type of object the `id` is. For good measure, also extend `JpaSpecificationExecutor`. This addition allows you to implement advanced filtering options later, if needed.
+In `src/main/java/com/webforj/tutorial/repository`, create a repository interface that has the Spring `@Repository` annotation and extends `JpaRepository`. You'll need to specify what type of entities are in this repository, and what type of object the `id` is. For good measure, also extend `JpaSpecificationExecutor`. This addition allows you to implement advanced filtering options later, if needed.
 
 ```java title="CustomerRepository.java"
 @Repository
@@ -194,7 +194,7 @@ The `CustomerRepository` you just created won't have declared methods. The metho
 
 :::info Spring documentation links
 
-Here are four links to Spring’s documentation that will help you better understand Spring repositories:
+Here are four links to Spring's documentation that will help you better understand Spring repositories:
 
 - [Working with Spring Data Repositories](https://docs.spring.io/spring-data/commons/reference/repositories.html)
 - [Spring Data JPA Overview](https://docs.spring.io/spring-data/jpa/reference/index.html)
@@ -206,13 +206,13 @@ Here are four links to Spring’s documentation that will help you better unders
 
 In `src/main/java/com/webforj/tutorial/service`, create a `CustomerService` class. This service will contain methods to create, update, delete, and query customers by using `CustomerRepository`.
 
-Additionally, this service needs a mechanism to connect Spring Data repositories to webforJ's UI components. Using the `SpringDataRepository` webforJ class lets you create this bridge. It simplifies data binding and CRUD operations by allowing your webforJ tables and forms to work freely with your Spring-managed data layer. See more information about webforJ’s Spring integration in the [Spring Data JPA](/docs/integrations/spring/spring-data-jpa) article.
+Additionally, this service needs a mechanism to connect Spring Data repositories to webforJ's UI components. Using the `SpringDataRepository` webforJ class lets you create this bridge. It simplifies data binding and CRUD operations by allowing your webforJ tables and forms to work freely with your Spring-managed data layer. See more information about webforJ's Spring integration in the [Spring Data JPA](/docs/integrations/spring/spring-data-jpa) article.
 
 For this service class you'll use two Spring annotations:
 
 - **`@Service`** - This marks a class as a service component in Spring, making it automatically detected and managed as a bean for business logic or reusable operations.
 
-- **`@Transactional`** - This annotation tells Spring to run the method or class within a database transaction, so all operations inside are committed or rolled back together. More detail is available in Spring’s documentation, [Using @Transactional](https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html#page-title).
+- **`@Transactional`** - This annotation tells Spring to run the method or class within a database transaction, so all operations inside are committed or rolled back together. More detail is available in Spring's documentation, [Using @Transactional](https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html#page-title).
 
 
 ```java title="CustomerService.java"
@@ -383,7 +383,7 @@ public class DataInitializer implements CommandLineRunner {
 
 The final part of this step is to use the [`Table`](/docs/components/table/overview) component and connect it to the Spring data.
 
-An instance of a webforJ `Table` needs to have a data type to work, that’s the entity class made earlier in this step:
+An instance of a webforJ `Table` needs to have a data type to work, that's the entity class made earlier in this step:
 
 ```java
 Table<Customer> table = new Table<>();
@@ -406,7 +406,7 @@ table.setRepository(customerService.getRepositoryAdapter());
 
 ### Table sizing {#table-sizing}
 
-For the table, you can use `setSize()` to set its size in pixels or other [CSS units](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Values_and_units). By setting a maximum width relative to the screen’s width, you help your app be  more adaptive to smaller screens.
+For the table, you can use `setSize()` to set its size in pixels or other [CSS units](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Values_and_units). By setting a maximum width relative to the screen's width, you help your app be  more adaptive to smaller screens.
 
 For the columns, you can set the widths individually, or use one of the `Table` methods like `setColumnsToAutoFit()` to let webforJ handle the widths for you:
 

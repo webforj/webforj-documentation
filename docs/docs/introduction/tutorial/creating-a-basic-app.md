@@ -4,7 +4,7 @@ sidebar_position: 2
 description: Step 1 - Add components to an app.
 ---
 
-In [Project Setup](/docs/introduction/tutorial/project-setup), you generated a webforJ project. Now it’s time to create the main class for the project and add an interactive interface using webforJ components. In this step, you’ll learn about:
+In [Project Setup](/docs/introduction/tutorial/project-setup), you generated a webforJ project. Now it's time to create the main class for the project and add an interactive interface using webforJ components. In this step, you'll learn about:
 
 - The entry point for apps using webforJ and Spring Boot
 - webforJ and HTML element components
@@ -80,11 +80,11 @@ The [`@SpringBootApplication`](https://docs.spring.io/spring-boot/api/java/org/s
 
 - **`@AppTheme`** manages the app's visual theme. If set to `system`, the app automatically adopts the user's preferred theme: `light`, `dark`, or `dark-pure`. For information on creating custom themes or overriding the default themes, refer to the [Themes](/docs/styling/themes) article.
 
-- **`@AppProfile`** helps configure how the app presents to the user as an [installable app](/docs/configuration/installable-apps). At minimum, this annotation needs a `name` for the app’s full name and a `shortName` for use when space is limited. The `shortName` shouldn't exceed 12 characters.
+- **`@AppProfile`** helps configure how the app presents to the user as an [installable app](/docs/configuration/installable-apps). At minimum, this annotation needs a `name` for the app's full name and a `shortName` for use when space is limited. The `shortName` shouldn't exceed 12 characters.
 
 ## Creating a user interface {#creating-a-ui}
 
-To create your UI, you’ll need to add [HTML element components](/docs/components/html-elements) and [webforJ components](/docs/components/overview). For now, you only have a single-page app, so you'll add components directly to the `Application` class.
+To create your UI, you'll need to add [HTML element components](/docs/components/html-elements) and [webforJ components](/docs/components/overview). For now, you only have a single-page app, so you'll add components directly to the `Application` class.
 To do this, override the `App.run()` method and create a `Frame` to add components to.
 
 ```java
@@ -181,7 +181,7 @@ The tutorial project's Maven configuration runs the webforJ frontend watcher whe
 
 ### Adding CSS classes to components {#adding-css-classes-to-components}
 
-You can dynamically add or remove class names to components using the `addClassName()` and `removeClassName()` methods. For this tutorial, there’s only one CSS class used:
+You can dynamically add or remove class names to components using the `addClassName()` and `removeClassName()` methods. For this tutorial, there's only one CSS class used:
 
 ```java
 mainFrame.addClassName("card");

@@ -4,7 +4,7 @@ sidebar_position: 5
 description: Step 4 - Use route parameters to control what content loads.
 ---
 
-The app from [Routing and Composites](/docs/introduction/tutorial/routing-and-composites) can only add new customers to the database. Using the following concepts, you’ll give users the ability to also edit the data of existing customers:
+The app from [Routing and Composites](/docs/introduction/tutorial/routing-and-composites) can only add new customers to the database. Using the following concepts, you'll give users the ability to also edit the data of existing customers:
 
 - Route patterns
 - Passing parameter values through a URL
@@ -35,7 +35,7 @@ Running the app automatically opens a new browser at `http://localhost:8080`.
 
 To use `FormView` to edit existing customers, you will need a way to tell it which customer to edit.
 You can do this by providing an initial parameter to `FormView` representing the customer ID.
-In [Working with Data](/docs/introduction/tutorial/working-with-data), you created a `Customer` entity that assigns a numeric `Long` value as a unique `id` to customers when they’re added to the database.
+In [Working with Data](/docs/introduction/tutorial/working-with-data), you created a `Customer` entity that assigns a numeric `Long` value as a unique `id` to customers when they're added to the database.
 
 ```java
  @Id
@@ -43,19 +43,19 @@ In [Working with Data](/docs/introduction/tutorial/working-with-data), you creat
   private Long id;
 ```
 
-In this step, you’ll make changes to `FormView` so it uses an `id` as an initial parameter before anything loads. Then, you’ll have `FormView` evaluate the `id` to determine whether the form is for adding a new customer or updating an existing one. Finally, you'll modify `MainView` so it sends an `id` value when navigating to `FormView`.
+In this step, you'll make changes to `FormView` so it uses an `id` as an initial parameter before anything loads. Then, you'll have `FormView` evaluate the `id` to determine whether the form is for adding a new customer or updating an existing one. Finally, you'll modify `MainView` so it sends an `id` value when navigating to `FormView`.
 
 ## Adding a route pattern to `FormView` {#adding-a-route-pattern}
 
 In the previous step, setting the route in `FormView` to `@Route(customer)` maps the class locally to `http://localhost:8080/customer`. Adding a route pattern lets you add an `id` as an initial parameter to `FormView`.
 
-A [Route Pattern](/docs/routing/route-patterns) lets you add a parameter in the URL, make it optional, and set constraints on valid patterns. Using the `@Route` annotation, here’s what makes `id` an optional route parameter for `FormView`:
+A [Route Pattern](/docs/routing/route-patterns) lets you add a parameter in the URL, make it optional, and set constraints on valid patterns. Using the `@Route` annotation, here's what makes `id` an optional route parameter for `FormView`:
 
 - **`/:id`** gives the route a named parameter of `id`, so going to `http://localhost:8080/customer/6` loads `FormView` with an `id` parameter of `6`.
 
-- **`?`** makes the `id` parameter optional. By default, parameters are required, but making the `id` optional lets you use `FormView` for adding new customers that don’t have an `id` yet.
+- **`?`** makes the `id` parameter optional. By default, parameters are required, but making the `id` optional lets you use `FormView` for adding new customers that don't have an `id` yet.
 
-- **`<[0-9]+>`** constrains `id` to be a positive number. In angle brackets, `<>`, you can add a constraint as a regular expression to the parameter. If the `id` doesn’t match the constraint, e.g., `http://localhost:8080/customer/john-smith`, it sends the user to a 404 page.
+- **`<[0-9]+>`** constrains `id` to be a positive number. In angle brackets, `<>`, you can add a constraint as a regular expression to the parameter. If the `id` doesn't match the constraint, e.g., `http://localhost:8080/customer/john-smith`, it sends the user to a 404 page.
 
 To add the optional route parameter to `FormView`, change the `@Route` annotation to this:
 
@@ -74,7 +74,7 @@ However, `FormView` can still load when a user manually enters a URL for a non-e
 Lifecycle observers allow components to react to lifecycle events at specific stages. The [Lifecycle Observers](/docs/routing/navigation-lifecycle/observers) article lists available observers, but this step only uses the `WillEnterObserver`.
 
 The `WillEnterObserver` timing occurs before the component's routing finishes.
-Using this observer allows you to evaluate the incoming `id`. If the `id` doesn’t match an existing customer, you can redirect the user back to `MainView` to find a valid customer to edit.
+Using this observer allows you to evaluate the incoming `id`. If the `id` doesn't match an existing customer, you can redirect the user back to `MainView` to find a valid customer to edit.
 
 Before discussing the code for the `WillEnterObserver`, the following flowchart lays out what should be the possible outcomes when routing to `FormView`:
 
@@ -101,7 +101,7 @@ The `WillEnterObserver` observer has the `onWillEnter()` method that webforJ cal
 
 The `WillEnterEvent` determines whether to continue routing to the component with the `accept()` method, or stop routing using the `reject()` method. After rejecting the current route, you need to redirect the user somewhere else.
 
-The `ParametersBag` contains the router parameters from the URL. You’ll use the `ParametersBag` in the next section to create the conditional logic for `onWillEnter()` using `id` parameter.
+The `ParametersBag` contains the router parameters from the URL. You'll use the `ParametersBag` in the next section to create the conditional logic for `onWillEnter()` using `id` parameter.
 
 The following `onWillEnter()` is an example with only two outcomes:
 
@@ -134,7 +134,7 @@ The `ParametersBag` object provides several query methods to retrieve a paramete
 
 However, since some parameters are optional, what `getInt()` actually returns is `Optional<Integer>`. Using the `ifPresentOrElse()` method on the `Optional<Integer>` allows you to set a variable using the `Integer`.
 
-When there’s no `id` present, the user can continue going to `FormView` to add a new customer.
+When there's no `id` present, the user can continue going to `FormView` to add a new customer.
 
 ```java
 @Override
@@ -156,7 +156,7 @@ public void onWillEnter(WillEnterEvent event, ParametersBag parameters) {
 
 As of right now, the `WillEnterObserver` from the last section only accepts the routing when no `id` is present. The observer needs to perform one more verification before continuing to `FormView`: verify that the `id` matches an existing customer.
 
-Now `FormView` can use `CustomerService` to confirm a customer’s existence using the `doesCustomerExist()` method. If there’s no match, the app can reject the current routing and redirect the user to `MainView` using `navigateToMain()`.
+Now `FormView` can use `CustomerService` to confirm a customer's existence using the `doesCustomerExist()` method. If there's no match, the app can reject the current routing and redirect the user to `MainView` using `navigateToMain()`.
 
 When given a valid `id`, the app can use `accept()` to continue routing to `FormView`. Create a `fillForm()` method to assign the `customer` variable to the customer with the corresponding `id` in the database and set the values of the fields:
 
@@ -211,7 +211,7 @@ public void onWillEnter(WillEnterEvent event, ParametersBag parameters) {
 
 The previous version of this app only added new customers when the user submitted the form. Now that users can edit existing customers, the `submitCustomer()` method must verify if the customer already exists before updating the database.
 
-Initially, it was unnecessary to assign a variable for the customer `id` in `FormView`, because new customers are assigned a unique `id` when they’re submitted into the database. However, if you declare `customerId` as an initial variable in `FormView` with an `id` value that's not in use, it remains untouched for new customers, and overwritten in `onWillEnter()` for existing ones.
+Initially, it was unnecessary to assign a variable for the customer `id` in `FormView`, because new customers are assigned a unique `id` when they're submitted into the database. However, if you declare `customerId` as an initial variable in `FormView` with an `id` value that's not in use, it remains untouched for new customers, and overwritten in `onWillEnter()` for existing ones.
 
 This allows you to use `doesCustomerExist()` to verify whether to add a new customer or update an existing one.
 
@@ -232,7 +232,7 @@ private void submitCustomer() {
 
 ## Completed `FormView` {#completed-formview}
 
-Here’s how `FormView` should look, now that it can handle editing existing customers:
+Here's how `FormView` should look, now that it can handle editing existing customers:
 
 <!-- vale off -->
 <ExpandableCode title="FormView.java" language="java" startLine={1} endLine={15}>
@@ -421,4 +421,4 @@ The complete test also navigates to `customer/999999` and checks that an unknown
 
 ## Next step {#next-step}
 
-Now that users can edit customer data directly, your app should validate changes before committing them to the repository. In [Validating and Binding Data](/docs/introduction/tutorial/validating-and-binding-data), you’ll create validation rules and directly associate the data model with the UI, allowing the components to display error messages when the data is invalid.
+Now that users can edit customer data directly, your app should validate changes before committing them to the repository. In [Validating and Binding Data](/docs/introduction/tutorial/validating-and-binding-data), you'll create validation rules and directly associate the data model with the UI, allowing the components to display error messages when the data is invalid.

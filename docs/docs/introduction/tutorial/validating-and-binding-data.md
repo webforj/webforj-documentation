@@ -33,9 +33,9 @@ Running the app automatically opens a new browser at `http://localhost:8080`.
 
 ## Defining validation rules {#defining-validation-rules}
 
-Developing an app with editable data should include validation. Validation checks help maintain meaningful and accurate user-submitted data. If left unchecked, it could lead to issues, so it’s important to catch the kinds of errors users can make when filling out a form in real time.
+Developing an app with editable data should include validation. Validation checks help maintain meaningful and accurate user-submitted data. If left unchecked, it could lead to issues, so it's important to catch the kinds of errors users can make when filling out a form in real time.
 
-Since what’s considered valid can differ between properties, you'll need to define what makes each property valid and inform the user if there's something that's invalid. Fortunately, you can easily do this with [Jakarta Validation](https://beanvalidation.org). Jakarta validation allows you to add constraints to properties as annotations.
+Since what's considered valid can differ between properties, you'll need to define what makes each property valid and inform the user if there's something that's invalid. Fortunately, you can easily do this with [Jakarta Validation](https://beanvalidation.org). Jakarta validation allows you to add constraints to properties as annotations.
 
 This tutorial uses two Jakarta annotations, `@NotEmpty` and `@Pattern`. `@NotEmpty` checks for null and empty strings, while `@Pattern` checks if the property matches a regular expression that you set. Both annotations allow you to add a message to display when the property becomes invalid.
 
@@ -147,7 +147,7 @@ See the [Jakarta Bean Validation constraints reference](https://jakarta.ee/speci
 
 ## Binding the fields {#binding-the-fields}
 
-To use the validation checks in `Customer` for the UI in `FormView`, you’ll make a `BindingContext` for data binding. Before data binding, each field in `FormView` required an event listener to sync with a Spring entity `Customer` manually. Creating a `BindingContext` in `FormView` binds and automatically syncs the `Customer` data model to the UI components.
+To use the validation checks in `Customer` for the UI in `FormView`, you'll make a `BindingContext` for data binding. Before data binding, each field in `FormView` required an event listener to sync with a Spring entity `Customer` manually. Creating a `BindingContext` in `FormView` binds and automatically syncs the `Customer` data model to the UI components.
 
 ### Creating a `BindingContext` {#creating-a-bindingcontext}
 
@@ -217,7 +217,7 @@ TextField firstNameField = new TextField("First Name");
 
 ### Reading data in the `fillForm()` method {#reading-data-in-the-fillForm()-method}
 
-Previously, in the `fillForm()` method, you initialized each component's value by manually retrieving the data from the `Customer` copy. But now, since you’re using a `BindingContext`, you can use the `read()` method. This method fills each bound component with the associated property from the data in the `Customer` copy.
+Previously, in the `fillForm()` method, you initialized each component's value by manually retrieving the data from the `Customer` copy. But now, since you're using a `BindingContext`, you can use the `read()` method. This method fills each bound component with the associated property from the data in the `Customer` copy.
 
 In the `fillForm()` method, replace the `setValue()` methods with `read()`:
 
@@ -393,4 +393,4 @@ Run `mvn test` from this step's directory using the [testing setup](/docs/introd
 
 ## Next step {#next-step}
 
-The next step, [Integrating an App Layout](/docs/introduction/tutorial/integrating-an-app-layout), focuses on using an `AppLayout` to add a side menu that’s available for users on both the customer table and customer form pages. You’ll also learn about another layout tool, the `FlexLayout` component.
+The next step, [Integrating an App Layout](/docs/introduction/tutorial/integrating-an-app-layout), focuses on using an `AppLayout` to add a side menu that's available for users on both the customer table and customer form pages. You'll also learn about another layout tool, the `FlexLayout` component.
