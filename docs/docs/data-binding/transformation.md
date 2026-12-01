@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Transformation
+sidebar_class_name: new-content
 description: Convert between UI and model data types in webforJ bindings by implementing the Transformer interface and wiring it via useTransformer.
 ---
 
@@ -126,3 +127,69 @@ The supplier is invoked only when the transformation throws a `TransformationExc
 #### Locale-aware transformers {#locale-aware-transformers}
 
 For reusable transformers that need access to the current locale internally (for example, to format numbers or dates according to regional conventions), implement the `LocaleAware` interface. When the locale changes via `BindingContext.setLocale()`, the context automatically propagates the new locale to transformers that implement this interface.
+
+## Included transformers {#included-transformers}
+
+webforJ includes transformers for common pairs of component value and bean property type, in the `com.webforj.data.transformation.transformer` package.
+
+| Transformer | Component value | Bean property | What it does | Since |
+|-------------|-----------------|---------------|--------------|-------|
+| `DoubleIntegerTransformer` | `Double` | `Integer` | Rejects a fraction and a value outside the `Integer` range. | 26.10 |
+| `DoubleLongTransformer` | `Double` | `Long` | Rejects a fraction and a value outside the `Long` range. | 26.10 |
+| `DoubleFloatTransformer` | `Double` | `Float` | Rejects a value outside the `Float` range. | 26.10 |
+| `DoubleBigDecimalTransformer` | `Double` | `BigDecimal` | Writes the digits of the number without trailing zeros. | 26.10 |
+| `LocalDateTimeInstantTransformer` | `LocalDateTime` | `Instant` | Uses the [time zone of the binding context](#time-zone). | 26.10 |
+| `LocalDateTimeZonedDateTimeTransformer` | `LocalDateTime` | `ZonedDateTime` | Uses the [time zone of the binding context](#time-zone). | 26.10 |
+| `HoursLocalTimeTransformer` | `Double` | `LocalTime` | Reads hours with a fraction, so `15.75` is `15:45`. | 24.10 |
+| `JulianLocaleDateTransformer` | `Integer` | `LocalDate` | Reads a Julian day number. | 24.10 |
+| `BlankStringTransformer` | `String` | `String` | Writes `null` for empty or blank text. | 26.10 |
+| `StringDurationTransformer` | `String` | `Duration` | Reads the format of `Duration.parse`, such as `PT1H30M`. | 26.10 |
+| `StringUuidTransformer` | `String` | `UUID` | Reads a UUID such as `123e4567-e89b-12d3-a456-426614174000`. | 26.10 |
+
+`NumberField` and `MaskedNumberField` hold a `Double`, `DateTimeField` holds a `LocalDateTime`, and the text fields hold a `String`.
+
+### Using an included transformer {#using-an-included-transformer}
+
+Pass the transformer to `useTransformer`, like a transformer of your own:
+
+```java
+NumberField quantity = new NumberField("Quantity");
+
+BindingContext<Order> context = new BindingContext<>(Order.class);
+context.bind(quantity, "quantity", Integer.class)
+  .useTransformer(new DoubleIntegerTransformer())
+  .add();
+```
+
+With [automatic binding](/docs/data-binding/automatic-binding), name it in the [`UseTransformer` annotation](/docs/data-binding/automatic-binding#usetransformer-annotation):
+
+```java
+@UseTransformer(DoubleIntegerTransformer.class)
+NumberField quantity = new NumberField("Quantity");
+```
+
+### Empty values and error messages {#empty-values-and-error-messages}
+
+With the transformers added in 26.10, an empty component writes `null` to the bean, and a `null` property leaves the component empty. For a property that may have no value, use the wrapper type, such as `Integer` instead of `int`.
+
+When a value can't be transformed, the binding reports the message of the transformer, for example `The value must be a whole number between -2147483648 and 2147483647.` A message passed to `useTransformer`, or set with the `message` attribute of `UseTransformer`, replaces it.
+
+:::info Large numbers
+A `Double` holds every whole number exactly only up to `9007199254740992`. A larger number already arrives rounded from the component.
+:::
+
+### Time zone {#time-zone}
+
+`DateTimeField` holds a `LocalDateTime`, which has no time zone. `LocalDateTimeInstantTransformer` and `LocalDateTimeZonedDateTimeTransformer` take the time zone of the `BindingContext`. The context uses the default time zone of the server until you call `setZone`.
+
+```java
+DateTimeField startsAt = new DateTimeField("Starts at");
+
+BindingContext<Meeting> context = new BindingContext<>(Meeting.class);
+context.setZone(ZoneId.of("Europe/Berlin"));
+context.bind(startsAt, "startsAt", Instant.class)
+  .useTransformer(new LocalDateTimeInstantTransformer())
+  .add();
+```
+
+With this context, November 9, 2026 at 14:30 in the field writes the instant `2026-11-09T13:30:00Z`, and reading that instant shows 14:30 again.
