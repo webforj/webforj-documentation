@@ -15,15 +15,14 @@ public class ButtonIconView extends Composite<FlexLayout> {
   private final Button notifications;
   private final Button link;
   private final Button imgButton;
+  private final Img imgIcon = new Img("ws://img/webforj.svg", "webforJ");
 
   public ButtonIconView() {
     notifications = new Button("Notifications").setPrefixComponent(TablerIcon.create("bell"));
 
     link = new Button("Search").setSuffixComponent(TablerIcon.create("external-link"));
 
-    Img imgIcon =
-        new Img("https://documentation.webforj.com/img/webforj.svg", "webforJ")
-            .setSize("100px", "30px");
+    imgIcon.setSize("100px", "30px");
     imgButton = new Button(imgIcon);
 
     self.setSpacing("var(--dwc-space-l)")
