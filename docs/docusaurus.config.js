@@ -288,6 +288,9 @@ module.exports = async function createConfig() {
     },
   },
   themeConfig: {
+    colorMode: {
+      respectPrefersColorScheme: true,
+    },
     algolia: {
       appId: '826LUKOV8E',
       apiKey: 'a69d79113b838bfc8490ffb56cef78f2',
