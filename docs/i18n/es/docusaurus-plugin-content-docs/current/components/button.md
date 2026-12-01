@@ -6,42 +6,43 @@ description: >-
   temas, tamaños, iconos de prefijo y sufijo, y estado deshabilitado.
 _i18n_title_hash: 87b7760f14fbff78d8819291f36ab9a0
 _i18n_description_hash: c583543628d123061cd0f7d65f964bea
-_i18n_hash: 31fa93b60126cba6b26198da5a5c15b5
+_i18n_hash: a4311bdb0cb2be768804e79cc05fd539
 ---
 <DocChip chip="shadow" />
 <DocChip chip="name" label="dwc-button" />
 <DocChip chip='since' label='23.02' />
 <JavadocLink type="foundation" location="com/webforj/component/button/Button" top='true'/>
 
-Un `Button` es un elemento clickeable que desencadena una acción cuando se presiona. Puede mostrar texto, íconos, o una combinación de ambos. Los botones soportan múltiples temas visuales y tamaños, y pueden ser deshabilitados para evitar interacciones durante operaciones que tardan mucho tiempo o cuando ciertas condiciones no se cumplen.
+Un `Button` es un elemento en el que se puede hacer clic para activar una acción. Puede mostrar texto, iconos o una combinación de ambos. Los botones admiten varios temas visuales y tamaños, y se pueden deshabilitar para impedir la interacción durante operaciones prolongadas o cuando no se cumplen determinadas condiciones.
 
 <!-- INTRO_END -->
 
 ## Usos {#usages}
 
-La clase `Button` es un componente versátil que se utiliza comúnmente en diversas situaciones donde se necesita activar interacciones y acciones del usuario. Aquí hay algunos escenarios típicos en los que podrías necesitar un botón en tu aplicación:
+La clase `Button` es un componente versátil que se usa habitualmente en diversas situaciones en las que se deben activar interacciones y acciones del usuario. Estos son algunos casos típicos en los que podrías necesitar un botón en tu aplicación:
 
-1. **Envio de Formularios**: Los botones a menudo se utilizan para enviar datos de formularios. Por ejemplo, en una aplicación, puedes usar:
+1. **Envío de formularios**: Los botones se suelen usar para enviar datos de formularios. Por ejemplo, en una aplicación puedes usar:
 
-  > - Un botón de "Enviar" para enviar datos al servidor
-  > - Un botón de "Borrar" para eliminar cualquier información ya presente en el formulario
+  > - Un botón «Enviar» para enviar datos al servidor
+  > - Un botón «Borrar» para eliminar la información que ya está en el formulario
 
-2. **Acciones del Usuario**: Los botones se utilizan para permitir a los usuarios realizar acciones específicas dentro de la aplicación. Por ejemplo, puedes tener un botón etiquetado:
 
-  > - "Eliminar" para iniciar la eliminación de un elemento seleccionado
-  > - "Guardar" para guardar cambios realizados en un documento o página.
+2. **Acciones del usuario**: Los botones permiten a los usuarios realizar acciones específicas dentro de la aplicación. Por ejemplo, puedes tener un botón con la etiqueta:
 
-3. **Diálogos de Confirmación**: Los botones a menudo se incluyen en componentes de [`Dialog`](../components/dialog) construidos para diferentes propósitos para proporcionar opciones para que los usuarios confirmen o cancelen una acción, o cualquier otra funcionalidad que esté integrada en el [`Dialog`](../components/dialog) que estés utilizando.
+  > - «Eliminar» para iniciar la eliminación de un elemento seleccionado
+  > - «Guardar» para guardar los cambios realizados en un documento o una página.
 
-4. **Desencadenantes de Interacción**: Los botones pueden servir como desencadenantes para interacciones o eventos dentro de la aplicación. Al hacer clic en un botón, los usuarios pueden iniciar acciones complejas o activar animaciones, refrescando contenido o actualizando la visualización.
+3. **Cuadros de diálogo de confirmación**: Los componentes [`Dialog`](../components/dialog), creados para diversos fines, suelen incluir botones para ofrecer a los usuarios opciones con las que confirmar o cancelar una acción, o cualquier otra funcionalidad integrada en el [`Dialog`](../components/dialog) que estés utilizando.
 
-5. **Navegación**: Los botones pueden ser utilizados con fines de navegación, como moverse entre diferentes secciones o páginas dentro de una aplicación. Los botones para navegación podrían incluir:
+4. **Activadores de interacción**: Los botones pueden servir como activadores de interacciones o eventos dentro de la aplicación. Al hacer clic en un botón, los usuarios pueden iniciar acciones complejas o activar animaciones, actualizar contenido o refrescar la vista.
 
-  > - "Siguiente" - Lleva al usuario a la siguiente página o sección de la aplicación o página actual.
-  > - "Anterior" - Devuelve al usuario a la página anterior de la aplicación o sección en la que se encuentra.
-  > - "Atrás" Devuelve al usuario a la primera parte de la aplicación o página en la que se encuentra.
+5. **Navegación**: Los botones se pueden usar para navegar, por ejemplo, entre distintas secciones o páginas de una aplicación. Algunos botones de navegación pueden ser:
 
-El siguiente ejemplo demuestra botones utilizados para el envío de formularios y la limpieza de entradas:
+  > - «Siguiente»: lleva al usuario a la siguiente página o sección de la aplicación o página actual.
+  > - «Anterior»: devuelve al usuario a la página anterior de la aplicación o a la sección en la que se encuentra.
+  > - «Atrás»: devuelve al usuario a la primera parte de la aplicación o página en la que se encuentra.
+
+El siguiente ejemplo muestra botones para enviar formularios y borrar los datos introducidos:
 
 <ComponentDemo
 path='/webforj/button'
@@ -49,20 +50,20 @@ files={['src/main/java/com/webforj/samples/views/button/ButtonView.java']}
 height='300px'
 />
 
-## Agregando íconos a los botones <DocChip chip='since' label='24.11' /> {#adding-icons-to-buttons-docchip-chipsince-label2411-}
+## Añadir iconos a los botones <DocChip chip='since' label='24.11' /> {#adding-icons-to-buttons-docchip-chipsince-label2411-}
 
-Incorporar un ícono en un botón puede mejorar en gran medida el diseño de tu aplicación, permitiendo que los usuarios identifiquen rápidamente los elementos de acción en la pantalla. El componente [`Icon`](./icon.md) proporciona una amplia selección de íconos para elegir.
+Incorporar un icono a un botón puede mejorar considerablemente el diseño de tu aplicación, ya que permite a los usuarios identificar rápidamente los elementos con los que pueden interactuar en la pantalla. El componente [`Icon`](./icon.md) ofrece una amplia selección de iconos.
 
-Al utilizar los métodos `setPrefixComponent()` y `setSuffixComponent()`, tienes la flexibilidad de determinar si un `Icon` debe aparecer antes o después del texto en un botón. Alternativamente, se puede utilizar el método `setIcon()` para agregar un `Icon` después del texto, pero antes del slot `suffix` del botón.
+Con los métodos `setPrefixComponent()` y `setSuffixComponent()`, puedes elegir si un `Icon` aparece antes o después del texto de un botón. También puedes usar el método `setIcon()` para añadir un `Icon` después del texto, pero antes de la ranura `suffix` del botón.
 
-<!-- Agrega esto de nuevo una vez que el Icono haya sido fusionado -->
-<!-- Consulta la página del [componente de Icono](../components/icon) para más información sobre configuración y personalización de íconos. -->
+<!-- Add this back in once Icon has been merged -->
+<!-- Refer to the [Icon component](../components/icon) page for more information on configuring and customizing icons. -->
 
 :::tip
-Por defecto, un `Icon` hereda el tema y la expansión del botón.
+De forma predeterminada, un `Icon` hereda el tema y el tamaño del botón.
 :::
 
-A continuación se muestran ejemplos de botones con texto a la izquierda y derecha, así como un botón con solo un ícono:
+A continuación se muestran ejemplos de botones con texto a la izquierda y a la derecha, así como un botón que solo contiene un icono:
 
 <ComponentDemo
 path='/webforj/buttonicon'
@@ -72,58 +73,58 @@ height='200px'
 
 ### Nombres {#names}
 
-El componente `Button` utiliza nombres, que se utilizan para accesibilidad. Cuando un nombre no se establece explícitamente, se utilizará la etiqueta del `Button`. Sin embargo, algunos íconos no tienen etiquetas y solo muestran elementos no textuales, como íconos. En este caso, es conveniente usar el método `setName()` para garantizar que el componente `Button` creado cumpla con los estándares de accesibilidad.
+El componente `Button` utiliza nombres para mejorar la accesibilidad. Si no se establece un nombre explícitamente, se utilizará la etiqueta del `Button`. Sin embargo, algunos iconos no tienen etiquetas y solo muestran elementos no textuales, como los propios iconos. En este caso, conviene utilizar el método `setName()` para garantizar que el componente `Button` creado cumpla con los estándares de accesibilidad.
 
-## Deshabilitando un botón {#disabling-a-button}
+## Deshabilitar un botón {#disabling-a-button}
 
-Los componentes de botón, como muchos otros, pueden ser deshabilitados para transmitir al usuario que una cierta acción no está disponible aún o ya no lo está. Un botón deshabilitado disminuirá la opacidad del botón y está disponible para todos los temas y expansiones de botones.
+Los componentes Button, como muchos otros, se pueden deshabilitar para indicar al usuario que una acción aún no está disponible o que ha dejado de estarlo. Al deshabilitar un botón, se reduce su opacidad. Esta opción está disponible para todos los temas y tamaños de botón.
 
 <ComponentDemo
 path='/webforj/buttondisable'
 files={['src/main/java/com/webforj/samples/views/button/ButtonDisableView.java']}
 />
 
-Deshabilitar un botón puede hacerse en cualquier momento en el código utilizando la función <JavadocLink type="foundation" location="com/webforj/component/HasEnable" code='true'>setEnabled(boolean enabled)</JavadocLink>. Para mayor comodidad, un botón también puede ser deshabilitado al hacer clic utilizando la función incorporada <JavadocLink type="foundation" location="com/webforj/component/button/Button" code='true' suffix='#setDisableOnClick(java.lang.Boolean)'>setDisabledOnClick(boolean enabled)</JavadocLink>.
+Puedes deshabilitar un botón en cualquier momento del código mediante la función <JavadocLink type="foundation" location="com/webforj/component/HasEnable" code='true'>setEnabled(boolean enabled)</JavadocLink>. Para mayor comodidad, también puedes deshabilitar un botón al hacer clic en él mediante la función integrada <JavadocLink type="foundation" location="com/webforj/component/button/Button" code='true' suffix='#setDisableOnClick(java.lang.Boolean)'>setDisabledOnClick(boolean enabled)</JavadocLink>.
 
-En algunos casos, hacer clic en un botón desencadena una acción que tarda mucho tiempo. Deshabilitar el botón hasta que tu aplicación procese la acción evita que el usuario haga clic en el botón múltiples veces, especialmente en entornos de alta latencia.
+En algunos casos, hacer clic en un botón activa una acción prolongada. Deshabilitar el botón hasta que la aplicación procese la acción evita que el usuario haga clic varias veces, especialmente en entornos con alta latencia.
 
 :::tip
-Deshabilitar al hacer clic no solo ayuda a optimizar el procesamiento de acciones, sino que también evita que el desarrollador necesite implementar este comportamiento por su cuenta, ya que este método ha sido optimizado para reducir las comunicaciones de ida y vuelta.
+Deshabilitar el botón al hacer clic no solo ayuda a optimizar el procesamiento de las acciones, sino que también evita que el desarrollador tenga que implementar este comportamiento por su cuenta, ya que este método está optimizado para reducir las comunicaciones de ida y vuelta.
 :::
 
-## Estilo {#styling}
+## Estilos {#styling}
 
 ### Temas {#themes}
 
-Los componentes `Button` vienen con <JavadocLink type="foundation" location="com/webforj/component/button/ButtonTheme">14 temas discretos </JavadocLink> integrados para un estilo rápido sin el uso de CSS. Estos temas son estilos predefinidos que se pueden aplicar a los botones para cambiar su apariencia y presentación visual. Ofrecen una forma rápida y consistente de personalizar la apariencia de los botones en toda una aplicación.
+Los componentes `Button` incluyen <JavadocLink type="foundation" location="com/webforj/component/button/ButtonTheme">14 temas distintos </JavadocLink> para aplicar estilos rápidamente sin usar CSS. Estos temas son estilos predefinidos que se pueden aplicar a los botones para cambiar su apariencia y presentación visual. Ofrecen una forma rápida y uniforme de personalizar el aspecto de los botones en toda una aplicación.
 
-Si bien hay muchos casos de uso para cada uno de los distintos temas, algunos ejemplos de uso son:
+Aunque cada tema puede tener muchos usos, algunos ejemplos son:
 
-  - **Peligro**: Mejor para acciones con consecuencias severas, como borrar información completada o eliminar permanentemente una cuenta/datos.
-  - **Por Defecto**: Apropiado para acciones a lo largo de la aplicación que no requieren atención especial y son genéricas, como alternar una configuración.
-  - **Primario**: Apropiado como un "llamado a la acción" principal en una página, como registrarse, guardar cambios o continuar a otra página.
-  - **Éxito**: Excelente para visualizar la finalización exitosa de un elemento en una aplicación, como la presentación de un formulario o la finalización de un proceso de registro. El tema de éxito se puede aplicar programáticamente una vez que se ha completado una acción exitosa.
-  - **Advertencia**: Útil para indicar que un usuario está a punto de realizar una acción potencialmente arriesgada, como navegar lejos de una página con cambios no guardados. Estas acciones son a menudo menos impactantes que las que usarían el tema Peligro.
-  - **Gris**: Bueno para acciones sutiles, como configuraciones menores o acciones que son más suplementarias a una página y no son parte de la funcionalidad principal.
-  - **Información**: Bueno para proporcionar información adicional aclaratoria a un usuario.
+  - **Danger**: Ideal para acciones con consecuencias graves, como borrar información rellenada o eliminar permanentemente una cuenta o datos.
+  - **Default**: Adecuado para acciones genéricas que no requieren atención especial en una aplicación, como activar o desactivar un ajuste.
+  - **Primary**: Adecuado como llamada a la acción principal de una página, por ejemplo, para registrarse, guardar cambios o continuar a otra página.
+  - **Success**: Excelente para mostrar que una acción se ha completado correctamente en una aplicación, como el envío de un formulario o la finalización de un proceso de registro. El tema de éxito se puede aplicar mediante programación una vez que se haya completado una acción correctamente.
+  - **Warning**: Útil para indicar que el usuario está a punto de realizar una acción potencialmente arriesgada, como salir de una página con cambios sin guardar. Estas acciones suelen tener menos impacto que las que usarían el tema Danger.
+  - **Gray**: Adecuado para acciones sutiles, como ajustes menores o acciones complementarias a una página que no forman parte de su funcionalidad principal.
+  - **Info**: Adecuado para proporcionar información aclaratoria adicional al usuario.
 
-Se muestran a continuación botones de ejemplo con cada uno de los Temas soportados aplicados: <br/>
+A continuación se muestran ejemplos de botones con cada uno de los temas disponibles: <br/>
 
 <ComponentDemo
 path='/webforj/buttonthemes'
 files={['src/main/java/com/webforj/samples/views/button/ButtonThemesView.java']}
-height='175px'
+height='350px'
 />
 
-### Expansiones {#expanses}
-Los siguientes <JavadocLink type="foundation" location="com/webforj/component/Expanse"> valores de Expansiones </JavadocLink> permiten un estilo rápido sin usar CSS. Esto permite manipular las dimensiones del Botón sin tener que configurarlo explícitamente utilizando ningún estilo. Además de simplificar el estilo, también ayuda a crear y mantener una uniformidad en tu aplicación. La expansión por defecto del `Button` es `Expanse.MEDIUM`.
+### Tamaños {#expanses}
+Los siguientes valores de <JavadocLink type="foundation" location="com/webforj/component/Expanse">tamaño </JavadocLink> permiten aplicar estilos rápidamente sin usar CSS. Esto permite modificar las dimensiones del botón sin tener que establecerlas explícitamente mediante estilos. Además de simplificar la aplicación de estilos, también ayuda a mantener una apariencia uniforme en la aplicación. El tamaño predeterminado de `Button` es `Expanse.MEDIUM`.
 
-Diferentes tamaños son a menudo apropiados para diferentes usos:
-  - Los valores de expansión **más grandes** son adecuados para botones que deben llamar la atención, enfatizar funcionalidad o son fundamentales para la funcionalidad central de una aplicación o página.
-  - Los botones de expansión **mediana**, el tamaño por defecto, deberían ser el tamaño estándar de los botones. Las funciones de estos botones no deberían ser ni más ni menos críticas que los componentes similares.
-  - Los valores de expansión **más pequeños** deberían usarse para botones que no tienen comportamientos integrales en la aplicación y sirven un rol más suplementario o utilitario, en lugar de desempeñar una parte importante en la interacción del usuario. Esto incluye componentes `Button` que solo se usan con íconos para propósitos utilitarios.
+A menudo, los distintos tamaños son adecuados para diferentes usos:
+  - Los valores de tamaño **más grandes** son adecuados para botones que deben llamar la atención, destacar su funcionalidad o ser esenciales para la funcionalidad principal de una aplicación o página.
+  - Los botones de tamaño **mediano**, el tamaño predeterminado, deben ser el tamaño estándar. Sus funciones no deberían ser ni más ni menos importantes que las de componentes similares.
+  - Los valores de tamaño **más pequeños** deben usarse para botones que no tienen funciones esenciales en la aplicación y cumplen un papel más complementario o utilitario, en lugar de ser importantes para la interacción del usuario. Esto incluye los componentes `Button` que solo usan iconos con fines utilitarios.
 
-A continuación se presentan las diferentes expansiones soportadas para el componente `Button`: <br/>
+A continuación se muestran los distintos tamaños disponibles para el componente `Button`: <br/>
 
 <ComponentDemo
 path='/webforj/buttonexpanses'
@@ -133,16 +134,16 @@ height='200px'
 
 <TableBuilder name="Button" />
 
-## Mejores prácticas {#best-practices}
+## Prácticas recomendadas {#best-practices}
 
-Para asegurar una experiencia óptima del usuario al utilizar el componente `Button`, considera las siguientes mejores prácticas:
+Para garantizar una experiencia de usuario óptima al utilizar el componente `Button`, ten en cuenta las siguientes prácticas recomendadas:
 
-1. **Texto Apropiado**: Usa texto claro y conciso para el texto dentro de tu componente `Button` para proporcionar una indicación clara de su propósito.
+1. **Texto adecuado**: Usa un texto claro y conciso en el componente `Button` para indicar claramente su propósito.
 
-2. **Estilo Visual Apropiado**: Considera el estilo visual y el tema del `Button` para asegurar la consistencia con el diseño de tu aplicación. Por ejemplo:
-  > - Un componente `Button` de "Cancelar" debería estar estilizado con el tema adecuado o estilo CSS para asegurar que los usuarios estén seguros de que quieren cancelar una acción
-  > - Un `Button` de "Confirmar" tendría un estilo diferente al de un botón de "Cancelar", pero de manera similar debería destacar para asegurar que los usuarios sepan que esta es una acción especial.
+2. **Estilo visual adecuado**: Ten en cuenta el estilo visual y el tema del `Button` para mantener la coherencia con el diseño de tu aplicación. Por ejemplo:
+  > - Un componente `Button` «Cancelar» debe tener el tema o los estilos CSS adecuados para que los usuarios comprendan las consecuencias de cancelar una acción.
+  > - Un `Button` «Confirmar» debe tener un estilo distinto al de un botón «Cancelar» y, de forma similar, destacar para que los usuarios sepan que se trata de una acción especial.
 
-3. **Manejo Eficiente de Eventos**: Maneja los eventos del `Button` de manera eficiente y proporciona retroalimentación apropiada a los usuarios. Consulta [Eventos](../building-ui/events) para revisar comportamientos eficientes en la adición de eventos.
+3. **Gestión eficiente de eventos**: Gestiona los eventos de `Button` de forma eficiente y proporciona información adecuada a los usuarios. Consulta [Eventos](../building-ui/events) para ver cómo añadir eventos de forma eficiente.
 
-4. **Pruebas y Accesibilidad**: Prueba el comportamiento del botón en diferentes escenarios, como cuando está deshabilitado o recibe enfoque, para asegurar una experiencia fluida al usuario. Sigue las pautas de accesibilidad para hacer que el `Button` sea utilizable para todos los usuarios, incluyendo aquellos que dependen de tecnologías de asistencia.
+4. **Pruebas y accesibilidad**: Prueba el comportamiento del botón en diferentes situaciones, por ejemplo, cuando está deshabilitado o recibe el foco, para garantizar una experiencia de usuario fluida. Sigue las pautas de accesibilidad para que el componente `Button` sea usable por todos los usuarios, incluidos quienes utilizan tecnologías de asistencia.

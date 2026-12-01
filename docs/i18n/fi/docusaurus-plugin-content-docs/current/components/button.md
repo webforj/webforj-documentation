@@ -7,43 +7,43 @@ description: >-
   poistettuun tilaan.
 _i18n_title_hash: 87b7760f14fbff78d8819291f36ab9a0
 _i18n_description_hash: c583543628d123061cd0f7d65f964bea
-_i18n_hash: 31fa93b60126cba6b26198da5a5c15b5
+_i18n_hash: a4311bdb0cb2be768804e79cc05fd539
 ---
 <DocChip chip="shadow" />
 <DocChip chip="name" label="dwc-button" />
 <DocChip chip='since' label='23.02' />
 <JavadocLink type="foundation" location="com/webforj/component/button/Button" top='true'/>
 
-`Nappi` on napsittava elementti, joka laukaisee toiminnon, kun sitä painetaan. Se voi näyttää tekstiä, kuvakkeita tai niiden yhdistelmää. Napit tukevat useita visuaalisia teemoja ja kokoja, ja ne voidaan poistaa käytöstä, jotta estetään vuorovaikutus pitkäkestoisten operaatioiden aikana tai kun tietyt ehdot eivät täyty.
+`Button` on napsautettava elementti, joka käynnistää toiminnon, kun sitä painetaan. Se voi näyttää tekstiä, kuvakkeita tai molempia. Painikkeissa on useita visuaalisia teemoja ja kokoja, ja ne voidaan poistaa käytöstä vuorovaikutuksen estämiseksi pitkäkestoisten toimintojen aikana tai silloin, kun tietyt ehdot eivät täyty.
 
 <!-- INTRO_END -->
 
-## Käytöt {#usages}
+## Käyttötarkoitukset {#usages}
 
-`Nappi`-luokka on monikäyttöinen komponentti, jota käytetään yleisesti eri tilanteissa, joissa käyttäjän vuorovaikutuksia ja toimintoja täytyy laukaista. Tässä on joitakin tyypillisiä skenaarioita, joissa saatat tarvita painiketta sovelluksessasi:
+`Button`-luokka on monipuolinen komponentti, jota käytetään yleisesti monenlaisissa tilanteissa, joissa käyttäjän vuorovaikutus tai toiminto halutaan käynnistää. Seuraavassa on tyypillisiä tilanteita, joissa sovelluksessasi voidaan tarvita painiketta:
 
-1. **Lomakkeen lähettäminen**: Nappeja käytetään usein lomakedatan lähettämiseen. Esimerkiksi sovelluksessa voit käyttää:
+1. **Lomakkeen lähettäminen**: Painikkeita käytetään usein lomaketietojen lähettämiseen. Esimerkiksi sovelluksessa voit käyttää:
 
-  > - "Lähetä" -painiketta tietojen lähettämiseen palvelimelle
-  > - "Tyhjennä" -painiketta poistaaksesi lomakkeeseen jo syötetyt tiedot
+  > - Lähetä-painiketta tietojen lähettämiseen palvelimelle
+  > - Tyhjennä-painiketta lomakkeessa jo olevien tietojen poistamiseen
 
 
-2. **Käyttäjän toiminnot**: Nappeja käytetään, jotta käyttäjät voivat suorittaa erityisiä toimintoja sovelluksessa. Esimerkiksi voit olla painike, jossa lukee:
+2. **Käyttäjän toiminnot**: Painikkeiden avulla käyttäjät voivat suorittaa sovelluksessa tiettyjä toimintoja. Voit esimerkiksi lisätä painikkeen, jonka nimi on:
 
-  > - "Poista" aloittaaksesi valitun kohteen poistamisen
-  > - "Tallenna" tallentaaksesi muutokset asiakirjaan tai sivulle.
+  > - Poista, jolla aloitetaan valitun kohteen poistaminen
+  > - Tallenna, jolla tallennetaan asiakirjaan tai sivulle tehdyt muutokset.
 
-3. **Vahvistusdialogit**: Nappeja sisältyy usein [`Dialog`](../components/dialog) -komponentteihin, jotka on rakennettu eri tarkoituksiin tarjotakseen käyttäjille vaihtoehtoja vahvistaa tai peruuttaa toiminto tai muu toiminnallisuus, joka on rakennettu käyttämääsi [`Dialog`](../components/dialog) -komponenttiin.
+3. **Vahvistusikkunat**: Painikkeita lisätään usein eri tarkoituksiin rakennettuihin [`Dialog`](../components/dialog)-komponentteihin. Niiden avulla käyttäjä voi vahvistaa tai peruuttaa toiminnon tai käyttää muita käytössä olevaan [`Dialog`](../components/dialog)-komponenttiin sisältyviä toimintoja.
 
-4. **Vuorovaikutuksen laukaisijat**: Nappeja voidaan käyttää laukaisemaan vuorovaikutuksia tai tapahtumia sovelluksessa. Painamalla painiketta käyttäjät voivat aloittaa monimutkaisia toimintoja tai laukaista animaatioita, päivittää sisältöä tai päivittää näyttöä.
+4. **Vuorovaikutuksen käynnistäminen**: Painikkeet voivat käynnistää sovelluksen vuorovaikutuksia tai tapahtumia. Painiketta napsauttamalla käyttäjät voivat käynnistää monimutkaisia toimintoja, animaatioita, sisällön päivityksiä tai näkymän päivityksiä.
 
-5. **Navigaatio**: Nappeja voidaan käyttää navigointitarkoituksiin, kuten siirtymiseen eri osioiden tai sivujen välillä sovelluksessa. Navigointia varten tarkoitetut napit voivat sisältää:
+5. **Navigointi**: Painikkeita voidaan käyttää navigointiin esimerkiksi siirryttäessä sovelluksen eri osioiden tai sivujen välillä. Navigointipainikkeita voivat olla esimerkiksi:
 
-  > - "Seuraava" - vie käyttäjän seuraavalle sivulle tai osioon nykyisessä sovelluksessa tai sivulla.
-  > - "Edellinen" - palauttaa käyttäjän edelliselle sivulle sovelluksessa tai osioon, jossa he ovat.
-  > - "Takaisin" - palauttaa käyttäjän sovelluksen tai sivun ensimmäiseen osaan, jossa he ovat.
+  > - Seuraava – vie käyttäjän sovelluksen tai sivun seuraavalle sivulle tai osioon.
+  > - Edellinen – palauttaa käyttäjän sovelluksen tai osion edelliselle sivulle.
+  > - Takaisin – palauttaa käyttäjän sovelluksen tai sivun ensimmäiseen osaan.
 
-Seuraava esimerkki näyttää painikkeet, joita käytetään lomakkeen lähettämiseen ja syötteen tyhjentämiseen:
+Seuraavassa esimerkissä näytetään lomakkeen lähettämiseen ja syötteen tyhjentämiseen käytettäviä painikkeita:
 
 <ComponentDemo
 path='/webforj/button'
@@ -51,20 +51,20 @@ files={['src/main/java/com/webforj/samples/views/button/ButtonView.java']}
 height='300px'
 />
 
-## Kuvakkeiden lisääminen nappeihin <DocChip chip='since' label='24.11' /> {#adding-icons-to-buttons-docchip-chipsince-label2411-}
+## Kuvakkeiden lisääminen painikkeisiin <DocChip chip='since' label='24.11' /> {#adding-icons-to-buttons-docchip-chipsince-label2411-}
 
-Kuvakkeen lisääminen painikkeeseen voi parantaa sovelluksesi suunnittelua, jolloin käyttäjät voivat nopeasti tunnistaa toimivat elementit näytöllä. [`Ikoni`](./icon.md) -komponentti tarjoaa laajan valikoiman kuvakkeita, joista valita.
+Kuvakkeen lisääminen painikkeeseen voi parantaa sovelluksesi ulkoasua huomattavasti ja auttaa käyttäjiä tunnistamaan näytöllä olevat toimintokohteet nopeasti. [`Icon`](./icon.md)-komponentissa on laaja valikoima kuvakkeita.
 
-Käyttämällä `setPrefixComponent()` ja `setSuffixComponent()` -metodeja voit päättää, tuleeko `Ikoni` ennen vai jälkeen napin tekstin. Vaihtoehtoisesti `setIcon()`-metodia voidaan käyttää lisämään `Ikoni` tekstin jälkeen, mutta ennen napin `suffix`-paikkaa.
+`setPrefixComponent()`- ja `setSuffixComponent()`-metodien avulla voit määrittää, näytetäänkö `Icon` ennen painikkeen tekstiä vai sen jälkeen. Vaihtoehtoisesti `setIcon()`-metodilla voidaan lisätä `Icon` tekstin jälkeen mutta ennen painikkeen `suffix`-paikkaa.
 
 <!-- Add this back in once Icon has been merged -->
-<!-- Katso [Ikoni komponentti](../components/icon) sivulta lisätietoja kuvakkeiden määrittelystä ja mukauttamisesta. -->
+<!-- Refer to the [Icon component](../components/icon) page for more information on configuring and customizing icons. -->
 
 :::tip
-Oletusarvoisesti `Ikoni` perii napin teeman ja koon.
+Oletusarvoisesti `Icon` perii painikkeen teeman ja koon.
 :::
 
-Alla on esimerkkejä painikkeista, joissa teksti on vasemmalla ja oikealla, sekä painike, jossa on vain kuvake:
+Alla on esimerkkejä painikkeista, joissa on tekstiä vasemmalla tai oikealla, sekä painikkeesta, jossa on vain kuvake:
 
 <ComponentDemo
 path='/webforj/buttonicon'
@@ -74,58 +74,58 @@ height='200px'
 
 ### Nimet {#names}
 
-`Nappi`-komponentti käyttää nimeämistä, joka on käytössä saavutettavuudelle. Kun nimeä ei ole erikseen asetettu, `Nappi`-komponentin etiketti käytetään sen sijaan. Kuitenkin jotkin kuvakkeet eivät sisällä etikettejä, vaan vain näyttävät ei-tekstielementtejä, kuten kuvakkeita. Tässä tapauksessa on järkevä käyttää `setName()` -metodia varmistaaksesi, että luotu `Nappi`-komponentti noudattaa saavutettavuusstandardeja.
+`Button`-komponentissa käytetään nimeämistä saavutettavuutta varten. Jos nimeä ei ole asetettu erikseen, käytetään `Button`-komponentin otsikkoa. Joillakin kuvakkeilla ei kuitenkaan ole otsikkoa, vaan ne sisältävät ainoastaan muita kuin tekstimuotoisia elementtejä, kuten kuvakkeita. Tällöin `setName()`-metodin käyttö on kätevä tapa varmistaa, että luotu `Button`-komponentti täyttää saavutettavuusvaatimukset.
 
-## Napin poistaminen käytöstä {#disabling-a-button}
+## Painikkeen poistaminen käytöstä {#disabling-a-button}
 
-Nappikomponentteja, kuten monia muita, voidaan poistaa käytöstä osoittamaan käyttäjälle, että tietty toiminto ei ole vielä tai ei enää saatavilla. Poistettu nappi vähentää napin läpinäkyvyyttä, ja se on käytettävissä kaikilla napin teemoilla ja kokoilla.
+Painikekomponentit voidaan monien muiden komponenttien tavoin poistaa käytöstä sen merkiksi, että jokin toiminto ei ole vielä käytettävissä tai ei ole enää käytettävissä. Käytöstä poistetun painikkeen läpinäkymättömyys vähenee. Painikkeen voi poistaa käytöstä kaikissa teemoissa ja kokoluokissa.
 
 <ComponentDemo
 path='/webforj/buttondisable'
 files={['src/main/java/com/webforj/samples/views/button/ButtonDisableView.java']}
 />
 
-Napin poistaminen käytöstä voidaan tehdä milloin tahansa koodissa käyttämällä <JavadocLink type="foundation" location="com/webforj/component/HasEnable" code='true'>setEnabled(boolean enabled)</JavadocLink> -toimintoa. Käytännön mukavuuden vuoksi nappi voidaan myös poistaa käytöstä napsautettaessa käyttämällä rakennettua <JavadocLink type="foundation" location="com/webforj/component/button/Button" code='true' suffix='#setDisableOnClick(java.lang.Boolean)'>setDisabledOnClick(boolean enabled)</JavadocLink> -toimintoa.
+Painikkeen voi poistaa käytöstä missä tahansa koodin kohdassa käyttämällä <JavadocLink type="foundation" location="com/webforj/component/HasEnable" code='true'>setEnabled(boolean enabled)</JavadocLink>-funktiota. Kätevyyden lisäämiseksi painikkeen voi poistaa käytöstä myös sitä napsautettaessa käyttämällä sisäänrakennettua <JavadocLink type="foundation" location="com/webforj/component/button/Button" code='true' suffix='#setDisableOnClick(java.lang.Boolean)'>setDisabledOnClick(boolean enabled)</JavadocLink>-funktiota.
 
-Joissakin tapauksissa napin napsautus laukaisee pitkäkestoisen toiminnon. Napin poistaminen käytöstä, kun sovelluksesi käsittelee toimintoa, estää käyttäjää napsauttamasta nappia useita kertoja, erityisesti korkealaatuisten ympäristöjen aikana.
+Joissakin tapauksissa painikkeen napsauttaminen käynnistää pitkäkestoisen toiminnon. Painikkeen poistaminen käytöstä siihen asti, kun sovelluksesi on käsitellyt toiminnon, estää käyttäjää napsauttamasta painiketta useita kertoja. Tämä on erityisen hyödyllistä ympäristöissä, joissa viive on suuri.
 
 :::tip
-Napsauttamisen yhteydessä poistaminen käytöstä ei vain optimoi toimintojen käsittelyä, vaan myös estää kehittäjää toteuttamasta tätä toimintoa itsenäisesti, koska tämä menetelmä on optimoitu vähentämään palautusviestintöjä.
+Käytöstä poistaminen napsautuksen yhteydessä auttaa paitsi optimoimaan toimintojen käsittelyä myös välttämään sen, että kehittäjän tarvitsee toteuttaa tämä toiminta itse. Tämä metodi on optimoitu vähentämään viestintäkierroksia.
 :::
 
-## Tyylittely {#styling}
+## Tyylien määrittäminen {#styling}
 
 ### Teemat {#themes}
 
-`Nappi`-komponentit tarjoavat <JavadocLink type="foundation" location="com/webforj/component/button/ButtonTheme">14 erilaista teemaa</JavadocLink>, jotka on sisäänrakennettu nopeaa tyylittelyä varten ilman CSS:n käyttöä. Nämä teemat ovat ennalta määriteltyjä tyylejä, joita voidaan soveltaa nappeihin niiden ulkonäön ja visuaalisen esityksen muuttamiseksi. Ne tarjoavat nopean ja johdonmukaisen tavan mukauttaa nappejen ulkoasua sovelluksessa.
+`Button`-komponenteissa on <JavadocLink type="foundation" location="com/webforj/component/button/ButtonTheme">14 valmista teemaa </JavadocLink>, joiden avulla tyyliä voi muuttaa nopeasti ilman CSS:ää. Teemat ovat ennalta määritettyjä tyylejä, joita voidaan käyttää painikkeiden ulkoasun ja visuaalisen esitystavan muuttamiseen. Niiden avulla painikkeiden ulkoasua voi mukauttaa nopeasti ja yhdenmukaisesti koko sovelluksessa.
 
-Vaikka eri teemoille on monia käyttötarkoituksia, joitakin esimerkkejä ovat:
+Eri teemoja voidaan käyttää moniin tarkoituksiin. Esimerkkejä käyttökohteista:
 
-  - **Vaarallinen**: Paras toiminnoille, joilla on vakavia seurauksia, kuten täytettyjen tietojen tyhjentäminen tai tilin/tietojen pysyvä poistaminen.
-  - **Oletus**: Sopii sovelluksessa käytettäville toiminnoille, joilla ei ole erityistä huomiota vaativia ominaisuuksia ja jotka ovat yleisiä, kuten asetusten vaihtaminen.
-  - **Pääasiallinen**: Sopii pääasialliseksi "toimintokutsuksi" sivulla, kuten rekisteröitymiselle, muutosten tallentamiselle tai siirtymiselle toiselle sivulle.
-  - **Onnistuminen**: Erinomainen kuvaamaan jotakin, joka on onnistuneesti saatu päätökseen sovelluksessa, kuten lomakkeen lähettäminen tai rekisteröitymisprosessin loppuun saattaminen. Onnistumisteema voidaan ohjelmallisesti soveltaa, kun onnistunut toiminto on suoritettu.
-  - **Varoitus**: Hyödyllinen osoittamaan, että käyttäjä on aikeissa suorittaa mahdollisesti riskialtista toimintoa, kuten siirtymistä sivulta, jolla ei ole tallennettuja muutoksia. Nämä toiminnot ovat usein vähemmän vaikutusvaltaisia kuin ne, jotka käyttäisivät vaarallista teemaa.
-  - **Harmaa**: Hyvä hienovaraisille toimille, kuten vähäisille asetuksille tai toimille, jotka ovat enemmän lisätoimintoja sivulla, eivätkä ole osa päätoiminnallisuutta.
-  - **Tiedot**: Hyvä tarjoamaan käyttäjälle lisäselvyyksiä.
+  - **Danger**: Sopii toimintoihin, joilla on vakavia seurauksia, kuten täytettyjen tietojen tyhjentämiseen tai tilin tai tietojen pysyvään poistamiseen.
+  - **Default**: Sopii sovelluksen yleisiin toimintoihin, jotka eivät vaadi erityistä huomiota, kuten asetuksen vaihtamiseen.
+  - **Primary**: Sopii sivun tärkeimmäksi toimintakehotteeksi, kuten rekisteröitymiselle, muutosten tallentamiselle tai seuraavalle sivulle siirtymiselle.
+  - **Success**: Sopii sovelluksen toiminnon onnistuneen suorittamisen havainnollistamiseen, esimerkiksi lomakkeen lähettämisen tai rekisteröitymisprosessin valmistumisen yhteydessä. Success-teeman voi ottaa käyttöön ohjelmallisesti, kun toiminto on onnistunut.
+  - **Warning**: Hyödyllinen, kun halutaan ilmoittaa, että käyttäjä on suorittamassa mahdollisesti riskialtista toimintoa, kuten siirtymässä pois sivulta, jolla on tallentamattomia muutoksia. Tällaiset toiminnot ovat usein vähemmän merkittäviä kuin Danger-teemaa käyttävät toiminnot.
+  - **Gray**: Sopii hillittyihin toimintoihin, kuten pieniin asetuksiin tai sivun täydentäviin toimintoihin, jotka eivät kuulu sen päätoiminnallisuuteen.
+  - **Info**: Sopii lisätietojen antamiseen käyttäjälle.
 
-Alla on esimerkkejä painikkeista, joihin on sovellettu kaikkia tuettuja teemoja: <br/>
+Alla on esimerkkejä painikkeista, joissa on käytössä eri tuetut teemat: <br/>
 
 <ComponentDemo
 path='/webforj/buttonthemes'
 files={['src/main/java/com/webforj/samples/views/button/ButtonThemesView.java']}
-height='175px'
+height='350px'
 />
 
 ### Koot {#expanses}
-Seuraavat <JavadocLink type="foundation" location="com/webforj/component/Expanse"> Koot </JavadocLink> -arvot mahdollistavat nopean tyylittelyn ilman CSS:n käyttöä. Tämä mahdollistaa napin ulottuvuuksien muokkaamisen ilman, että niitä tarvitsee asettaa erikseen. Tyylittelyn yksinkertaistamisen lisäksi se auttaa luomaan ja ylläpitämään yhtenäisyyttä sovelluksessasi. Oletusarvoinen `Nappi`-koko on `Expanse.MEDIUM`.
+Seuraavilla <JavadocLink type="foundation" location="com/webforj/component/Expanse">kokoluokka-arvoilla</JavadocLink> voit määrittää tyylin nopeasti ilman CSS:ää. Niiden avulla voit muuttaa painikkeen mittoja ilman, että niitä tarvitsee määrittää erikseen tyyleillä. Tyylien määrittämisen yksinkertaistamisen lisäksi kokoluokat auttavat pitämään sovelluksen ulkoasun yhdenmukaisena. `Button`-komponentin oletuskoko on `Expanse.MEDIUM`.
 
-Eri kokoja käytetään usein eri tarkoituksiin:
-  - **Suuremmat** kokoarvot sopivat painikkeille, joiden tulisi kiinnittää huomiota, korostaa toiminnallisuutta tai olla keskeisiä sovelluksen tai sivun toiminnallisuudessa.
-  - **Keskikokoiset** napit, oletuskoko, tulisi olla painikkeiden standardikoko. Näiden nappien toiminnot eivät tulisi olla enempää eivätkä vähempää kriittisiä kuin vastaavat komponentit.
-  - **Pienemmät** kokoarvot tulisi varata painikkeille, joilla ei ole keskeisiä käytöksiä sovelluksessa, ja jotka palvelevat enemmän lisä- tai käyttökelpoisia rooleja, eivätkä ole tärkeitä käyttäjien vuorovaikutuksessa. Tämä sisältää `Nappi`-komponentit, joita käytetään vain kuvakkeiden kanssa käyttökelpoisiin tarkoituksiin.
+Eri käyttötarkoituksiin sopivat usein eri koot:
+  - **Suuret** kokoluokka-arvot sopivat painikkeille, joiden pitää herättää huomiota, korostaa toiminnallisuutta tai jotka ovat olennainen osa sovelluksen tai sivun keskeistä toiminnallisuutta.
+  - **Keskikokoiset** painikkeet ovat oletuskokoisia ja niiden tulisi olla painikkeiden vakiokoko. Niiden toimintojen ei tulisi olla vastaavia komponentteja tärkeämpiä tai vähemmän tärkeitä.
+  - **Pieniä** kokoluokka-arvoja tulisi käyttää painikkeissa, joiden toiminnallisuus ei ole olennainen osa sovellusta ja joilla on pikemminkin täydentävä tai käytännöllinen rooli kuin tärkeä osa käyttäjän vuorovaikutusta. Tähän kuuluvat `Button`-komponentit, joita käytetään vain kuvakkeiden kanssa käytännön syistä.
 
-Alla ovat eri koot, joita tuetaan `Nappi`-komponentille: <br/>
+Alla ovat `Button`-komponentin tukemat koot: <br/>
 
 <ComponentDemo
 path='/webforj/buttonexpanses'
@@ -133,18 +133,19 @@ files={['src/main/java/com/webforj/samples/views/button/ButtonExpansesView.java'
 height='200px'
 />
 
-<TableBuilder name="Nappi" />
+<TableBuilder name="Button" />
 
 ## Parhaat käytännöt {#best-practices}
 
-Varmistaaksesi optimaalinen käyttäjäkokemus käytettäessä `Nappi`-komponenttia, harkitse seuraavia parhaita käytäntöjä:
+Varmista optimaalinen käyttökokemus `Button`-komponenttia käyttäessäsi ottamalla huomioon seuraavat parhaat käytännöt:
 
-1. **Oikea teksti**: Käytä selkeää ja ytimekästä tekstiä `Nappi`-komponentissasi, jotta se antaa selkeän käsityksen sen tarkoituksesta.
+1. **Selkeä teksti**: Käytä `Button`-komponentin tekstissä selkeää ja ytimekästä ilmaisua, joka kertoo sen tarkoituksen.
 
-2. **Sopiva visuaalinen tyylittely**: Harkitse napin visuaalista tyyliä ja teemaa varmistaaksesi johdonmukaisuuden sovelluksesi suunnittelussa. Esimerkiksi:
-  > - "Peruuta" `Nappi`-komponentin tulisi olla tyyliltään sopiva teema tai CSS-tyyli, jotta käyttäjät ovat varmoja siitä, että he haluavat peruuttaa toiminnon
-  > - "Vahvista" -nappilla olisi erilainen tyyli kuin "Peruuta" -nappilla, mutta se erottuu silti varmistaakseen, että käyttäjät tietävät tämän olevan erityinen toiminto.
+2. **Tarkoituksenmukainen visuaalinen tyyli**: Valitse `Button`-komponentille visuaalinen tyyli ja teema, jotka sopivat sovelluksesi ulkoasuun. Esimerkiksi:
+  > - Peruuta-`Button`-komponentissa tulee käyttää sopivaa teemaa tai CSS-tyyliä, jotta käyttäjä tietää varmasti peruuttavansa toiminnon.
+  > - Vahvista-`Button`-komponentin tyylin tulee olla erilainen kuin Peruuta-painikkeen, mutta sen tulee erottua vastaavasti, jotta käyttäjä tunnistaa sen erityiseksi toiminnoksi.
 
-3. **Tehokas tapahtumankäsittely**: Käsittele `Nappi`-tapahtumia tehokkaasti ja tarjoa käyttäjille asianmukaista palautetta. Viittaa [Tapahtumat](../building-ui/events) tarkastellaksesi tehokkaita tapahtumien lisäämis käytäntöjä.
+3. **Tehokas tapahtumien käsittely**: Käsittele `Button`-tapahtumat tehokkaasti ja anna käyttäjille asianmukaista palautetta. Katso [Tapahtumat](../building-ui/events), josta löydät ohjeita tapahtumien tehokkaaseen lisäämiseen.
 
-4. **Testaus ja saavutettavuus**: Testaa napin käyttäytymistä eri skenaarioissa, kuten silloin, kun se on poistettu käytöstä tai saa fokuksen, varmistaaksesi sujuvan käyttäjäkokemuksen. Noudata saavutettavuusohjeita varmistaaksesi, että `Nappi` on käytettävissä kaikille käyttäjille, mukaan lukien ne, jotka käyttävät apuvälineitä.
+4. **Testaus ja saavutettavuus**: Testaa painikkeen toimintaa eri tilanteissa, esimerkiksi silloin, kun se on poistettu käytöstä tai saa kohdistuksen, jotta käyttökokemus olisi sujuva.
+Noudata saavutettavuusohjeita, jotta `Button`-komponentti on kaikkien käyttäjien käytettävissä, myös avustavia teknologioita käyttävien.

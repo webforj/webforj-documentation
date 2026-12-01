@@ -6,42 +6,43 @@ description: >-
   Größen, Präfix- und Suffixsymbolen sowie deaktiviertem Zustand.
 _i18n_title_hash: 87b7760f14fbff78d8819291f36ab9a0
 _i18n_description_hash: c583543628d123061cd0f7d65f964bea
-_i18n_hash: 31fa93b60126cba6b26198da5a5c15b5
+_i18n_hash: a4311bdb0cb2be768804e79cc05fd539
 ---
 <DocChip chip="shadow" />
 <DocChip chip="name" label="dwc-button" />
 <DocChip chip='since' label='23.02' />
 <JavadocLink type="foundation" location="com/webforj/component/button/Button" top='true'/>
 
-Ein `Button` ist ein klickbares Element, das eine Aktion auslöst, wenn es gedrückt wird. Er kann Text, Icons oder eine Kombination aus beidem anzeigen. Buttons unterstützen mehrere visuelle Themen und Größen und können deaktiviert werden, um die Interaktion während langwieriger Operationen oder wenn bestimmte Bedingungen nicht erfüllt sind, zu verhindern.
+Ein `Button` ist ein anklickbares Element, das beim Drücken eine Aktion auslöst. Es kann Text, Symbole oder eine Kombination aus beidem anzeigen. Schaltflächen unterstützen mehrere visuelle Designs und Größen und können deaktiviert werden, um Interaktionen während lang andauernder Vorgänge oder bei nicht erfüllten Bedingungen zu verhindern.
 
 <!-- INTRO_END -->
 
-## Verwendungen {#usages}
+## Anwendungsfälle {#usages}
 
-Die `Button`-Klasse ist eine vielseitige Komponente, die häufig in verschiedenen Situationen verwendet wird, in denen Benutzerinteraktionen und Aktionen ausgelöst werden müssen. Hier sind einige typische Szenarien, in denen Sie möglicherweise einen Button in Ihrer Anwendung benötigen:
+Die Klasse `Button` ist eine vielseitige Komponente, die häufig in verschiedenen Situationen zum Einsatz kommt, in denen Benutzerinteraktionen und Aktionen ausgelöst werden müssen. Hier sind einige typische Szenarien, in denen Sie in Ihrer Anwendung eine Schaltfläche benötigen könnten:
 
-1. **Formularübermittlung**: Buttons werden oft verwendet, um Formulardaten zu übermitteln. Zum Beispiel können Sie in einer Anwendung verwenden:
+1. **Formularübermittlung**: Schaltflächen werden häufig zum Übermitteln von Formulardaten verwendet. Zum Beispiel können Sie in einer Anwendung Folgendes verwenden:
 
-  > - Einen "Absenden"-Button, um Daten an den Server zu senden
-  > - Einen "Zurücksetzen"-Button, um Informationen, die bereits im Formular vorhanden sind, zu entfernen 
+  > - Eine Schaltfläche „Absenden“, um Daten an den Server zu senden
+  > - Eine Schaltfläche „Leeren“, um bereits im Formular vorhandene Informationen zu entfernen
 
-2. **Benutzeraktionen**: Buttons werden verwendet, um es Benutzern zu ermöglichen, spezifische Aktionen innerhalb der Anwendung auszuführen. Zum Beispiel können Sie einen Button mit der Bezeichnung haben:
 
-  > - "Löschen", um die Löschung eines ausgewählten Elements einzuleiten
-  > - "Speichern", um Änderungen an einem Dokument oder einer Seite zu speichern.
+2. **Benutzeraktionen**: Schaltflächen ermöglichen es Benutzern, bestimmte Aktionen innerhalb der Anwendung auszuführen. Sie könnten beispielsweise eine Schaltfläche mit der Beschriftung:
 
-3. **Bestätigungsdialoge**: Buttons sind oft in [`Dialog`](../components/dialog)-Komponenten enthalten, die für verschiedene Zwecke erstellt wurden, um Benutzern Optionen zur Bestätigung oder zum Abbrechen einer Aktion oder jeder anderen Funktionalität zu bieten, die in dem von Ihnen verwendeten [`Dialog`](../components/dialog) integriert ist.
+  > - „Löschen“, um das Löschen eines ausgewählten Elements einzuleiten
+  > - „Speichern“, um Änderungen an einem Dokument oder einer Seite zu speichern.
 
-4. **Interaktionsauslöser**: Buttons können als Auslöser für Interaktionen oder Ereignisse innerhalb der Anwendung dienen. Durch Klicken auf einen Button können Benutzer komplexe Aktionen einleiten oder Animationen auslösen, Inhalte aktualisieren oder die Anzeige anpassen.
+3. **Bestätigungsdialoge**: Schaltflächen werden häufig in [`Dialog`](../components/dialog)-Komponenten für verschiedene Zwecke verwendet. Sie bieten Benutzern die Möglichkeit, eine Aktion zu bestätigen oder abzubrechen, oder andere Funktionen auszuführen, die im verwendeten [`Dialog`](../components/dialog) integriert sind.
 
-5. **Navigation**: Buttons können für Navigationszwecke verwendet werden, z. B. um zwischen verschiedenen Abschnitten oder Seiten innerhalb einer Anwendung zu wechseln. Navigationsbuttons könnten Folgendes enthalten:
+4. **Interaktionsauslöser**: Schaltflächen können als Auslöser für Interaktionen oder Ereignisse innerhalb der Anwendung dienen. Durch Klicken auf eine Schaltfläche können Benutzer komplexe Aktionen einleiten oder Animationen auslösen, Inhalte aktualisieren oder die Anzeige aktualisieren.
 
-  > - "Weiter" - Führt den Benutzer zur nächsten Seite oder zum nächsten Abschnitt der aktuellen Anwendung oder Seite.
-  > - "Zurück" - Führt den Benutzer zur vorherigen Seite der Anwendung oder des Abschnitts zurück, in dem er sich befindet.
-  > - "Zurück" - Führt den Benutzer zum ersten Teil der Anwendung oder Seite zurück, in der er sich befindet.
+5. **Navigation**: Schaltflächen können zur Navigation verwendet werden, beispielsweise um zwischen verschiedenen Abschnitten oder Seiten innerhalb einer Anwendung zu wechseln. Zu den Navigationsschaltflächen gehören etwa:
 
-Das folgende Beispiel demonstriert Buttons, die für die Formularübermittlung und das Leeren von Eingaben verwendet werden:
+  > - „Weiter“ – Bringt den Benutzer zur nächsten Seite oder zum nächsten Abschnitt der aktuellen Anwendung oder Seite.
+  > - „Zurück“ – Bringt den Benutzer zur vorherigen Seite der Anwendung oder des Abschnitts zurück, in dem er sich befindet.
+  > - „Zum Anfang“ – Bringt den Benutzer zum ersten Teil der Anwendung oder Seite zurück, in der er sich befindet.
+
+Das folgende Beispiel zeigt Schaltflächen zum Übermitteln eines Formulars und zum Leeren von Eingaben:
 
 <ComponentDemo
 path='/webforj/button'
@@ -49,20 +50,20 @@ files={['src/main/java/com/webforj/samples/views/button/ButtonView.java']}
 height='300px'
 />
 
-## Hinzufügen von Icons zu Buttons <DocChip chip='since' label='24.11' /> {#adding-icons-to-buttons-docchip-chipsince-label2411-}
+## Symbole zu Schaltflächen hinzufügen <DocChip chip='since' label='24.11' /> {#adding-icons-to-buttons-docchip-chipsince-label2411-}
 
-Das Einfügen eines Icons in einen Button kann das Design Ihrer App erheblich verbessern und es den Benutzern ermöglichen, schnell umsetzbare Elemente auf dem Bildschirm zu erkennen. Die [`Icon`](./icon.md)-Komponente bietet eine große Auswahl an Icons zur Auswahl.
+Ein Symbol in eine Schaltfläche einzufügen, kann das Design Ihrer App erheblich verbessern und Benutzern helfen, Aktionen auf dem Bildschirm schnell zu erkennen. Die Komponente [`Icon`](./icon.md) bietet eine große Auswahl an Symbolen.
 
-Durch die Verwendung der Methoden `setPrefixComponent()` und `setSuffixComponent()` haben Sie die Flexibilität zu bestimmen, ob ein `Icon` vor oder nach dem Text auf einem Button erscheinen soll. Alternativ kann die Methode `setIcon()` verwendet werden, um ein `Icon` nach dem Text, aber vor dem `suffix`-Slot des Buttons hinzuzufügen.
+Mit den Methoden `setPrefixComponent()` und `setSuffixComponent()` können Sie festlegen, ob ein `Icon` vor oder nach dem Text auf einer Schaltfläche angezeigt werden soll. Alternativ können Sie mit der Methode `setIcon()` ein `Icon` nach dem Text, aber vor dem `suffix`-Slot der Schaltfläche hinzufügen.
 
-<!-- Fügen Sie dies wieder hinzu, sobald das Icon zusammengeführt wurde -->
-<!-- Informationen zur Konfiguration und Anpassung von Icons finden Sie auf der Seite [Icon-Komponente](../components/icon). -->
+<!-- Add this back in once Icon has been merged -->
+<!-- Refer to the [Icon component](../components/icon) page for more information on configuring and customizing icons. -->
 
 :::tip
-Standardmäßig erbt ein `Icon` das Thema und die Größe des Buttons.
+Standardmäßig übernimmt ein `Icon` das Design und die Größe der Schaltfläche.
 :::
 
-Im Folgenden finden Sie Beispiele für Buttons mit Text links und rechts sowie einen Button mit nur einem Icon:
+Unten sehen Sie Beispiele für Schaltflächen mit Text links und rechts sowie eine Schaltfläche, die nur ein Symbol enthält:
 
 <ComponentDemo
 path='/webforj/buttonicon'
@@ -72,58 +73,58 @@ height='200px'
 
 ### Namen {#names}
 
-Die `Button`-Komponente verwendet Namen, die für die Barrierefreiheit genutzt werden. Wenn ein Name nicht ausdrücklich festgelegt ist, wird stattdessen das Label des `Buttons` verwendet. Einige Icons haben jedoch keine Labels und zeigen nur nicht-textuelle Elemente wie Icons an. In diesem Fall ist es sinnvoll, die Methode `setName()` zu verwenden, um sicherzustellen, dass die erstellte `Button`-Komponente den Standards für die Barrierefreiheit entspricht.
+Die Komponente `Button` verwendet Namen für die Barrierefreiheit. Wenn kein Name explizit festgelegt wurde, wird stattdessen die Beschriftung des `Button` verwendet. Einige Symbole haben jedoch keine Beschriftung und zeigen nur nicht-textuelle Elemente wie Symbole an. In diesem Fall empfiehlt es sich, die Methode `setName()` zu verwenden, damit die erstellte Komponente `Button` den Barrierefreiheitsstandards entspricht.
 
-## Deaktivieren eines Buttons {#disabling-a-button}
+## Eine Schaltfläche deaktivieren {#disabling-a-button}
 
-Button-Komponenten sowie viele andere können deaktiviert werden, um einem Benutzer zu signalisieren, dass eine bestimmte Aktion noch nicht oder nicht mehr verfügbar ist. Ein deaktivierter Button verringert die Opazität des Buttons und ist für alle Button-Themen und -Größen verfügbar.
+Wie viele andere Komponenten können auch `Button`-Komponenten deaktiviert werden, um Benutzern zu zeigen, dass eine bestimmte Aktion noch nicht oder nicht mehr verfügbar ist. Bei einer deaktivierten Schaltfläche wird die Deckkraft verringert. Diese Möglichkeit steht für alle Designs und Größen der Schaltfläche zur Verfügung.
 
 <ComponentDemo
 path='/webforj/buttondisable'
 files={['src/main/java/com/webforj/samples/views/button/ButtonDisableView.java']}
 />
 
-Das Deaktivieren eines Buttons kann jederzeit im Code über die <JavadocLink type="foundation" location="com/webforj/component/HasEnable" code='true'>setEnabled(boolean enabled)</JavadocLink>-Funktion erfolgen. Zur zusätzlichen Bequemlichkeit kann ein Button auch bei einem Klick deaktiviert werden, indem die integrierte <JavadocLink type="foundation" location="com/webforj/component/button/Button" code='true' suffix='#setDisableOnClick(java.lang.Boolean)'>setDisabledOnClick(boolean enabled)</JavadocLink>-Funktion verwendet wird.
+Eine Schaltfläche kann jederzeit im Code mit der Funktion <JavadocLink type="foundation" location="com/webforj/component/HasEnable" code='true'>setEnabled(boolean enabled)</JavadocLink> deaktiviert werden. Für zusätzlichen Komfort kann eine Schaltfläche auch nach dem Anklicken mit der integrierten Funktion <JavadocLink type="foundation" location="com/webforj/component/button/Button" code='true' suffix='#setDisableOnClick(java.lang.Boolean)'>setDisabledOnClick(boolean enabled)</JavadocLink> deaktiviert werden.
 
-In einigen Fällen löst ein Klick auf einen Button eine langwierige Aktion aus. Das Deaktivieren des Buttons, bis Ihre App die Aktion verarbeitet hat, verhindert, dass der Benutzer den Button mehrmals anklickt, insbesondere in Umgebungen mit hoher Latenz.
+In manchen Fällen löst ein Klick auf eine Schaltfläche einen lang andauernden Vorgang aus. Wird die Schaltfläche deaktiviert, bis Ihre App den Vorgang abgeschlossen hat, kann der Benutzer nicht mehrfach darauf klicken. Das ist besonders in Umgebungen mit hoher Latenz hilfreich.
 
 :::tip
-Das Deaktivieren mit einem Klick hilft nicht nur dabei, die Verarbeitung von Aktionen zu optimieren, sondern verhindert auch, dass der Entwickler dieses Verhalten selbst implementieren muss, da diese Methode optimiert wurde, um die Kommunikationsrunden zu reduzieren.
+Die Deaktivierung nach einem Klick hilft nicht nur dabei, die Verarbeitung von Aktionen zu optimieren, sondern erspart Entwicklern auch die Implementierung dieses Verhaltens. Die Methode wurde so optimiert, dass die Kommunikation mit Rückfragen reduziert wird.
 :::
 
-## Styling {#styling}
+## Gestaltung {#styling}
 
-### Themen {#themes}
+### Designs {#themes}
 
-`Button`-Komponenten verfügen über <JavadocLink type="foundation" location="com/webforj/component/button/ButtonTheme">14 diskrete Themen</JavadocLink>, die für schnelles Styling ohne Einsatz von CSS integriert sind. Diese Themen sind vordefinierte Stile, die auf Buttons angewendet werden können, um deren Erscheinungsbild und visuelle Präsentation zu ändern. Sie bieten eine schnelle und konsistente Möglichkeit, das Aussehen von Buttons in einer Anwendung anzupassen.
+`Button`-Komponenten verfügen über <JavadocLink type="foundation" location="com/webforj/component/button/ButtonTheme">14 integrierte, klar definierte Designs</JavadocLink>, die eine schnelle Gestaltung ohne CSS ermöglichen. Diese vordefinierten Stile können auf Schaltflächen angewendet werden, um ihr Aussehen und ihre visuelle Darstellung zu ändern. Sie bieten eine schnelle und einheitliche Möglichkeit, das Erscheinungsbild von Schaltflächen in einer Anwendung anzupassen.
 
-Es gibt viele Anwendungsfälle für jedes der verschiedenen Themen, einige Beispiele sind:
+Die verschiedenen Designs eignen sich für viele Anwendungsfälle. Einige Beispiele:
 
-  - **Gefahr**: Am besten geeignet für Aktionen mit schwerwiegenden Konsequenzen, wie das Löschen ausgefüllter Informationen oder das dauerhafte Löschen eines Kontos/Daten.
-  - **Standard**: Geeignet für Aktionen innerhalb einer Anwendung, die keine besondere Aufmerksamkeit erfordern und allgemein sind, wie das Umschalten einer Einstellung.
-  - **Primär**: Geeignet als Haupt-"Call-to-Action" auf einer Seite, wie die Anmeldung, das Speichern von Änderungen oder das Fortsetzen zur nächsten Seite.
-  - **Erfolg**: Hervorragend zur visualisierung des erfolgreichen Abschlusses eines Elements in einer Anwendung, wie die Einreichung eines Formulars oder den Abschluss eines Anmeldevorgangs. Das Erfolgsthema kann programmgesteuert angewendet werden, sobald eine erfolgreiche Aktion abgeschlossen wurde.
-  - **Warnung**: Nützlich, um anzuzeigen, dass ein Benutzer dabei ist, eine potenziell riskante Aktion durchzuführen, wie das Navigieren von einer Seite mit nicht gespeicherten Änderungen. Diese Aktionen sind oft weniger schwerwiegend als solche, die das Gefahr-Thema verwenden.
-  - **Grau**: Gut für subtile Aktionen, wie geringfügige Einstellungen oder Aktionen, die ergänzend zu einer Seite sind und keinen Teil der Hauptfunktionalität darstellen.
-  - **Info**: Gut, um einem Benutzer zusätzliche, klärende Informationen bereitzustellen.
+  - **Danger**: Am besten geeignet für Aktionen mit schwerwiegenden Folgen, etwa das Löschen ausgefüllter Informationen oder das dauerhafte Löschen eines Kontos oder von Daten.
+  - **Default**: Geeignet für allgemeine Aktionen in einer Anwendung, die keine besondere Aufmerksamkeit erfordern, etwa das Umschalten einer Einstellung.
+  - **Primary**: Geeignet als wichtigste Handlungsaufforderung auf einer Seite, etwa zum Registrieren, Speichern von Änderungen oder Fortfahren zu einer anderen Seite.
+  - **Success**: Ideal, um den erfolgreichen Abschluss eines Vorgangs in einer Anwendung hervorzuheben, etwa das Übermitteln eines Formulars oder den Abschluss eines Registrierungsvorgangs. Das Success-Design kann programmatisch angewendet werden, sobald eine Aktion erfolgreich abgeschlossen wurde.
+  - **Warning**: Nützlich, um darauf hinzuweisen, dass ein Benutzer eine potenziell riskante Aktion ausführt, etwa das Verlassen einer Seite mit nicht gespeicherten Änderungen. Diese Aktionen haben oft weniger schwerwiegende Folgen als Aktionen, für die das Danger-Design verwendet würde.
+  - **Gray**: Gut geeignet für dezente Aktionen, etwa für kleinere Einstellungen oder ergänzende Aktionen, die nicht zur Hauptfunktionalität einer Seite gehören.
+  - **Info**: Gut geeignet, um Benutzern zusätzliche erläuternde Informationen bereitzustellen.
 
-Im Folgenden sind Beispielbuttons mit jedem der unterstützten Themen abgebildet: <br/>
+Unten sehen Sie Beispielschaltflächen mit allen unterstützten Designs: <br/>
 
 <ComponentDemo
 path='/webforj/buttonthemes'
 files={['src/main/java/com/webforj/samples/views/button/ButtonThemesView.java']}
-height='175px'
+height='350px'
 />
 
 ### Größen {#expanses}
-Die folgenden <JavadocLink type="foundation" location="com/webforj/component/Expanse">Expanse-Werte</JavadocLink> ermöglichen schnelles Styling ohne CSS. Dies ermöglicht die Manipulation der Abmessungen des Buttons, ohne sie explizit über ein Styling festlegen zu müssen. Neben der Vereinfachung des Stylings hilft es auch, eine Einheitlichkeit in Ihrer Anwendung zu schaffen und aufrechtzuerhalten. Die Standardgröße für den `Button` ist `Expanse.MEDIUM`.
+Die folgenden Werte von <JavadocLink type="foundation" location="com/webforj/component/Expanse"> Expanses </JavadocLink> ermöglichen eine schnelle Gestaltung ohne CSS. Damit können die Abmessungen der Schaltfläche angepasst werden, ohne sie explizit über Stilregeln festlegen zu müssen. Das vereinfacht nicht nur die Gestaltung, sondern trägt auch zu einem einheitlichen Erscheinungsbild Ihrer Anwendung bei. Die Standardgröße von `Button` ist `Expanse.MEDIUM`.
 
-Unterschiedliche Größen sind oft für unterschiedliche Verwendungen geeignet:
-  - **Größere** Expansionswerte eignen sich für Buttons, die Aufmerksamkeit erregen, Funktionalität betonen oder für die Kernfunktionalität einer Anwendung oder Seite von wesentlicher Bedeutung sind.
-  - **Mittlere** Expansionsbuttons, die Standardgröße, sollten die Standardgröße für Buttons sein. Die Funktionen dieser Buttons sollten weder wichtiger noch weniger wichtig sein als ähnliche Komponenten.
-  - **Kleinere** Expansionswerte sollten für Buttons verwendet werden, die keine integralen Verhaltensweisen in der Anwendung aufweisen und eine eher ergänzende oder utilitaristische Rolle spielen, anstatt eine wichtige Rolle bei der Benutzerinteraktion zu spielen. Dies umfasst `Button`-Komponenten, die nur mit Icons für utilitaristische Zwecke verwendet werden.
+Für verschiedene Anwendungsfälle eignen sich unterschiedliche Größen:
+  - **Große** Größen eignen sich für Schaltflächen, die Aufmerksamkeit auf sich ziehen, Funktionen hervorheben oder für die Kernfunktionalität einer Anwendung oder Seite wesentlich sind.
+  - **Mittlere** Schaltflächen sind die Standardgröße. Ihre Funktionen sollten nicht wichtiger oder unwichtiger sein als die ähnlicher Komponenten.
+  - **Kleine** Größen sollten für Schaltflächen verwendet werden, die keine wesentlichen Funktionen in der Anwendung erfüllen und eher eine ergänzende oder praktische Rolle spielen, statt für die Benutzerinteraktion entscheidend zu sein. Dazu gehören `Button`-Komponenten, die ausschließlich mit Symbolen für praktische Zwecke verwendet werden.
 
-Nachfolgend sind die verschiedenen unterstützten Expanswerte für die `Button`-Komponente aufgeführt: <br/>
+Unten sind die verschiedenen Größen aufgeführt, die die Komponente `Button` unterstützt: <br/>
 
 <ComponentDemo
 path='/webforj/buttonexpanses'
@@ -133,16 +134,17 @@ height='200px'
 
 <TableBuilder name="Button" />
 
-## Beste Praktiken {#best-practices}
+## Bewährte Vorgehensweisen {#best-practices}
 
-Um ein optimales Benutzererlebnis bei der Verwendung der `Button`-Komponente sicherzustellen, beachten Sie die folgenden besten Praktiken:
+Beachten Sie die folgenden bewährten Vorgehensweisen, um mit der Komponente `Button` eine optimale Benutzererfahrung zu gewährleisten:
 
-1. **Eindeutiger Text**: Verwenden Sie klaren und prägnanten Text innerhalb Ihrer `Button`-Komponente, um eine klare Angabe über deren Zweck zu geben.
+1. **Passender Text**: Verwenden Sie in Ihrer `Button`-Komponente einen klaren und prägnanten Text, der ihren Zweck eindeutig vermittelt.
 
-2. **Angemessene visuelle Gestaltung**: Berücksichtigen Sie die visuelle Gestaltung und das Thema des `Buttons`, um die Konsistenz mit dem Design Ihrer Anwendung sicherzustellen. Zum Beispiel:
-  > - Eine "Abbrechen"-`Button`-Komponente sollte mit dem entsprechenden Thema oder CSS-Styling gestaltet werden, um sicherzustellen, dass die Benutzer sicher sind, dass sie eine Aktion abbrechen möchten.
-  > - Ein "Bestätigen"-`Button` würde eine andere Gestaltung aufweisen als ein "Abbrechen"-Button, sollte jedoch ebenfalls hervorstechen, um sicherzustellen, dass die Benutzer wissen, dass dies eine spezielle Aktion ist.
+2. **Angemessene visuelle Gestaltung**: Achten Sie auf das visuelle Design und das Design der `Button`-Komponente, damit sie zum Erscheinungsbild Ihrer Anwendung passt. Zum Beispiel:
+  > - Eine `Button`-Komponente mit der Beschriftung „Abbrechen“ sollte ein passendes Design oder passende CSS-Stile verwenden, damit Benutzer sicher erkennen, dass sie eine Aktion abbrechen möchten.
+  > - Eine `Button`-Komponente mit der Beschriftung „Bestätigen“ sollte anders gestaltet sein als eine Schaltfläche „Abbrechen“, aber ebenfalls hervorstechen, damit Benutzer erkennen, dass es sich um eine besondere Aktion handelt.
 
-3. **Effiziente Ereignisverarbeitung**: Verarbeiten Sie `Button`-Ereignisse effizient und geben Sie geeignetes Feedback an die Benutzer. Siehe [Ereignisse](../building-ui/events) für einen Überblick über effiziente Ereignisverhalten hinzuzufügen.
+3. **Effiziente Ereignisbehandlung**: Behandeln Sie `Button`-Ereignisse effizient und geben Sie Benutzern angemessenes Feedback. Unter [Ereignisse](../building-ui/events) finden Sie Hinweise zum effizienten Hinzufügen von Ereignissen.
 
-4. **Testen und Barrierefreiheit**: Testen Sie das Verhalten des Buttons in verschiedenen Szenarien, z. B. wenn er deaktiviert ist oder den Fokus erhält, um ein reibungsloses Benutzererlebnis zu gewährleisten. Beachten Sie die Richtlinien zur Barrierefreiheit, um sicherzustellen, dass der `Button` für alle Benutzer zugänglich ist, einschließlich solcher, die auf unterstützende Technologien angewiesen sind.
+4. **Tests und Barrierefreiheit**: Testen Sie das Verhalten der Schaltfläche in verschiedenen Situationen, etwa wenn sie deaktiviert ist oder den Fokus erhält, um eine reibungslose Benutzererfahrung zu gewährleisten.
+Beachten Sie die Richtlinien zur Barrierefreiheit, damit die `Button`-Komponente für alle Benutzer nutzbar ist, auch für diejenigen, die auf assistive Technologien angewiesen sind.
