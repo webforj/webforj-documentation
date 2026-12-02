@@ -2,6 +2,33 @@
 const codeTheme = require('./src/theme/prism-dwc-theme');
 const { addRelatedPosts } = require('./config/blog-related-posts');
 const megaMenus = require('./config/navbar-menus');
+const fs = require('fs');
+const path = require('path');
+
+/**
+ * The release post for a version, such as /blog/whats-new-v26.03 for 26.03 or
+ * 26.03.1. Falls back to the GitHub release page while no post has that slug.
+ */
+function releaseNotesHref(version) {
+  const minor = (version.match(/^\d+\.\d+/) || [])[0];
+  const fallback = 'https://github.com/webforj/webforj/releases/latest';
+  if (!minor) {
+    return fallback;
+  }
+  const slug = `whats-new-v${minor}`;
+  const blogDir = path.join(__dirname, 'blog');
+  const published = fs.readdirSync(blogDir, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .some((entry) => {
+      const dir = path.join(blogDir, entry.name);
+      return fs.readdirSync(dir)
+        .filter((file) => /\.mdx?$/.test(file))
+        .some((file) => fs.readFileSync(path.join(dir, file), 'utf8')
+          .split('\n')
+          .some((line) => line.trim() === `slug: ${slug}`));
+    });
+  return published ? `/blog/${slug}` : fallback;
+}
 
 /** Resolves the webforJ version, fetching from GitHub if the build version is a SNAPSHOT. */
 async function resolveWebforjVersion() {
@@ -25,6 +52,7 @@ async function resolveWebforjVersion() {
 /** @returns {Promise<import('@docusaurus/types').Config>} */
 module.exports = async function createConfig() {
   const webforjVersion = await resolveWebforjVersion();
+  const releaseNotes = releaseNotesHref(webforjVersion);
   // Demo iframes load from the Maven/Jetty server on this port in local dev.
   // Matches the `-Dport=...` Maven flag from PR #754. Production builds use an
   // empty base so the iframe `src` becomes a relative path on the docs domain.
@@ -323,8 +351,9 @@ module.exports = async function createConfig() {
         {
           position: 'left',
           label: `v${webforjVersion}`,
-          href: 'https://github.com/webforj/webforj/releases/latest',
-          target: '_blank',
+          ...(releaseNotes.startsWith('/')
+            ? { to: releaseNotes }
+            : { href: releaseNotes, target: '_blank' }),
           id: 'webforj-version-badge',
           title: 'Latest webforJ release'
         },
