@@ -97,14 +97,29 @@
         <to>/cookbook.html</to>
     </rule>
     <rule>
+        <name>Main Cookbook Localized</name>
+        <from>^/([^/]+)/cookbook$</from>
+        <to>/$1/cookbook.html</to>
+    </rule>
+    <rule>
         <name>Cookbook Tags List</name>
         <from>^/cookbook/tags$</from>
         <to last="true">/cookbook/tags.html</to>
     </rule>
     <rule>
+        <name>Cookbook Tags List Localized</name>
+        <from>^/([^/]+)/cookbook/tags$</from>
+        <to last="true">/$1/cookbook/tags.html</to>
+    </rule>
+    <rule>
         <name>Cookbook Tags Page</name>
         <from>^/cookbook/tags/([^/]+)$</from>
         <to last="true">/cookbook/tags/$1.html</to>
+    </rule>
+    <rule>
+        <name>Cookbook Tags Page Localized</name>
+        <from>^/([^/]+)/cookbook/tags/([^/]+)$</from>
+        <to last="true">/$1/cookbook/tags/$2.html</to>
     </rule>
     <rule>
         <name>Cookbook First Subdirectory</name>
