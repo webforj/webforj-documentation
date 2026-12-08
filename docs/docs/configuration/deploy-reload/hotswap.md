@@ -9,6 +9,8 @@ description: Apply compiled class changes to a running webforJ app without a res
 
 A hotswap tool applies compiled class changes to the running app without a restart. The app keeps its state between updates. The tool is named in the [webforJ build plugin](/docs/configuration/build-plugin) configuration and attaches when the build starts the app. The run command stays the same, and the project declares no dependency for it.
 
+The build attaches the tool to runs of the Spring Boot and Jetty plugins. For TomEE, pass the tool to the server yourself, see [TomEE](/docs/configuration/deploy-reload/tomee-maven-plugin#hotswap).
+
 Two tools are supported:
 
 - **HotswapAgent** is open source. The build plugin downloads the agent on the first run and caches it.
