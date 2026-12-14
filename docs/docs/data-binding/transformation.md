@@ -31,7 +31,7 @@ Each binding is associated with a single transformer. If transforming a value re
 
 ## Implementing a transformer {#implementing-a-transformer}
 
-Here’s an example of implementing a simple transformer that converts between a `LocalDate` model and a `String` UI representation:
+Here's an example of implementing a simple transformer that converts between a `LocalDate` model and a `String` UI representation:
 
 ```java
 import java.time.LocalDate;
@@ -130,7 +130,8 @@ For reusable transformers that need access to the current locale internally (for
 
 ## Included transformers {#included-transformers}
 
-webforJ includes transformers for common pairs of component value and bean property type, in the `com.webforj.data.transformation.transformer` package.
+webforJ includes transformers for common pairs of component value and bean property type, in the 
+<JavadocLink type="data" location="com/webforj/data/transformation/transformer/package-summary" code="true">com.webforj.data.transformation.transformer</JavadocLink> package.
 
 | Transformer | Component value | Bean property | What it does | Since |
 |-------------|-----------------|---------------|--------------|-------|
