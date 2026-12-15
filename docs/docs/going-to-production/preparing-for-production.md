@@ -41,18 +41,54 @@ Run the packaged app the way production runs it before you deploy:
 <Tabs>
   <TabItem value="spring" label="Spring Boot" default>
     ```bash
+    mvn package
     java -jar target/my-app-1.0-SNAPSHOT.jar --spring.profiles.active=prod
     ```
+
+    The app opens at `http://localhost:8080/`. The log names the active profile: `The following 1 profile is active: "prod"`.
   </TabItem>
   <TabItem value="war" label="WAR">
-    Deploy the WAR to a local Jetty or Tomcat as described in [Traditional Servers](./traditional-servers), or run it in a container as described in [Containerization](./containerization).
+    ```bash
+    mvn jetty:run-war -Pprod
+    ```
+
+    The command builds the WAR and runs that file with the Jetty plugin of the archetype, so you need no installed server. The app opens at `http://localhost:8080/`. Press <kbd>Ctrl</kbd>+<kbd>C</kbd> to stop it.
+
+    Check that the WAR holds the production configuration. The output must not contain `webforj.debug = true`:
+
+    ```bash
+    unzip -p target/my-app-1.0-SNAPSHOT.war WEB-INF/classes/webforj.conf
+    ```
+
+    To test on the server you use in production, deploy the WAR to a local Jetty or Tomcat as described in [Traditional Servers](./traditional-servers), or run it in a container as described in [Containerization](./containerization).
+  </TabItem>
+  <TabItem value="bbj" label="BBjServices">
+    You need BBjServices with [BBjShip](/docs/configuration/bbjship/installing) on your machine, in the same version as the webforJ version of the project. Projects created from the archetype deploy to `http://localhost:8888`.
+
+    ```bash
+    mvn install -Pprod
+    ```
+
+    The log ends with the address of the app, and the app opens there:
+
+    ```text
+    [INFO] BBj deployment of my-app completed at http://localhost:8888/webapp/my-app
+    ```
+
+    Check that the app holds the production configuration. The output must not contain `webforj.debug = true`:
+
+    ```bash
+    unzip -p target/my-app-1.0-SNAPSHOT.jar webforj.conf
+    ```
+
+    If the deployment fails, look up the message in [Troubleshooting](/docs/configuration/bbjship/troubleshooting). To remove the app from your BBjServices after the check, run `mvn webforj:bbj-undeploy`.
   </TabItem>
 </Tabs>
 <!-- vale on -->
 
 Then check three things in the browser:
 
-1. The app opens at `http://localhost:8080/` and reacts to clicks.
+1. The app opens and reacts to clicks.
 2. In the **Network** tab of the developer tools, frontend files carry a hash in their names.
 3. One request to `webapprmi` stays pending for about 50 seconds, then completes and starts again. That's the connection the server uses to send UI updates.
 
@@ -138,7 +174,7 @@ Every open tab holds its components and session data on the server. Size the ser
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| The WAR contains development tools or debug output | Built without `-Pprod` | Run `mvn package -Pprod` |
+| The packaged `webforj.conf` contains `webforj.debug = true`, or the WAR contains `webforj-devtools` | Built without `-Pprod` | Run `mvn package -Pprod` for a WAR, `mvn install -Pprod` for BBjServices |
 | Frontend files have no hashes and aren't minified | Built with `mvn compile` | Run `mvn package`, only the package phase runs the `bundle` goal |
 | `invalid target release` or `release version not supported` during the build | The JDK that runs Maven is older than the Java version of the project | Build with a JDK of that version, in a container with the matching `maven` image |
 | `UnsupportedClassVersionError` in the log, and a 500 error page when the app opens | The server runs an older Java version than the project, for example a Java 25 build on Java 21 | Run the server on the Java version of the project, or build the project for the Java version of the server |
