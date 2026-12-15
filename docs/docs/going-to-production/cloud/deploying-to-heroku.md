@@ -57,9 +57,10 @@ git push heroku main
 
 | Topic | What to know |
 |---|---|
-| Session affinity | `http-session-affinity` keeps users on one dyno when you run more than one |
+| Session affinity | `http-session-affinity` keeps users on one dyno when you run more than one. It works in the Common Runtime, not in Private Spaces |
+| Memory | Eco, Basic, and Standard-1X dynos have 512 MB. Choose Standard-2X with 1 GB or larger for production |
 | Daily restarts | Heroku restarts every dyno once a day, which ends the sessions on it, see [restarts and scaling](../preparing-for-production#restarts-and-scaling) |
-| Eco dynos | Sleep after 30 minutes without traffic. Use Basic or Standard dynos in production |
+| Eco dynos | Sleep after 30 minutes without traffic, which ends all sessions |
 | Scaling out | Eco and Basic dynos run one instance only. Scaling out needs Standard dynos or higher |
 
 Dynos allow outbound connections, including TCP port `27000` for the license server.

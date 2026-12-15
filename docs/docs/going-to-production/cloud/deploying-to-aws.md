@@ -19,7 +19,7 @@ AWS Elastic Beanstalk runs the app on EC2 instances behind an Application Load B
 ### Prerequisites {#prerequisites}
 
 - An AWS account with permissions for Elastic Beanstalk, EC2, and Elastic Load Balancing
-- The [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) and the [EB CLI](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3-install.html)
+- The [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) and the [EB CLI](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3.html)
 - A Spring Boot app built with `mvn package`, see [Preparing for Production](../preparing-for-production)
 
 ### Set up the CLI {#set-up-the-cli}

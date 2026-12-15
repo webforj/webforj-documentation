@@ -20,7 +20,7 @@ Tomcat 11 and Tomcat 10.1 run webforJ apps. Prefer Tomcat 11, which implements S
 2. Set `CATALINA_HOME` to the installation folder. `CATALINA_BASE` is the folder that holds `webapps`, and equals `CATALINA_HOME` unless you run separate instances. The Tomcat download sets neither variable, so without them the following commands use `/webapps` and `/bin`:
 
    ```bash
-   export CATALINA_HOME=/opt/apache-tomcat-11.0.29
+   export CATALINA_HOME=/opt/apache-tomcat-11.0.30
    export CATALINA_BASE=$CATALINA_HOME
    ```
 
@@ -46,7 +46,7 @@ Use Jetty 12.1 with the `ee11` environment, which the archetypes develop against
 1. Download the Jetty home from [jetty.org](https://jetty.org/download.html) and create a Jetty base for the app:
 
    ```bash
-   export JETTY_HOME=/opt/jetty-home-12.1.15
+   export JETTY_HOME=/opt/jetty-home-12.1.16
    mkdir -p /opt/my-app-base && cd /opt/my-app-base
    java -jar "$JETTY_HOME/start.jar" --add-modules=server,http,ee11-deploy
    ```

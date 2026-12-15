@@ -110,6 +110,7 @@ App Engine
 Elastic Beanstalk
 Application Load Balancer
 Amazon ECS
+Express Mode
 Fargate
 Azure Container Apps
 App Service
@@ -119,7 +120,6 @@ Tomcat
 Jetty
 Heroku
 Corretto
-Scalingo
 Lightsail
 Cloudflare
 dynos

@@ -92,7 +92,6 @@ Every load balancer and proxy between the browser and the app must allow a reque
 | Red Hat OpenShift router | 30 seconds | Raise the route timeout, or set the interval to `25s` |
 | AWS Application Load Balancer | 60 seconds idle | Raise the idle timeout to 120 seconds |
 | nginx `proxy_read_timeout` | 60 seconds | Raise it to 120 seconds |
-| Scalingo router | 59 seconds without data | Set the interval to `45s` or lower |
 
 Keep the interval below `webforj.sessionTimeout`, which defaults to 60 seconds. See [Property Configuration](/docs/configuration/properties) for both properties.
 

@@ -15,7 +15,7 @@ Put the `Dockerfile` in the root folder of the project, next to `pom.xml`. Both 
   <TabItem value="spring" label="Spring Boot JAR" default>
     ```dockerfile title="Dockerfile"
     # syntax=docker/dockerfile:1
-    FROM maven:3.9-eclipse-temurin-21 AS build
+    FROM maven:3.10-eclipse-temurin-21 AS build
     WORKDIR /src
     COPY pom.xml .
     RUN mvn -B -q dependency:go-offline
@@ -41,7 +41,7 @@ Put the `Dockerfile` in the root folder of the project, next to `pom.xml`. Both 
   <TabItem value="jetty" label="WAR on Jetty">
     ```dockerfile title="Dockerfile"
     # syntax=docker/dockerfile:1
-    FROM maven:3.9-eclipse-temurin-21 AS build
+    FROM maven:3.10-eclipse-temurin-21 AS build
     WORKDIR /src
     COPY pom.xml .
     RUN mvn -B -q -Pprod dependency:go-offline
@@ -120,11 +120,11 @@ Use a Java 21 or 25 image. Both stages of the Dockerfile must use the Java versi
 
 | Image | Use for |
 |---|---|
-| `maven:3.9-eclipse-temurin-21`, `maven:3.9-eclipse-temurin-25` | Build stage |
+| `maven:3.10-eclipse-temurin-21`, `maven:3.10-eclipse-temurin-25` | Build stage |
 | `eclipse-temurin:21-jre`, `eclipse-temurin:25-jre` | Spring Boot JAR |
-| `amazoncorretto:21`, `amazoncorretto:25` | Spring Boot JAR on AWS, if you standardize on Corretto |
+| `amazoncorretto:21`, `amazoncorretto:25` | Spring Boot JAR on AWS, if you standardize on Corretto. The image has no `useradd`, so change that line to `RUN yum install -y shadow-utils && useradd --system --uid 10001 webforj` |
 | `jetty:12.1-jdk21`, `jetty:12.1-jdk25` | WAR on Jetty. The Jetty images have no `jre` variants |
-| `tomcat:11.0-jdk21`, `tomcat:11.0-jdk25` | WAR on Tomcat. Remove the default `webapps` content and copy the WAR as `webapps/ROOT.war` |
+| `tomcat:11.0-jdk21`, `tomcat:11.0-jdk25` | WAR on Tomcat. The `webapps` folder is empty, copy the WAR as `webapps/ROOT.war` |
 
 Pin a full version tag or an image digest when you need reproducible builds, and update it regularly for security fixes.
 

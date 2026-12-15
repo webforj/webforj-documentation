@@ -2,7 +2,7 @@
 sidebar_position: 1
 title: Deploying to the Cloud
 hide_giscus_comments: true
-description: Deploy a webforJ app to AWS, Azure, Google Cloud, or Heroku, with the settings each platform needs for a server-side UI.
+description: Deploy a webforJ app to AWS, Azure, Google Cloud, Heroku, or OpenShift, with the settings each platform needs for a server-side UI.
 ---
 
 <Head>
@@ -26,5 +26,6 @@ The guides in this section deploy the Spring Boot JAR from [Preparing for Produc
 | Azure | App Service, Container Apps | JAR, WAR, or container image | [Deploying to Azure](./deploying-to-azure) |
 | Google Cloud | Cloud Run, App Engine flexible | Container image or JAR | [Deploying to Google Cloud](./deploying-to-google-cloud) |
 | Heroku | Dynos | JAR | [Deploying to Heroku](./deploying-to-heroku) |
+| Red Hat OpenShift | Deployment behind the OpenShift router | Container image | [Deploying to OpenShift](./deploying-to-openshift) |
 
 <DocCardList className="topics-section" />

@@ -103,7 +103,7 @@ The default VM has 0.6 GB of memory, which leaves the app too little heap: page 
 
 A deploy takes 10 to 15 minutes, because App Engine creates new VMs for every version. If it fails with an internal error after the app has started, run `gcloud app deploy` again. Once the new version serves all traffic, App Engine stops the VMs of the previous version.
 
-`max_num_instances: 1` keeps every user on one VM. Session affinity isn't guaranteed: when an instance is busy, App Engine can send a request to another instance even while both run, and the user reloads into a fresh session. Raise `max_num_instances` only if occasional reloads are acceptable, and give the one VM more CPU and memory with the `resources` setting instead. Google also restarts flexible VMs weekly, which ends the sessions on them.
+`max_num_instances: 1` keeps every user on one VM. Session affinity isn't guaranteed: when an instance is busy, App Engine can send a request to another instance even while both run, and the user reloads into a fresh session. Raise `max_num_instances` only if occasional reloads are acceptable, and give the one VM more CPU and memory with the `resources` setting instead. Google can also restart flexible VMs every week to install updates, which ends the sessions on them.
 
 ### Deploy a WAR {#deploy-a-war-to-app-engine}
 
