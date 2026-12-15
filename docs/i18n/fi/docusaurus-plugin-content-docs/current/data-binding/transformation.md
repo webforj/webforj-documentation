@@ -1,24 +1,25 @@
 ---
 sidebar_position: 4
 title: Muunnos
+sidebar_class_name: new-content
 description: >-
   Muunna käyttöliittymän ja mallin tietotyyppejä webforJ-sidoksissa
   toteuttamalla Transformer-rajapinta ja kytkemällä se useTransformer-kutsulla.
 _i18n_title_hash: 7793401b28a8b98f7f4ccce3a07c17df
 _i18n_description_hash: 0ca2ed52367787afc09f3b0043208744
-_i18n_hash: 7a8064dc7b603cd86ad965a41216c55c
+_i18n_hash: a8b59648aedfd51c3fbe0345af4e6fb5
 ---
-Data transformations convert between the data types used in UI components and those in your data model. This keeps data types compatible and appropriately formatted when moving data between the frontend and backend of your applications.
+Tietomuunnokset muuntavat käyttöliittymäkomponenttien käyttämien tietotyyppien ja tietomallisi tietotyyppien välillä. Näin varmistetaan tietotyyppien yhteensopivuus ja oikea muotoilu, kun tietoja siirretään sovellusten käyttöliittymän ja taustajärjestelmän välillä.
 
 :::tip
-The transformer setting is best used when the data type of the bean property doesn't match the data type handled by the UI components. If you simply need to transform data of the same type, configuring [the bindings' getters and setters](bindings#binding-getters-and-setters) is the preferred approach.
+Muunninasetusta kannattaa käyttää, kun bean-ominaisuuden tietotyyppi ei vastaa käyttöliittymäkomponentin käsittelemää tietotyyppiä. Jos haluat vain muuntaa samantyyppisiä tietoja, ensisijainen tapa on määrittää [sidosten getterit ja setterit](bindings#binding-getters-and-setters).
 :::
 
-## Muuntajien määrittäminen {#configuring-transformers}
+## Muunninten määrittäminen {#configuring-transformers}
 
-You configure data transformations directly within your bindings, enabling you to define how data should be transformed during the data binding process.
+Määrität tietomuunnokset suoraan sidoksissa, jolloin voit määritellä, miten tiedot muunnetaan tietojen sidonnan aikana.
 
-You can add transformers to a binding using the `useTransformer` method on the `BindingBuilder`. Transformers must implement the `Transformer` interface, which requires defining methods for both directions of data flow: from model to UI and from UI to model.
+Voit lisätä muuntimen sidokseen käyttämällä `BindingBuilder`-luokan `useTransformer`-metodia. Muuntimen on toteutettava `Transformer`-rajapinta, joka edellyttää menetelmien määrittämistä tiedonkulun molempiin suuntiin: mallista käyttöliittymään ja käyttöliittymästä malliin.
 
 ```java
 context.bind(salaryField, "salary")
@@ -26,15 +27,15 @@ context.bind(salaryField, "salary")
   .add();
 ```
 
-In the example above, the code configures a `CurrencyTransformer` to handle conversions between the model data type (for example, BigDecimal) and the UI representation (for example, a formatted string).
+Yllä olevassa esimerkissä määritetään `CurrencyTransformer` käsittelemään muunnokset mallin tietotyypin (esimerkiksi BigDecimal) ja käyttöliittymäesityksen (esimerkiksi muotoiltu merkkijono) välillä.
 
 :::info
-Each binding is associated with a single transformer. If transforming a value requires multiple steps, it's recommended to implement your own transformer for these steps.
+Kuhunkin sidokseen liittyy yksi muunnin. Jos arvon muuntaminen edellyttää useita vaiheita, nämä vaiheet kannattaa toteuttaa omassa muuntimessa.
 :::
 
-## Muuntajan toteuttaminen {#implementing-a-transformer}
+## Muuntimen toteuttaminen {#implementing-a-transformer}
 
-Here’s an example of implementing a simple transformer that converts between a `LocalDate` model and a `String` UI representation:
+Seuraavassa on esimerkki yksinkertaisesta muuntimesta, joka muuntaa `LocalDate`-mallin ja käyttöliittymän `String`-esityksen välillä:
 
 ```java
 import java.time.LocalDate;
@@ -66,11 +67,11 @@ public class DateTransformer implements Transformer<LocalDate, String> {
 }
 ```
 
-This transformer handles date fields, formatting dates when displayed in the UI and parsing them back into the model.
+Tämä muunnin käsittelee päivämääräkenttiä: se muotoilee päivämäärät käyttöliittymässä näytettäessä ja jäsentää ne takaisin malliin.
 
-### Muuntajien käyttö sidoksissa {#using-transformers-in-bindings}
+### Muunninten käyttäminen sidoksissa {#using-transformers-in-bindings}
 
-Once you have defined a transformer, you can apply it across multiple bindings within your app. This approach is particularly useful for standard data formats that need consistent handling across different parts of your app.
+Kun olet määrittänyt muuntimen, voit käyttää sitä useissa sovelluksesi sidoksissa. Tämä on erityisen hyödyllistä vakiomuotoisille tiedoille, joita on käsiteltävä yhdenmukaisesti sovelluksen eri osissa.
 
 ```java
 BindingContext<Employee> context = new BindingContext<>(Employee.class);
@@ -79,16 +80,16 @@ context.bind(startDateField, "startDate", String.class)
   .add();
 ```
 
-:::info Bean-propertity-tyypin määrittäminen
+:::info Bean-ominaisuuden tyypin määrittäminen
 
-In the `bind` method, specifying the type of the bean property as the third parameter is essential when there is a discrepancy between the data type displayed by the UI component and the data type used in the model. For instance, if the component handles `startDateField` as a Java `LocalDate` within the component but stored as a `String` in the model, explicitly defining the type as `String.class` tells the binding mechanism to accurately process and convert the data between the two different types used by the component and the bean using the provided transformer and validators.
+`bind`-metodissa on tärkeää määrittää bean-ominaisuuden tyyppi kolmantena parametrina, kun käyttöliittymäkomponentissa näytettävä tietotyyppi poikkeaa mallissa käytetystä tietotyypistä. Jos komponentti esimerkiksi käsittelee `startDateField`-kenttää komponentin sisällä Java-tyyppinä `LocalDate`, mutta tieto tallennetaan malliin `String`-tyyppisenä, tyypin määrittäminen nimenomaisesti muodossa `String.class` kertoo sidontamekanismille, miten komponentin ja beanin käyttämien eri tyyppien välinen data käsitellään ja muunnetaan oikein määritettyä muunninta ja validoijia käyttäen.
 :::
 
-### Muunnosten yksinkertaistaminen `Transformer.of` avulla {#simplifying-transforms-with-transformerof}
+### Muunnosten yksinkertaistaminen `Transformer.of`-metodilla {#simplifying-transforms-with-transformerof}
 
-It's possible to simplify the implementation of such transformations using the `Transformer.of` method provided by the `Transformer`. This method is syntactic sugar, and allows you to write a method that handles transformations inline, rather than passing a class implementing the `Transformer` interface.
+Tällaisten muunnosten toteutusta voi yksinkertaistaa `Transformer`-rajapinnan tarjoamalla `Transformer.of`-metodilla. Tämä metodi on syntaktista sokeria, jonka avulla voit määrittää muunnoksia käsittelevän metodin suoraan sen sijaan, että välittäisit `Transformer`-rajapinnan toteuttavan luokan.
 
-In the following example, the code handles a checkbox interaction within a travel app where users can opt for additional services like car rental. The checkbox state `boolean` needs to be transformed into a string representation `"yes"` or `"no"` that the backend model uses.
+Seuraavassa esimerkissä käsitellään matkasovelluksen valintaruutua, jolla käyttäjä voi valita lisäpalveluita, kuten autonvuokrauksen. Valintaruudun tila `boolean` on muunnettava merkkijonoesitykseksi `"yes"` tai `"no"`, jota taustajärjestelmän malli käyttää.
 
 ```java
 CheckBox carRental = new CheckBox("Car Rental");
@@ -109,9 +110,9 @@ context.bind(carRental, "carRental", String.class)
   .add();
 ```
 
-### Dynaamiset muunnosvirheviestit <DocChip chip='since' label='25.12' /> {#dynamic-transformer-error-messages}
+### Muuntimen dynaamiset virheilmoitukset <DocChip chip='since' label='25.12' /> {#dynamic-transformer-error-messages}
 
-By default, the error message shown when a transformation fails is a static string. In apps that support multiple languages, you can pass a `Supplier<String>` instead so the message is resolved each time the transformation fails:
+Oletusarvoisesti muunnoksen epäonnistuessa näytettävä virheilmoitus on staattinen merkkijono. Useita kieliä tukevissa sovelluksissa voit välittää sen sijaan `Supplier<String>`-arvon, jolloin viesti haetaan aina muunnoksen epäonnistuessa:
 
 ```java {7}
 context.bind(quantityField, "quantity", Integer.class)
@@ -125,8 +126,75 @@ context.bind(quantityField, "quantity", Integer.class)
   .add();
 ```
 
-The supplier is invoked only when the transformation throws a `TransformationException`. This means the message always reflects the current locale at the time of failure.
+Supplier-kutsutaan vain, kun muunnos heittää `TransformationException`-poikkeuksen. Näin viesti vastaa aina virhetilanteen aikaista kieliasetusta.
 
-#### Paikalliset muuntajat {#locale-aware-transformers}
+#### Kieliasetuksen huomioivat muuntimet {#locale-aware-transformers}
 
-For reusable transformers that need access to the current locale internally (for example, to format numbers or dates according to regional conventions), implement the `LocaleAware` interface. When the locale changes via `BindingContext.setLocale()`, the context automatically propagates the new locale to transformers that implement this interface.
+Jos uudelleenkäytettävän muuntimen on käytettävä nykyistä kieliasetusta sisäisesti (esimerkiksi numeroiden tai päivämäärien aluekohtaiseen muotoiluun), toteuta `LocaleAware`-rajapinta. Kun kieliasetus vaihtuu `BindingContext.setLocale()`-metodilla, konteksti välittää uuden kieliasetuksen automaattisesti tämän rajapinnan toteuttaville muuntimille.
+
+## Sisäänrakennetut muuntimet {#included-transformers}
+
+webforJ sisältää muuntimia yleisille komponentin arvon ja bean-ominaisuuden tyypin yhdistelmille. Ne ovat paketissa
+<JavadocLink type="data" location="com/webforj/data/transformation/transformer/package-summary" code="true">com.webforj.data.transformation.transformer</JavadocLink>.
+
+| Muunnin | Komponentin arvo | Bean-ominaisuus | Toiminta | Käytössä alkaen |
+|-------------|-----------------|---------------|--------------|-------|
+| `DoubleIntegerTransformer` | `Double` | `Integer` | Hylkää murto-osan ja arvot, jotka eivät mahdu `Integer`-tyypin arvoalueeseen. | 26.10 |
+| `DoubleLongTransformer` | `Double` | `Long` | Hylkää murto-osan ja arvot, jotka eivät mahdu `Long`-tyypin arvoalueeseen. | 26.10 |
+| `DoubleFloatTransformer` | `Double` | `Float` | Hylkää arvot, jotka eivät mahdu `Float`-tyypin arvoalueeseen. | 26.10 |
+| `DoubleBigDecimalTransformer` | `Double` | `BigDecimal` | Kirjoittaa luvun numerot ilman lopun nollia. | 26.10 |
+| `LocalDateTimeInstantTransformer` | `LocalDateTime` | `Instant` | Käyttää [sidontakontekstin aikavyöhykettä](#time-zone). | 26.10 |
+| `LocalDateTimeZonedDateTimeTransformer` | `LocalDateTime` | `ZonedDateTime` | Käyttää [sidontakontekstin aikavyöhykettä](#time-zone). | 26.10 |
+| `HoursLocalTimeTransformer` | `Double` | `LocalTime` | Lukee tunnit murto-osineen, joten `15.75` on `15:45`. | 24.10 |
+| `JulianLocaleDateTransformer` | `Integer` | `LocalDate` | Lukee juliaanisen päivän numeron. | 24.10 |
+| `BlankStringTransformer` | `String` | `String` | Kirjoittaa arvoksi `null`, jos teksti on tyhjä tai sisältää vain tyhjemerkkejä. | 26.10 |
+| `StringDurationTransformer` | `String` | `Duration` | Lukee `Duration.parse`-muodon, kuten `PT1H30M`. | 26.10 |
+| `StringUuidTransformer` | `String` | `UUID` | Lukee UUID-arvon, kuten `123e4567-e89b-12d3-a456-426614174000`. | 26.10 |
+
+`NumberField` ja `MaskedNumberField` sisältävät `Double`-arvon, `DateTimeField` sisältää `LocalDateTime`-arvon ja tekstikentät sisältävät `String`-arvon.
+
+### Sisäänrakennetun muuntimen käyttäminen {#using-an-included-transformer}
+
+Välitä muunnin `useTransformer`-metodille samalla tavalla kuin oma muuntimesi:
+
+```java
+NumberField quantity = new NumberField("Quantity");
+
+BindingContext<Order> context = new BindingContext<>(Order.class);
+context.bind(quantity, "quantity", Integer.class)
+  .useTransformer(new DoubleIntegerTransformer())
+  .add();
+```
+
+Kun käytössä on [automaattinen sidonta](/docs/data-binding/automatic-binding), määritä muunnin [`UseTransformer`-annotaatiossa](/docs/data-binding/automatic-binding#usetransformer-annotation):
+
+```java
+@UseTransformer(DoubleIntegerTransformer.class)
+NumberField quantity = new NumberField("Quantity");
+```
+
+### Tyhjät arvot ja virheilmoitukset {#empty-values-and-error-messages}
+
+Versiossa 26.10 lisätyt muuntimet kirjoittavat tyhjästä komponentista bean-ominaisuuden arvoksi `null`, ja `null`-ominaisuus jättää komponentin tyhjäksi. Jos ominaisuudella ei välttämättä ole arvoa, käytä kääreluokkaa, kuten `Integer`-tyyppiä `int`-tyypin sijaan.
+
+Kun arvoa ei voi muuntaa, sidonta ilmoittaa muuntimen viestin, esimerkiksi `The value must be a whole number between -2147483648 and 2147483647.`. `useTransformer`-metodille välitetty viesti tai `UseTransformer`-annotaation `message`-attribuutilla asetettu viesti korvaa sen.
+
+:::info Suuret luvut
+`Double` pystyy esittämään jokaisen kokonaisluvun täsmällisesti vain arvoon `9007199254740992` asti. Tätä suurempi luku saapuu komponentista jo pyöristettynä.
+:::
+
+### Aikavyöhyke {#time-zone}
+
+`DateTimeField` sisältää `LocalDateTime`-arvon, johon ei sisälly aikavyöhykettä. `LocalDateTimeInstantTransformer` ja `LocalDateTimeZonedDateTimeTransformer` käyttävät `BindingContext`-kontekstin aikavyöhykettä. Konteksti käyttää palvelimen oletusaikavyöhykettä, kunnes kutsut `setZone`-metodia.
+
+```java
+DateTimeField startsAt = new DateTimeField("Starts at");
+
+BindingContext<Meeting> context = new BindingContext<>(Meeting.class);
+context.setZone(ZoneId.of("Europe/Berlin"));
+context.bind(startsAt, "startsAt", Instant.class)
+  .useTransformer(new LocalDateTimeInstantTransformer())
+  .add();
+```
+
+Tässä kontekstissa kenttään syötetty 9. marraskuuta 2026 klo 14.30 tallentuu instant-arvona `2026-11-09T13:30:00Z`, ja kyseisen instant-arvon lukeminen näyttää jälleen ajan 14.30.
