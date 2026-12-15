@@ -87,9 +87,13 @@ mvn package azure-webapp:deploy
 
 The first run creates the resource group, the App Service plan, and the app. Later runs deploy the new JAR. The plugin prints the address of the app when it finishes.
 
+The plugin waits 60 seconds for the upload to be confirmed. If the log repeats `Channel response timed out after 60000 milliseconds`, the plugin keeps uploading the JAR, and every upload restarts the app. Stop the command then; App Service finishes the last upload on its own.
+
+If Azure rejects the region because it doesn't accept new customers or has no quota, set another `region`.
+
 ### Configure the app {#configure-the-app}
 
-Turn on the two settings a webforJ app depends on:
+A webforJ app depends on two settings. App Service often turns them on when it creates the app; set them to be sure:
 
 ```bash
 az webapp config set --resource-group my-app-rg --name my-app --always-on true
@@ -111,7 +115,7 @@ For a WAR built from the `webforj` flavor of the archetype, choose the Tomcat st
 <runtime>
   <os>Linux</os>
   <javaVersion>Java 21</javaVersion>
-  <webContainer>Tomcat 10.1</webContainer>
+  <webContainer>Tomcat 11.0</webContainer>
 </runtime>
 ```
 
@@ -123,8 +127,8 @@ Then build and deploy the WAR:
 mvn package -Pprod azure-webapp:deploy
 ```
 
-:::info Tomcat 11 and Java 21
-On Linux, App Service offers Tomcat 11 only with Java 17, which webforJ 26 doesn't support. Use Tomcat 10.1 on Java 21 or 25, or the Java SE stack. On Tomcat 10.1, [`SessionObjectTable`](/docs/advanced/object-string-tables#sessionobjecttable) isn't available because it needs Servlet 6.1. A [Spring Boot app packaged as a WAR](../traditional-servers#spring-boot-apps) needs Servlet 6.1 and doesn't run on Tomcat 10.1, so deploy Spring Boot as a JAR on the Java SE stack.
+:::info Use Tomcat 11
+App Service offers Tomcat 11 and Tomcat 10.1 with Java 21 and 25. Use Tomcat 11: on Tomcat 10.1, [`SessionObjectTable`](/docs/advanced/object-string-tables#sessionobjecttable) isn't available because it needs Servlet 6.1, and a [Spring Boot app packaged as a WAR](../traditional-servers#spring-boot-apps) doesn't run.
 :::
 
 ### Scaling {#scaling}
@@ -134,7 +138,14 @@ On Linux, App Service offers Tomcat 11 only with Java 17, which webforJ 26 doesn
 
 ## Azure Container Apps {#azure-container-apps}
 
-Azure Container Apps runs the container image from [Containerization](../containerization) and offers sticky sessions. Create the app and turn on sticky sessions:
+Azure Container Apps runs the container image from [Containerization](../containerization) and offers sticky sessions. Create a resource group and an environment once:
+
+```bash
+az group create --name my-app-rg --location westeurope
+az containerapp env create --name my-env --resource-group my-app-rg --location westeurope
+```
+
+Then create the app and turn on sticky sessions:
 
 ```bash
 az containerapp create --name my-app --resource-group my-app-rg --environment my-env \
@@ -145,6 +156,8 @@ az containerapp create --name my-app --resource-group my-app-rg --environment my
 az containerapp ingress sticky-sessions set --name my-app --resource-group my-app-rg --affinity sticky
 ```
 
+- For an image in a private registry such as Azure Container Registry, add `--registry-server <registry>`.
+- For a new release, run `az containerapp update --name my-app --resource-group my-app-rg --image <registry>/my-app:2`.
 - Sticky sessions work in single revision mode.
-- The HTTP scale rule counts concurrent requests, and each open tab holds one. Raise the concurrency per replica from its default of 10 to the number of tabs one replica serves.
+- The HTTP scale rule reacts to activity, not to the number of open tabs. Azure divides the requests of the last 15 seconds by 15, and an idle tab sends one request every 50 seconds. Set `--min-replicas`, `--cpu`, and `--memory` for the tabs you expect.
 - Ingress ends requests after 240 seconds, longer than the 50-second heartbeat.
