@@ -125,7 +125,15 @@ A Spring Boot app packaged as a WAR also runs on Tomcat 11, but only at `/` and 
 
 ## Amazon ECS on Fargate {#amazon-ecs-on-fargate}
 
-ECS on Fargate runs the container image from [Containerization](../containerization) and gives the same stickiness and timeout settings as Elastic Beanstalk. Run the image as an ECS service behind an Application Load Balancer, or let ECS Express Mode create the service and the load balancer. Then set stickiness and timeouts on the load balancer:
+ECS on Fargate runs the container image from [Containerization](../containerization) and gives the same stickiness and timeout settings as Elastic Beanstalk. Run the image as an ECS service behind an Application Load Balancer. ECS can also create the load balancer for you, see [Express Mode](#ecs-express-mode).
+
+Use these settings for the service:
+
+- Give each task at least 1 vCPU and 2 GB of memory.
+- Forward the load balancer to container port `8080` through a target group with the target type `ip`.
+- Set a health check grace period of 90 seconds, so ECS doesn't replace a task while the app starts.
+
+Then set stickiness and timeouts on the load balancer:
 
 ```bash
 aws elbv2 modify-target-group-attributes --target-group-arn <target-group-arn> --attributes \
@@ -140,10 +148,104 @@ Run a Spring Boot image with `SPRING_PROFILES_ACTIVE=prod` and `WEBFORJ_RELOADON
 
 Tasks in private subnets need a NAT gateway to reach the license server on TCP port `27000`. AWS App Runner is closed to new customers, use ECS instead.
 
+### Express Mode {#ecs-express-mode}
+
+ECS Express Mode creates the load balancer, an HTTPS address, and the scaling rules from the image. It turns sticky sessions off, so a webforJ app with more than one task doesn't load until you change the load balancer.
+
+Create the service with an execution role and an infrastructure role, see the [AWS guide](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-getting-started.html):
+
+```bash
+aws ecs create-express-gateway-service --service-name my-app \
+  --execution-role-arn <execution-role-arn> \
+  --infrastructure-role-arn <infrastructure-role-arn> \
+  --primary-container '{"image":"<registry>/my-app:1","containerPort":8080}' \
+  --health-check-path / --cpu 1024 --memory 2048 \
+  --scaling-target '{"minTaskCount":2,"maxTaskCount":2}'
+```
+
+Express Mode switches between two target groups on every deployment. Turn on stickiness for the rule of the HTTPS listener first, then for both target groups. Keep the weights the rule already has:
+
+```json title="actions.json"
+[
+  {
+    "Type": "forward",
+    "ForwardConfig": {
+      "TargetGroups": [
+        { "TargetGroupArn": "<first-target-group-arn>", "Weight": 100 },
+        { "TargetGroupArn": "<second-target-group-arn>", "Weight": 0 }
+      ],
+      "TargetGroupStickinessConfig": { "Enabled": true, "DurationSeconds": 120 }
+    }
+  }
+]
+```
+
+```bash
+aws elbv2 modify-rule --rule-arn <rule-arn> --actions file://actions.json
+aws elbv2 modify-target-group-attributes --target-group-arn <first-target-group-arn> --attributes \
+  Key=stickiness.enabled,Value=true Key=stickiness.type,Value=lb_cookie
+aws elbv2 modify-target-group-attributes --target-group-arn <second-target-group-arn> --attributes \
+  Key=stickiness.enabled,Value=true Key=stickiness.type,Value=lb_cookie
+```
+
+The settings stay in place for later deployments.
+
+:::warning Keep the rule's duration short
+After a deployment, the target group of the old release is empty. Open pages whose cookie still points to it get a 503 error, even after a reload, until the cookie expires. With `"DurationSeconds": 120`, open pages move to the new release before the old tasks stop.
+:::
+
+A deployment takes about 10 minutes, because Express Mode shifts the traffic in steps.
+
 ## Amazon Lightsail containers {#amazon-lightsail-containers}
 
-Lightsail container services run the container image from [Containerization](../containerization). They have no sticky sessions, so run exactly one instance:
+Lightsail container services run the container image from [Containerization](../containerization) and provide an HTTPS address. They have no sticky sessions, so run exactly one instance.
 
-- Set the scale to 1.
-- Choose at least the Micro power, so the JVM has enough memory.
-- Lightsail doesn't document the request timeout of its load balancer. If the open request of the browser ends with an error before the heartbeat interval, lower the heartbeat with `WEBFORJ_CLIENTHEARTBEATRATE=25s`, see [requests that stay open](../preparing-for-production#requests-that-stay-open).
+Uploading an image needs Docker and the [`lightsailctl` plugin](https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-install-software.html) next to the AWS CLI. Create the service with a scale of 1:
+
+```bash
+aws lightsail create-container-service --service-name my-app --power micro --scale 1
+```
+
+The service takes a few minutes to start. When `aws lightsail get-container-services --service-name my-app` shows the state `READY`, upload the image:
+
+```bash
+aws lightsail push-container-image --service-name my-app --label app --image my-app:1
+```
+
+The command prints the name of the uploaded image, such as `:my-app.app.1`. Use it in the deployment:
+
+```json title="deployment.json"
+{
+  "serviceName": "my-app",
+  "containers": {
+    "app": {
+      "image": ":my-app.app.1",
+      "ports": { "8080": "HTTP" }
+    }
+  },
+  "publicEndpoint": {
+    "containerName": "app",
+    "containerPort": 8080,
+    "healthCheck": {
+      "path": "/",
+      "intervalSeconds": 30,
+      "timeoutSeconds": 10,
+      "unhealthyThreshold": 10
+    }
+  }
+}
+```
+
+```bash
+aws lightsail create-container-service-deployment --cli-input-json file://deployment.json
+```
+
+For a new release, upload the new image, change the image name in `deployment.json`, and run the deployment again. Open pages reload by themselves.
+
+| Setting | Why |
+|---|---|
+| `scale` | Without sticky sessions, a second instance breaks the app, see [sticky sessions](../preparing-for-production#sticky-sessions) |
+| `power` | Micro is the smallest size with enough memory for the JVM. It has a quarter of a vCPU, so the app takes about 45 seconds to start and the first page load is slow. Choose a larger size for production |
+| `healthCheck` | By default, Lightsail replaces a container after two failed checks five seconds apart, which is shorter than the app needs to start |
+
+The load balancer keeps the open request of the browser for the default 50-second heartbeat, so `webforj.clientHeartbeatRate` needs no change.
