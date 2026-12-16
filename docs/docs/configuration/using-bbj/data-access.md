@@ -20,7 +20,9 @@ try (Connection connection = DriverManager.getConnection(url, user, password);
   statement.setString(1, "000001");
   try (ResultSet rows = statement.executeQuery()) {
     if (rows.next()) {
-      System.out.println(rows.getString("CUST_NUM") + " " + rows.getString("FIRST_NAME"));
+      String number = rows.getString("CUST_NUM");
+      String firstName = rows.getString("FIRST_NAME");
+      System.out.println(number + " " + firstName);
     } else {
       System.out.println("No customer 000001");
     }
@@ -48,10 +50,15 @@ Mapping a row then looks like this. The text columns are fixed-width `CHAR` colu
 ```java
 private static Customer toCustomer(ResultSet row) throws SQLException {
   // CHAR columns are padded with blanks, so trim the text values
-  String name = row.getString("FIRST_NAME").trim() + " " + row.getString("LAST_NAME").trim();
-  BigDecimal overdue = row.getBigDecimal("OVER_90").add(row.getBigDecimal("OVER_120"));
-  return new Customer(row.getString("CUST_NUM").trim(), name,
-      row.getString("COMPANY").trim(), row.getBigDecimal("CURRENT_BAL"), overdue);
+  String number = row.getString("CUST_NUM").trim();
+  String firstName = row.getString("FIRST_NAME").trim();
+  String lastName = row.getString("LAST_NAME").trim();
+  String company = row.getString("COMPANY").trim();
+  BigDecimal balance = row.getBigDecimal("CURRENT_BAL");
+  BigDecimal over90 = row.getBigDecimal("OVER_90");
+  BigDecimal over120 = row.getBigDecimal("OVER_120");
+  String name = firstName + " " + lastName;
+  return new Customer(number, name, company, balance, over90.add(over120));
 }
 ```
 

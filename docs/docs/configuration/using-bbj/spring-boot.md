@@ -45,7 +45,9 @@ The pool opens its first connection only when something asks for one, so a wrong
 @Component
 class BbjDatabaseCheck implements InitializingBean {
 
-  private static final Logger LOGGER = LoggerFactory.getLogger(BbjDatabaseCheck.class);
+  private static final Logger LOGGER =
+      LoggerFactory.getLogger(BbjDatabaseCheck.class);
+
   private final DataSource dataSource;
 
   BbjDatabaseCheck(DataSource dataSource) {
@@ -57,7 +59,8 @@ class BbjDatabaseCheck implements InitializingBean {
     try (Connection connection = dataSource.getConnection()) {
       DatabaseMetaData metadata = connection.getMetaData();
       LOGGER.info("Connected to {} {}",
-          metadata.getDatabaseProductName(), metadata.getDatabaseProductVersion());
+          metadata.getDatabaseProductName(),
+          metadata.getDatabaseProductVersion());
     }
   }
 }

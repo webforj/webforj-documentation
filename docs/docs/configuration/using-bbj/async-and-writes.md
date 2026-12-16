@@ -29,7 +29,7 @@ private void load(String lastNamePrefix) {
           return;
         }
         if (error != null) {
-          LOGGER.log(System.Logger.Level.ERROR, "Loading customers failed", error);
+          LOGGER.log(Level.ERROR, "Loading customers failed", error);
           status.setText("The customers couldn't be loaded.");
         } else {
           table.setItems(list);

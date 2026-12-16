@@ -3,6 +3,7 @@ package com.webforj.samples.verify;
 import com.basis.api.admin.BBjAdminBase;
 import com.basis.api.admin.BBjAdminDatabase;
 import com.basis.api.admin.BBjAdminFactory;
+import com.basis.bbj.proxies.BBjAPI;
 import com.basis.bbj.proxies.BBjInterpreter;
 import com.basis.startup.type.BBjException;
 import com.webforj.App;
@@ -12,6 +13,7 @@ import com.webforj.component.Composite;
 import com.webforj.component.html.elements.Div;
 import com.webforj.component.html.elements.Paragraph;
 import com.webforj.component.table.Table;
+import java.lang.System.Logger.Level;
 import java.math.BigDecimal;
 import java.net.InetAddress;
 import java.sql.Connection;
@@ -45,7 +47,8 @@ public class VerifyUsingBbjSnippets extends Composite<Div> {
 
   // calling-bbj-programs.md: Calling a program
   String verifyCallingAProgram() throws BBjException {
-    BBjInterpreter interpreter = Environment.getCurrent().getBBjAPI().getInterpreter();
+    BBjAPI api = Environment.getCurrent().getBBjAPI();
+    BBjInterpreter interpreter = api.getInterpreter();
     List<Object> result = interpreter.call("greet.bbj", "World", "");
     String greeting = (String) result.get(1);
     return greeting;
@@ -93,7 +96,8 @@ public class VerifyUsingBbjSnippets extends Composite<Div> {
   private final String adapter = "/opt/app/bbj/progs/rating-adapter.bbj";
 
   public String rate(BigDecimal balance, BigDecimal overdue) throws BBjException {
-    BBjInterpreter interpreter = Environment.getCurrent().getBBjAPI().getInterpreter();
+    BBjAPI api = Environment.getCurrent().getBBjAPI();
+    BBjInterpreter interpreter = api.getInterpreter();
     List<Object> result = interpreter.call(adapter, balance, overdue, "", "");
     String status = (String) result.get(3);
     if (!"OK".equals(status)) {
@@ -114,14 +118,15 @@ public class VerifyUsingBbjSnippets extends Composite<Div> {
 
   private static Customer toCustomer(ResultSet row) throws SQLException {
     // CHAR columns are padded with blanks, so trim the text values
-    String name = row.getString("FIRST_NAME").trim() + " " + row.getString("LAST_NAME").trim();
-    BigDecimal overdue = row.getBigDecimal("OVER_90").add(row.getBigDecimal("OVER_120"));
-    return new Customer(
-        row.getString("CUST_NUM").trim(),
-        name,
-        row.getString("COMPANY").trim(),
-        row.getBigDecimal("CURRENT_BAL"),
-        overdue);
+    String number = row.getString("CUST_NUM").trim();
+    String firstName = row.getString("FIRST_NAME").trim();
+    String lastName = row.getString("LAST_NAME").trim();
+    String company = row.getString("COMPANY").trim();
+    BigDecimal balance = row.getBigDecimal("CURRENT_BAL");
+    BigDecimal over90 = row.getBigDecimal("OVER_90");
+    BigDecimal over120 = row.getBigDecimal("OVER_120");
+    String name = firstName + " " + lastName;
+    return new Customer(number, name, company, balance, over90.add(over120));
   }
 
   // data-access.md: Connecting
@@ -134,7 +139,9 @@ public class VerifyUsingBbjSnippets extends Composite<Div> {
       statement.setString(1, "000001");
       try (ResultSet rows = statement.executeQuery()) {
         if (rows.next()) {
-          System.out.println(rows.getString("CUST_NUM") + " " + rows.getString("FIRST_NAME"));
+          String number = rows.getString("CUST_NUM");
+          String firstName = rows.getString("FIRST_NAME");
+          System.out.println(number + " " + firstName);
         } else {
           System.out.println("No customer 000001");
         }
@@ -174,7 +181,7 @@ public class VerifyUsingBbjSnippets extends Composite<Div> {
                         return;
                       }
                       if (error != null) {
-                        LOGGER.log(System.Logger.Level.ERROR, "Loading customers failed", error);
+                        LOGGER.log(Level.ERROR, "Loading customers failed", error);
                         status.setText("The customers couldn't be loaded.");
                       } else {
                         table.setItems(list);

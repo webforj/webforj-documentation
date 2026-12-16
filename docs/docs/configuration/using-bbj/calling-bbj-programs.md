@@ -17,7 +17,8 @@ exit
 ```
 
 ```java
-BBjInterpreter interpreter = Environment.getCurrent().getBBjAPI().getInterpreter();
+BBjAPI api = Environment.getCurrent().getBBjAPI();
+BBjInterpreter interpreter = api.getInterpreter();
 List<Object> result = interpreter.call("greet.bbj", "World", "");
 String greeting = (String) result.get(1);
 ```
@@ -57,11 +58,7 @@ Later calls in that session then find programs by bare name. Each session has it
 
 ## Calling from the right thread {#calling-from-the-right-thread}
 
-`BBjInterpreter` methods work only on the thread of the interpreter that created the `BBjAPI`. Called from any other thread, such as a `CompletableFuture` or a Spring `@Async` method, they fail with:
-
-```text
-BBjException: Attempting to invoke method on BBjObject in a process other than the one in which it was created
-```
+`BBjInterpreter` methods work only on the thread of the interpreter that created the `BBjAPI`. Called from any other thread, such as a `CompletableFuture` or a Spring `@Async` method, they fail with `BBjException: Attempting to invoke method on BBjObject in a process other than the one in which it was created`.
 
 Do slow work that doesn't need the interpreter, such as a JDBC query, on a worker thread, and hand the result back with [`Environment.runLater()`](/docs/advanced/asynchronous-updates). The task given to `runLater()` runs on the interpreter of the session, so it can call BBj programs and update components:
 
@@ -110,13 +107,15 @@ The adapter calls it and turns every outcome into a status:
 
 ```bbj title="rating-adapter.bbj"
 rem Call-safe adapter for creditrating.bbj
-rem Arguments: balance (in), overdue (in), rating$ (out), status$ (out: OK or ERROR: text)
+rem Arguments: balance (in), overdue (in), rating$ (out), status$ (out)
+rem status$ is "OK", or "ERROR: " followed by the message
 enter balance, overdue, rating$, status$
 old_opts$ = opts
 old_prefix$ = pfx
 seterr failed
 
-rem Clear bit $08 of byte 1, so errors in called programs reach seterr, not the console
+rem Clear bit $08 of byte 1, so errors in called programs reach seterr
+rem and not the console
 new_opts$ = old_opts$
 new_opts$(1, 1) = and(new_opts$(1, 1), $f7$)
 setopts new_opts$
@@ -153,7 +152,8 @@ On the Java side, treat anything other than the documented success value as a fa
 
 ```java
 public String rate(BigDecimal balance, BigDecimal overdue) throws BBjException {
-  BBjInterpreter interpreter = Environment.getCurrent().getBBjAPI().getInterpreter();
+  BBjAPI api = Environment.getCurrent().getBBjAPI();
+  BBjInterpreter interpreter = api.getInterpreter();
   List<Object> result = interpreter.call(adapter, balance, overdue, "", "");
   String status = (String) result.get(3);
   if (!"OK".equals(status)) {

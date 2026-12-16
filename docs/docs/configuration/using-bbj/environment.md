@@ -60,7 +60,8 @@ To use the same WAR with a different path on each machine, set the parameter in 
 
 ```xml title="Jetty: $JETTY_BASE/webapps/myapp.xml, next to myapp.war"
 <?xml version="1.0"?>
-<!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "https://jetty.org/configure_10_0.dtd">
+<!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN"
+  "https://jetty.org/configure_10_0.dtd">
 <Configure class="org.eclipse.jetty.ee11.webapp.WebAppContext">
   <Set name="contextPath">/myapp</Set>
   <Set name="war"><Property name="jetty.webapps" default="."/>/myapp.war</Set>
