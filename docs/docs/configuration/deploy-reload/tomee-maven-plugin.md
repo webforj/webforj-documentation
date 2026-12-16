@@ -49,7 +49,9 @@ The plugin deploys the packaged war, so the goal is `package` instead of `compil
     <systemVariables>
       <tomee.remote.support>true</tomee.remote.support>
       <openejb.system.apps>true</openejb.system.apps>
-      <tomee.serialization.class.blacklist>-</tomee.serialization.class.blacklist>
+      <tomee.serialization.class.blacklist>
+        -
+      </tomee.serialization.class.blacklist>
     </systemVariables>
   </configuration>
 </plugin>
@@ -61,11 +63,17 @@ Compile a change, in an IDE or with `mvn compile` in a second terminal. The TomE
 
 ## Hotswap {#hotswap}
 
-The webforJ build plugin attaches a hotswap tool only to runs of the Spring Boot and Jetty plugins. For TomEE, the build plugin prepares the HotswapAgent configuration, and the `args` of the TomEE plugin pass the agent to TomEE. Point both at the same agent jar, the `hotswap-agent` artifact of the `org.hotswapagent` group:
+The webforJ build plugin attaches a hotswap tool only to runs of the Spring Boot and Jetty plugins. For TomEE, the build plugin prepares the HotswapAgent configuration, and the TomEE plugin passes the agent to TomEE. Point both at the same agent jar, the `hotswap-agent` artifact of the `org.hotswapagent` group:
 
 ```xml title="pom.xml"
 <properties>
   <hotswap.agent>/path/to/hotswap-agent.jar</hotswap.agent>
+  <hotswap.config>
+    ${project.build.directory}/hotswap/hotswap-agent.properties
+  </hotswap.config>
+  <hotswap.options>
+    autoHotswap=true,LOGGER=error,propertiesFilePath=${hotswap.config}
+  </hotswap.options>
 </properties>
 ```
 
@@ -85,17 +93,26 @@ The webforJ build plugin attaches a hotswap tool only to runs of the Spring Boot
 </plugin>
 ```
 
-In the TomEE plugin configuration from [context reload](#context-reload), add `args` and set `reloadOnUpdate` to `false`, so a copied class is swapped instead of reloading the app:
+In the TomEE plugin configuration from [context reload](#context-reload), add `args` and `javaagents`, and set `reloadOnUpdate` to `false`, so a copied class is swapped instead of reloading the app:
 
 ```xml title="pom.xml"
 <configuration>
-  <!-- user, password, tomeeClassifier, context, synchronization and systemVariables as above -->
-  <args>-javaagent:${hotswap.agent}=autoHotswap=true,LOGGER=error,propertiesFilePath=${project.build.directory}/hotswap/hotswap-agent.properties -javaagent:${settings.localRepository}/com/webforj/webforj-hotswap-observer/${webforj.version}/webforj-hotswap-observer-${webforj.version}.jar -Dwebforj.hotswap.tool=hotswapAgent -Dwebforj.hotswap.level=limited</args>
+  <!-- other settings as in the context reload configuration -->
+  <args>
+    -javaagent:${hotswap.agent}=${hotswap.options}
+    -Dwebforj.hotswap.tool=hotswapAgent
+    -Dwebforj.hotswap.level=limited
+  </args>
+  <javaagents>
+    <javaagent>
+      com.webforj:webforj-hotswap-observer:${webforj.version}
+    </javaagent>
+  </javaagents>
   <reloadOnUpdate>false</reloadOnUpdate>
 </configuration>
 ```
 
-The `webforj:watch` goal writes `hotswap-agent.properties` and resolves the `webforj-hotswap-observer` jar into the local Maven repository, so keep it in the goal before `tomee:run`. The build log still warns `hotswap is configured but the build has no supported application runner`, because the build plugin doesn't attach the tool itself. The TomEE log confirms the attachment with `HotswapAgent detected, registered for class redefinition events`.
+The `webforj:watch` goal writes `hotswap-agent.properties`, so keep it in the goal before `tomee:run`. The build log still warns `hotswap is configured but the build has no supported application runner`, because the build plugin doesn't attach the tool itself. The TomEE log confirms the attachment with `HotswapAgent detected, registered for class redefinition events`.
 
 When an IDE compiles only the changed view class, the page updates in place and the app state stays. `mvn compile` recompiles every class of the project, including the app class, so the page reloads in full. See [applying a change](/docs/configuration/deploy-reload/hotswap#applying-a-change).
 
@@ -116,7 +133,9 @@ Turn off the role check in `systemVariables`:
 ```xml title="pom.xml"
 <systemVariables>
   <!-- other variables as before -->
-  <openejb.internal.beans.security.enabled>false</openejb.internal.beans.security.enabled>
+  <openejb.internal.beans.security.enabled>
+    false
+  </openejb.internal.beans.security.enabled>
 </systemVariables>
 ```
 
