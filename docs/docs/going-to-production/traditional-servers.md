@@ -19,23 +19,58 @@ Tomcat 11 and Tomcat 10.1 run webforJ apps. Prefer Tomcat 11, which implements S
 1. Install Tomcat and run it on Java 21 or 25. `JAVA_HOME` sets the JDK that Tomcat runs on.
 2. Set `CATALINA_HOME` to the installation folder. `CATALINA_BASE` is the folder that holds `webapps`, and equals `CATALINA_HOME` unless you run separate instances. The Tomcat download sets neither variable, so without them the following commands use `/webapps` and `/bin`:
 
-   ```bash
-   export CATALINA_HOME=/opt/apache-tomcat-11.0.30
-   export CATALINA_BASE=$CATALINA_HOME
-   ```
+   <!-- vale off -->
+   <Tabs groupId="shell">
+     <TabItem value="bash" label="macOS and Linux" default>
+       ```bash
+       export CATALINA_HOME=/opt/apache-tomcat-11.0.30
+       export CATALINA_BASE=$CATALINA_HOME
+       ```
+     </TabItem>
+     <TabItem value="powershell" label="Windows (PowerShell)">
+       ```powershell
+       $env:CATALINA_HOME = "C:\apache-tomcat-11.0.30"
+       $env:CATALINA_BASE = $env:CATALINA_HOME
+       ```
+     </TabItem>
+   </Tabs>
+   <!-- vale on -->
 
 3. Remove the default `webapps/ROOT` folder.
 4. Copy the WAR as `ROOT.war` to serve the app at `/`:
 
-   ```bash
-   cp target/my-app-1.0-SNAPSHOT.war $CATALINA_BASE/webapps/ROOT.war
-   ```
+   <!-- vale off -->
+   <Tabs groupId="shell">
+     <TabItem value="bash" label="macOS and Linux" default>
+       ```bash
+       cp target/my-app-1.0-SNAPSHOT.war $CATALINA_BASE/webapps/ROOT.war
+       ```
+     </TabItem>
+     <TabItem value="powershell" label="Windows (PowerShell)">
+       ```powershell
+       Copy-Item target/my-app-1.0-SNAPSHOT.war `
+         "$env:CATALINA_BASE/webapps/ROOT.war"
+       ```
+     </TabItem>
+   </Tabs>
+   <!-- vale on -->
 
 5. Start Tomcat:
 
-   ```bash
-   $CATALINA_HOME/bin/startup.sh
-   ```
+   <!-- vale off -->
+   <Tabs groupId="shell">
+     <TabItem value="bash" label="macOS and Linux" default>
+       ```bash
+       $CATALINA_HOME/bin/startup.sh
+       ```
+     </TabItem>
+     <TabItem value="powershell" label="Windows (PowerShell)">
+       ```powershell
+       & "$env:CATALINA_HOME/bin/startup.bat"
+       ```
+     </TabItem>
+   </Tabs>
+   <!-- vale on -->
 
 Copying the WAR as `my-app.war` serves the app at `/my-app/` instead. A Spring Boot app needs extra configuration for this, see [Spring Boot apps](#spring-boot-apps).
 
@@ -45,25 +80,61 @@ Use Jetty 12.1 with the `ee11` environment, which the archetypes develop against
 
 1. Download the Jetty home from [jetty.org](https://jetty.org/download.html) and create a Jetty base for the app:
 
-   ```bash
-   export JETTY_HOME=/opt/jetty-home-12.1.16
-   mkdir -p /opt/my-app-base && cd /opt/my-app-base
-   java -jar "$JETTY_HOME/start.jar" --add-modules=server,http,ee11-deploy
-   ```
+   <!-- vale off -->
+   <Tabs groupId="shell">
+     <TabItem value="bash" label="macOS and Linux" default>
+       ```bash
+       export JETTY_HOME=/opt/jetty-home-12.1.16
+       mkdir -p /opt/my-app-base && cd /opt/my-app-base
+       java -jar "$JETTY_HOME/start.jar" --add-modules=server,http,ee11-deploy
+       ```
+     </TabItem>
+     <TabItem value="powershell" label="Windows (PowerShell)">
+       ```powershell
+       $env:JETTY_HOME = "C:\jetty-home-12.1.16"
+       New-Item -ItemType Directory -Force C:\my-app-base | Out-Null
+       Set-Location C:\my-app-base
+       java -jar "$env:JETTY_HOME/start.jar" "--add-modules=server,http,ee11-deploy"
+       ```
+     </TabItem>
+   </Tabs>
+   <!-- vale on -->
 
    A [Spring Boot app](#spring-boot-apps) packaged as a WAR also needs the `ee11-annotations` module.
 
 2. Copy the WAR into the `webapps` folder of the base:
 
-   ```bash
-   cp ~/my-app/target/my-app-1.0-SNAPSHOT.war webapps/ROOT.war
-   ```
+   <!-- vale off -->
+   <Tabs groupId="shell">
+     <TabItem value="bash" label="macOS and Linux" default>
+       ```bash
+       cp ~/my-app/target/my-app-1.0-SNAPSHOT.war webapps/ROOT.war
+       ```
+     </TabItem>
+     <TabItem value="powershell" label="Windows (PowerShell)">
+       ```powershell
+       Copy-Item ~/my-app/target/my-app-1.0-SNAPSHOT.war webapps/ROOT.war
+       ```
+     </TabItem>
+   </Tabs>
+   <!-- vale on -->
 
 3. Start Jetty:
 
-   ```bash
-   java -jar "$JETTY_HOME/start.jar"
-   ```
+   <!-- vale off -->
+   <Tabs groupId="shell">
+     <TabItem value="bash" label="macOS and Linux" default>
+       ```bash
+       java -jar "$JETTY_HOME/start.jar"
+       ```
+     </TabItem>
+     <TabItem value="powershell" label="Windows (PowerShell)">
+       ```powershell
+       java -jar "$env:JETTY_HOME/start.jar"
+       ```
+     </TabItem>
+   </Tabs>
+   <!-- vale on -->
 
 Jetty 12.1 deploys the WARs in `webapps` only at startup. To deploy a new version, replace the WAR, then restart Jetty.
 

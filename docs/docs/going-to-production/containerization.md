@@ -4,11 +4,20 @@ title: Containerization
 description: Write a Dockerfile for a webforJ app, pick a base image, and build and run the container image for a Spring Boot JAR or a WAR on Jetty.
 ---
 
-A container image packages the app with the Java runtime it needs, so the same image runs on your machine, on a container platform, and on most cloud services. The Dockerfiles in this article build the app inside the image, so the build machine only needs Docker.
+A container image packages the app with the Java runtime it needs, so the same image runs on your machine, on a container platform, and on most cloud services. There are two ways to build one:
+
+| | Dockerfile | Spring Boot Maven plugin |
+|---|---|---|
+| Works for | Spring Boot JAR and WAR | Spring Boot JAR |
+| You add | A `Dockerfile` in the project root | An `<image>` element in `pom.xml` |
+| Build command | `docker build` | `mvn spring-boot:build-image` |
+| Build machine needs | Docker | Docker, Maven, and a JDK |
+
+Choose one of them. The plugin builds the image directly and doesn't create a `Dockerfile`, so `docker build` doesn't work in a project that has only the plugin configuration. The [OpenShift](./cloud/deploying-to-openshift) guide builds the image in the cluster and needs the `Dockerfile`. On [Google Cloud](./cloud/deploying-to-google-cloud), only a WAR needs it.
 
 ## Write a Dockerfile {#write-a-dockerfile}
 
-Put the `Dockerfile` in the root folder of the project, next to `pom.xml`. Both variants use a multi-stage build: the first stage runs Maven, and the second stage contains only the runtime and the packaged app.
+Create a file named `Dockerfile`, without an extension, in the root folder of the project next to `pom.xml`, and copy the variant for your packaging into it. Both variants use a multi-stage build: the first stage runs Maven, and the second stage contains only the runtime and the packaged app.
 
 <!-- vale off -->
 <Tabs>
@@ -81,29 +90,25 @@ node_modules/
 
 ## Build an image without a Dockerfile {#build-an-image-without-a-dockerfile}
 
-A Spring Boot app can also build its image with the Spring Boot Maven plugin, which uses [buildpacks](https://docs.spring.io/spring-boot/maven-plugin/build-image.html). The build machine needs Docker and Maven, but no Dockerfile. The image runs as a non-root user and sizes the Java heap from the memory limit of the container, when you start it with one.
+A Spring Boot app can also build its image with the Spring Boot Maven plugin, which uses [buildpacks](https://docs.spring.io/spring-boot/maven-plugin/build-image.html). It needs no `Dockerfile` and doesn't create one. The image runs as a non-root user and sizes the Java heap from the memory limit of the container, when you start it with one.
 
-Add the `<image>` element to the `<configuration>` of the plugin in `pom.xml`. Projects created from an archetype already have this element with `excludeDevtools`:
+Projects created from an archetype already declare the `spring-boot-maven-plugin` in `pom.xml`. Don't add the plugin again. Find its `<configuration>` element and add only the highlighted `<image>` element to it:
 
-```xml title="pom.xml"
-<plugin>
-  <groupId>org.springframework.boot</groupId>
-  <artifactId>spring-boot-maven-plugin</artifactId>
-  <configuration>
-    <excludeDevtools>true</excludeDevtools>
-    <image>
-      <env>
-        <BP_JVM_VERSION>21</BP_JVM_VERSION>
-        <BPE_DEFAULT_SPRING_PROFILES_ACTIVE>
-          prod
-        </BPE_DEFAULT_SPRING_PROFILES_ACTIVE>
-        <BPE_DEFAULT_WEBFORJ_RELOADONSERVERERROR>
-          true
-        </BPE_DEFAULT_WEBFORJ_RELOADONSERVERERROR>
-      </env>
-    </image>
-  </configuration>
-</plugin>
+```xml title="pom.xml" {3-13}
+<configuration>
+  <excludeDevtools>true</excludeDevtools>
+  <image>
+    <env>
+      <BP_JVM_VERSION>21</BP_JVM_VERSION>
+      <BPE_DEFAULT_SPRING_PROFILES_ACTIVE>
+        prod
+      </BPE_DEFAULT_SPRING_PROFILES_ACTIVE>
+      <BPE_DEFAULT_WEBFORJ_RELOADONSERVERERROR>
+        true
+      </BPE_DEFAULT_WEBFORJ_RELOADONSERVERERROR>
+    </env>
+  </image>
+</configuration>
 ```
 
 | Setting | Effect |
@@ -115,10 +120,33 @@ Add the `<image>` element to the `<configuration>` of the plugin in `pom.xml`. P
 Then build the image:
 
 ```bash
-mvn spring-boot:build-image -Dspring-boot.build-image.imageName=my-app
+mvn spring-boot:build-image "-Dspring-boot.build-image.imageName=my-app"
 ```
 
-The goal runs the tests of the project first. A failing test stops the build, add `-DskipTests` to skip them.
+The goal runs the tests of the project first. A failing test stops the build, add `-DskipTests` to skip them. Run the image as described in [Build and run the image](#build-and-run-the-image), without the `docker build` command.
+
+For a cloud service that pulls the image from a registry, use the full image name and set the platform. The image is then ready for `docker push`:
+
+<!-- vale off -->
+<Tabs groupId="shell">
+  <TabItem value="bash" label="macOS and Linux" default>
+    ```bash
+    mvn spring-boot:build-image \
+      -Dspring-boot.build-image.imageName=<registry>/my-app:1 \
+      -Dspring-boot.build-image.imagePlatform=linux/amd64
+    docker push <registry>/my-app:1
+    ```
+  </TabItem>
+  <TabItem value="powershell" label="Windows (PowerShell)">
+    ```powershell
+    mvn spring-boot:build-image `
+      "-Dspring-boot.build-image.imageName=<registry>/my-app:1" `
+      "-Dspring-boot.build-image.imagePlatform=linux/amd64"
+    docker push <registry>/my-app:1
+    ```
+  </TabItem>
+</Tabs>
+<!-- vale on -->
 
 ## Choose a base image {#choose-a-base-image}
 
@@ -145,12 +173,26 @@ Open `http://localhost:8080/` and check the app as described in [Verify the buil
 
 Pass settings as environment variables instead of rebuilding the image. A Spring Boot app maps them to properties:
 
-```bash
-docker run --rm -p 8080:8080 \
-  -e WEBFORJ_CLIENTHEARTBEATRATE=25s \
-  -e SERVER_PORT=8080 \
-  my-app
-```
+<!-- vale off -->
+<Tabs groupId="shell">
+  <TabItem value="bash" label="macOS and Linux" default>
+    ```bash
+    docker run --rm -p 8080:8080 \
+      -e WEBFORJ_CLIENTHEARTBEATRATE=25s \
+      -e SERVER_PORT=8080 \
+      my-app
+    ```
+  </TabItem>
+  <TabItem value="powershell" label="Windows (PowerShell)">
+    ```powershell
+    docker run --rm -p 8080:8080 `
+      -e WEBFORJ_CLIENTHEARTBEATRATE=25s `
+      -e SERVER_PORT=8080 `
+      my-app
+    ```
+  </TabItem>
+</Tabs>
+<!-- vale on -->
 
 ## Run more than one container {#run-more-than-one-container}
 
@@ -176,6 +218,31 @@ server {
 }
 ```
 
-Start the app containers before nginx. nginx stops at startup when it can't resolve `app1` or `app2`.
+Start the app containers before nginx, in the same Docker network. nginx stops at startup when it can't resolve `app1` or `app2`:
+
+<!-- vale off -->
+<Tabs groupId="shell">
+  <TabItem value="bash" label="macOS and Linux" default>
+    ```bash
+    docker network create my-app-net
+    docker run -d --name app1 --network my-app-net my-app
+    docker run -d --name app2 --network my-app-net my-app
+    docker run -d --name web --network my-app-net -p 8080:80 \
+      -v "${PWD}/default.conf:/etc/nginx/conf.d/default.conf:ro" nginx
+    ```
+  </TabItem>
+  <TabItem value="powershell" label="Windows (PowerShell)">
+    ```powershell
+    docker network create my-app-net
+    docker run -d --name app1 --network my-app-net my-app
+    docker run -d --name app2 --network my-app-net my-app
+    docker run -d --name web --network my-app-net -p 8080:80 `
+      -v "${PWD}/default.conf:/etc/nginx/conf.d/default.conf:ro" nginx
+    ```
+  </TabItem>
+</Tabs>
+<!-- vale on -->
+
+Open `http://localhost:8080/`. To remove the containers and the network, run `docker rm -f web app1 app2`, then `docker network rm my-app-net`.
 
 `ip_hash` uses the first three parts of an IPv4 address. All users in the same `/24` network, or behind the same NAT or proxy, reach one container. Managed load balancers offer cookie-based stickiness, which spreads such users and is the better choice in the cloud.

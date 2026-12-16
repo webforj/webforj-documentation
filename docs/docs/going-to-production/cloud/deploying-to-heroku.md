@@ -44,15 +44,30 @@ Without this setting, users see errors every 30 seconds. See [requests that stay
 
 Heroku builds the app from Git, so commit the project first. The commands push the `main` branch; push another branch with `git push heroku <branch>:main`.
 
-```bash
-heroku create my-app
-heroku config:set SPRING_PROFILES_ACTIVE=prod \
-  WEBFORJ_CLIENTHEARTBEATRATE=25s WEBFORJ_RELOADONSERVERERROR=true
-heroku features:enable http-session-affinity
-git push heroku main
-```
+<!-- vale off -->
+<Tabs groupId="shell">
+  <TabItem value="bash" label="macOS and Linux" default>
+    ```bash
+    heroku create my-app
+    heroku config:set SPRING_PROFILES_ACTIVE=prod \
+      WEBFORJ_CLIENTHEARTBEATRATE=25s WEBFORJ_RELOADONSERVERERROR=true
+    heroku features:enable http-session-affinity
+    git push heroku main
+    ```
+  </TabItem>
+  <TabItem value="powershell" label="Windows (PowerShell)">
+    ```powershell
+    heroku create my-app
+    heroku config:set SPRING_PROFILES_ACTIVE=prod `
+      WEBFORJ_CLIENTHEARTBEATRATE=25s WEBFORJ_RELOADONSERVERERROR=true
+    heroku features:enable http-session-affinity
+    git push heroku main
+    ```
+  </TabItem>
+</Tabs>
+<!-- vale on -->
 
-`WEBFORJ_RELOADONSERVERERROR=true` lets open pages reload by themselves after a dyno restarts. The build runs `mvn package` and starts the app with the `Procfile`. `heroku open` opens the app, and `heroku logs --tail` follows the logs.
+`WEBFORJ_RELOADONSERVERERROR=true` lets open pages reload by themselves after a dyno restarts. The build runs `mvn package` and starts the app with the `Procfile`. `heroku open` opens the app, and `heroku logs --tail` follows the logs. To stop the costs after a test, delete the app with `heroku apps:destroy my-app`.
 
 ## Restarts and scaling {#restarts-and-scaling}
 

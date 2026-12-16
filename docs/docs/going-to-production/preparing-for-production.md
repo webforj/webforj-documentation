@@ -42,7 +42,7 @@ Run the packaged app the way production runs it before you deploy:
   <TabItem value="spring" label="Spring Boot" default>
     ```bash
     mvn package
-    java -jar target/my-app-1.0-SNAPSHOT.jar --spring.profiles.active=prod
+    java -jar target/my-app-1.0-SNAPSHOT.jar "--spring.profiles.active=prod"
     ```
 
     The app opens at `http://localhost:8080/`. The log names the active profile: `The following 1 profile is active: "prod"`.
@@ -59,6 +59,8 @@ Run the packaged app the way production runs it before you deploy:
     ```bash
     unzip -p target/my-app-1.0-SNAPSHOT.war WEB-INF/classes/webforj.conf
     ```
+
+    On Windows, use `tar -xOf` instead of `unzip -p`.
 
     To test on the server you use in production, deploy the WAR to a local Jetty or Tomcat as described in [Traditional Servers](./traditional-servers), or run it in a container as described in [Containerization](./containerization).
   </TabItem>
@@ -80,6 +82,8 @@ Run the packaged app the way production runs it before you deploy:
     ```bash
     unzip -p target/my-app-1.0-SNAPSHOT.jar webforj.conf
     ```
+
+    On Windows, use `tar -xOf` instead of `unzip -p`.
 
     If the deployment fails, look up the message in [Troubleshooting](/docs/configuration/bbjship/troubleshooting). To remove the app from your BBjServices after the check, run `mvn webforj:bbj-undeploy`.
   </TabItem>
