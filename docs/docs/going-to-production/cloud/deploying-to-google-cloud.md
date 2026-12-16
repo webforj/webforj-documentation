@@ -24,7 +24,8 @@ Sign in, select the project, and turn on the services Cloud Run uses:
 ```bash
 gcloud auth login
 gcloud config set project my-project-id
-gcloud services enable run.googleapis.com cloudbuild.googleapis.com artifactregistry.googleapis.com
+gcloud services enable run.googleapis.com cloudbuild.googleapis.com \
+  artifactregistry.googleapis.com
 ```
 
 In a new project, a deploy right after turning on the services can fail with `PERMISSION_DENIED` for the default service account while the services finish starting. Wait a few minutes and run the deploy again.

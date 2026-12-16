@@ -97,7 +97,8 @@ A webforJ app depends on two settings. App Service often turns them on when it c
 
 ```bash
 az webapp config set --resource-group my-app-rg --name my-app --always-on true
-az webapp update --resource-group my-app-rg --name my-app --client-affinity-enabled true
+az webapp update --resource-group my-app-rg --name my-app \
+  --client-affinity-enabled true
 ```
 
 | Setting | Why |
@@ -142,18 +143,22 @@ Azure Container Apps runs the container image from [Containerization](../contain
 
 ```bash
 az group create --name my-app-rg --location westeurope
-az containerapp env create --name my-env --resource-group my-app-rg --location westeurope
+az containerapp env create --name my-env --resource-group my-app-rg \
+  --location westeurope
 ```
 
 Then create the app and turn on sticky sessions:
 
 ```bash
-az containerapp create --name my-app --resource-group my-app-rg --environment my-env \
+az containerapp create --name my-app --resource-group my-app-rg \
+  --environment my-env \
   --image <registry>/my-app:1 --ingress external --target-port 8080 \
   --min-replicas 1 --max-replicas 3 \
-  --scale-rule-name http --scale-rule-type http --scale-rule-http-concurrency 200 \
+  --scale-rule-name http --scale-rule-type http \
+  --scale-rule-http-concurrency 200 \
   --env-vars SPRING_PROFILES_ACTIVE=prod
-az containerapp ingress sticky-sessions set --name my-app --resource-group my-app-rg --affinity sticky
+az containerapp ingress sticky-sessions set \
+  --name my-app --resource-group my-app-rg --affinity sticky
 ```
 
 - For an image in a private registry such as Azure Container Registry, add `--registry-server <registry>`.

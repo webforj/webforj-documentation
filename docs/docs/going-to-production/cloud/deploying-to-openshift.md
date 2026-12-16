@@ -23,9 +23,12 @@ oc login --token=<token> --server=<server>
 OpenShift runs containers with a random user ID in the root group. The Spring Boot image works without changes. The Jetty image writes to its base folder at startup and fails with `Permission denied`. For a WAR, replace the `COPY --from=build` line in the Jetty Dockerfile with these lines, which give the root group write access:
 
 ```dockerfile title="Dockerfile"
-COPY --from=build --chown=jetty:root /src/target/*.war /var/lib/jetty/webapps/ROOT.war
+COPY --from=build --chown=jetty:root /src/target/*.war \
+  /var/lib/jetty/webapps/ROOT.war
 USER root
-RUN mkdir -p /tmp/jetty && chgrp -R 0 /var/lib/jetty /tmp/jetty && chmod -R g=u /var/lib/jetty /tmp/jetty
+RUN mkdir -p /tmp/jetty \
+ && chgrp -R 0 /var/lib/jetty /tmp/jetty \
+ && chmod -R g=u /var/lib/jetty /tmp/jetty
 USER jetty
 ```
 

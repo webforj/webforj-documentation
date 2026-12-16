@@ -46,7 +46,8 @@ Heroku builds the app from Git, so commit the project first. The commands push t
 
 ```bash
 heroku create my-app
-heroku config:set SPRING_PROFILES_ACTIVE=prod WEBFORJ_CLIENTHEARTBEATRATE=25s WEBFORJ_RELOADONSERVERERROR=true
+heroku config:set SPRING_PROFILES_ACTIVE=prod \
+  WEBFORJ_CLIENTHEARTBEATRATE=25s WEBFORJ_RELOADONSERVERERROR=true
 heroku features:enable http-session-affinity
 git push heroku main
 ```

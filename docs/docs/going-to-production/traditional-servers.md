@@ -101,7 +101,8 @@ The deployment descriptor of an archetype project:
 <?xml version="1.0" encoding="UTF-8"?>
 <web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+  xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+    https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
   metadata-complete="true" version="6.0">
   <servlet>
     <servlet-name>WebforjServlet</servlet-name>
@@ -133,6 +134,8 @@ A Spring Boot app runs as an executable JAR by default. To deploy it to Tomcat 1
 
 2. Add a class that extends `SpringBootServletInitializer`. The class that extends `App` can't extend another class, so the initializer needs a class of its own:
 
+   <!-- vale Google.CodeLineLength = NO -->
+
    ```java title="ServletInitializer.java"
    import org.springframework.boot.builder.SpringApplicationBuilder;
    import org.springframework.boot.web.servlet.support.SpringBootServletInitializer;
@@ -140,11 +143,14 @@ A Spring Boot app runs as an executable JAR by default. To deploy it to Tomcat 1
    public class ServletInitializer extends SpringBootServletInitializer {
 
      @Override
-     protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {
+     protected SpringApplicationBuilder configure(
+         SpringApplicationBuilder application) {
        return application.sources(Application.class);
      }
    }
    ```
+
+   <!-- vale Google.CodeLineLength = YES -->
 
 3. Build the WAR with `mvn package`. The app needs no `web.xml` or `webforj.conf`, and keeps its Spring properties files.
 

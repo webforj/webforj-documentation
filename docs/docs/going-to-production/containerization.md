@@ -21,7 +21,8 @@ Put the `Dockerfile` in the root folder of the project, next to `pom.xml`. Both 
     RUN mvn -B -q dependency:go-offline
     COPY src ./src
     RUN mvn -B -q package -DskipTests \
-     && java -Djarmode=tools -jar target/*.jar extract --layers --launcher --destination /extracted
+     && java -Djarmode=tools -jar target/*.jar extract \
+          --layers --launcher --destination /extracted
 
     FROM eclipse-temurin:21-jre
     WORKDIR /app
@@ -50,7 +51,8 @@ Put the `Dockerfile` in the root folder of the project, next to `pom.xml`. Both 
 
     FROM jetty:12.1-jdk21
     RUN java -jar "$JETTY_HOME/start.jar" --add-modules=ee11-deploy
-    COPY --from=build --chown=jetty:jetty /src/target/*.war /var/lib/jetty/webapps/ROOT.war
+    COPY --from=build --chown=jetty:jetty /src/target/*.war \
+      /var/lib/jetty/webapps/ROOT.war
     ENV JAVA_OPTIONS="-XX:MaxRAMPercentage=75"
     EXPOSE 8080
     ```
@@ -92,8 +94,12 @@ Add the `<image>` element to the `<configuration>` of the plugin in `pom.xml`. P
     <image>
       <env>
         <BP_JVM_VERSION>21</BP_JVM_VERSION>
-        <BPE_DEFAULT_SPRING_PROFILES_ACTIVE>prod</BPE_DEFAULT_SPRING_PROFILES_ACTIVE>
-        <BPE_DEFAULT_WEBFORJ_RELOADONSERVERERROR>true</BPE_DEFAULT_WEBFORJ_RELOADONSERVERERROR>
+        <BPE_DEFAULT_SPRING_PROFILES_ACTIVE>
+          prod
+        </BPE_DEFAULT_SPRING_PROFILES_ACTIVE>
+        <BPE_DEFAULT_WEBFORJ_RELOADONSERVERERROR>
+          true
+        </BPE_DEFAULT_WEBFORJ_RELOADONSERVERERROR>
       </env>
     </image>
   </configuration>

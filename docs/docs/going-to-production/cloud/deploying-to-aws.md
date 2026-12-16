@@ -136,12 +136,16 @@ Use these settings for the service:
 Then set stickiness and timeouts on the load balancer:
 
 ```bash
-aws elbv2 modify-target-group-attributes --target-group-arn <target-group-arn> --attributes \
-  Key=stickiness.enabled,Value=true \
-  Key=stickiness.type,Value=lb_cookie \
-  Key=deregistration_delay.timeout_seconds,Value=60
-aws elbv2 modify-load-balancer-attributes --load-balancer-arn <load-balancer-arn> --attributes \
-  Key=idle_timeout.timeout_seconds,Value=120
+aws elbv2 modify-target-group-attributes \
+  --target-group-arn <target-group-arn> \
+  --attributes \
+    Key=stickiness.enabled,Value=true \
+    Key=stickiness.type,Value=lb_cookie \
+    Key=deregistration_delay.timeout_seconds,Value=60
+aws elbv2 modify-load-balancer-attributes \
+  --load-balancer-arn <load-balancer-arn> \
+  --attributes \
+    Key=idle_timeout.timeout_seconds,Value=120
 ```
 
 Run a Spring Boot image with `SPRING_PROFILES_ACTIVE=prod` and `WEBFORJ_RELOADONSERVERERROR=true`. The Spring Boot image from [Containerization](../containerization) already sets both.
@@ -182,10 +186,14 @@ Express Mode switches between two target groups on every deployment. Turn on sti
 
 ```bash
 aws elbv2 modify-rule --rule-arn <rule-arn> --actions file://actions.json
-aws elbv2 modify-target-group-attributes --target-group-arn <first-target-group-arn> --attributes \
-  Key=stickiness.enabled,Value=true Key=stickiness.type,Value=lb_cookie
-aws elbv2 modify-target-group-attributes --target-group-arn <second-target-group-arn> --attributes \
-  Key=stickiness.enabled,Value=true Key=stickiness.type,Value=lb_cookie
+aws elbv2 modify-target-group-attributes \
+  --target-group-arn <first-target-group-arn> \
+  --attributes \
+    Key=stickiness.enabled,Value=true Key=stickiness.type,Value=lb_cookie
+aws elbv2 modify-target-group-attributes \
+  --target-group-arn <second-target-group-arn> \
+  --attributes \
+    Key=stickiness.enabled,Value=true Key=stickiness.type,Value=lb_cookie
 ```
 
 The settings stay in place for later deployments.
@@ -203,13 +211,15 @@ Lightsail container services run the container image from [Containerization](../
 Uploading an image needs Docker and the [`lightsailctl` plugin](https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-install-software.html) next to the AWS CLI. Create the service with a scale of 1:
 
 ```bash
-aws lightsail create-container-service --service-name my-app --power micro --scale 1
+aws lightsail create-container-service --service-name my-app \
+  --power micro --scale 1
 ```
 
 The service takes a few minutes to start. When `aws lightsail get-container-services --service-name my-app` shows the state `READY`, upload the image:
 
 ```bash
-aws lightsail push-container-image --service-name my-app --label app --image my-app:1
+aws lightsail push-container-image --service-name my-app \
+  --label app --image my-app:1
 ```
 
 The command prints the name of the uploaded image, such as `:my-app.app.1`. Use it in the deployment:
@@ -237,7 +247,8 @@ The command prints the name of the uploaded image, such as `:my-app.app.1`. Use 
 ```
 
 ```bash
-aws lightsail create-container-service-deployment --cli-input-json file://deployment.json
+aws lightsail create-container-service-deployment \
+  --cli-input-json file://deployment.json
 ```
 
 For a new release, upload the new image, change the image name in `deployment.json`, and run the deployment again. Open pages reload by themselves.
