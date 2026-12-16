@@ -21,6 +21,11 @@ A standalone webforJ app doesn't need a local BBj installation to run, because t
 The BASIS JDBC driver is published to Maven Central as `cloud.basis:bbj-jdbc-driver`, with one version per BBj release, starting with 25.11. Use the version of the BBjServices your app connects to:
 
 ```xml title="pom.xml"
+<properties>
+  <!-- Version of the BBjServices the app connects to -->
+  <bbj.version>26.03</bbj.version>
+</properties>
+
 <dependency>
   <groupId>cloud.basis</groupId>
   <artifactId>bbj-jdbc-driver</artifactId>

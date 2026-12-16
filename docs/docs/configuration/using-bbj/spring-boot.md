@@ -8,13 +8,13 @@ A [Spring Boot](/docs/integrations/spring/spring-boot) app runs the same engine 
 
 ## Dependencies {#dependencies}
 
-Add the JDBC driver from Maven Central, see [Adding the JDBC driver](./environment#adding-the-jdbc-driver). Add `jetty-util` without a version only when the app serves BBxServlets. Don't add `BBjAdminAPI.jar`, see [What the engine brings](./environment#what-the-engine-brings).
+Add the JDBC driver from Maven Central and define the `bbj.version` property, see [Adding the JDBC driver](./environment#adding-the-jdbc-driver). Add `jetty-util` without a version only when the app serves BBxServlets. Don't add `BBjAdminAPI.jar`, see [What the engine brings](./environment#what-the-engine-brings).
 
 ```xml title="pom.xml"
 <dependency>
   <groupId>cloud.basis</groupId>
   <artifactId>bbj-jdbc-driver</artifactId>
-  <version>26.03</version>
+  <version>${bbj.version}</version>
 </dependency>
 <dependency>
   <groupId>org.eclipse.jetty</groupId>
