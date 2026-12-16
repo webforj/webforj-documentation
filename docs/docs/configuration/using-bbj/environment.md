@@ -12,7 +12,7 @@ A standalone webforJ app doesn't need a local BBj installation to run, because t
 | --- | --- | --- |
 | BBj interpreter | Yes | Each browser session of the app runs on its own BBj interpreter thread. See [Calling BBj programs](./calling-bbj-programs). |
 | `config.bbx` | A built-in minimal file, read from the classpath as `!!bbj/config.bbx` | The webforJ app always runs with this file. It sets no `PREFIX`, so BBj programs aren't found by bare name. |
-| BBj administration API classes | Yes | Don't add `BBjAdminAPI.jar`. It repeats about 12,000 classes the engine already contains, and two copies of a class on one classpath break in ways that are hard to trace. |
+| BBj administration API classes | Yes | Don't add `BBjAdminAPI.jar`. It contains duplicates of classes already in engine, and two copies of a class on one classpath break in ways that are hard to trace. |
 | BASIS JDBC driver | No | Add `cloud.basis:bbj-jdbc-driver` to read a BBj database, see [Adding the JDBC driver](#adding-the-jdbc-driver). It shares no classes with the engine. |
 | Jetty utilities | No | Add `jetty-util` when the app serves [BBxServlets](./standalone-war#bbxservlets). |
 
@@ -24,27 +24,24 @@ The BASIS JDBC driver is published to Maven Central as `cloud.basis:bbj-jdbc-dri
 <dependency>
   <groupId>cloud.basis</groupId>
   <artifactId>bbj-jdbc-driver</artifactId>
-  <version>26.03</version>
+  <version>${bbj.version}</version>
 </dependency>
 ```
 
-It's the same driver as `BBjJDBC.jar` in the `lib` folder of a BBj installation and registers the same driver class, `com.basis.jdbc.BasisDriver`. When BBjServices is upgraded, update the version together with it.
+It's the same driver as `BBjJDBC.jar` in the `lib` folder of a BBj installation and registers the same driver class, `com.basis.jdbc.BasisDriver`.
 
 Don't point a `system` scope dependency at `BBjJDBC.jar` in a BBj installation instead. It ties the build to one machine, and the driver isn't packaged into the WAR, so the app works in development and fails on the server.
 
 ## Where `webforj.conf` is read from {#where-webforjconf-is-read-from}
 
-`WebforjServlet` reads one `webforj.conf` and takes the first of these that exists:
+Keep `webforj.conf` in one of two places:
 
-1. The file named by the `config` init parameter of the servlet, or by a `config` context parameter in `web.xml`
-2. `webapps/config.d/webforj.conf` under the server base folder, or `webapps/webforj.conf` when there is no `config.d` folder. The server base folder is `jetty.base` for Jetty, `catalina.base` for Tomcat, and otherwise the working folder of the process. In Spring Boot, `catalina.base` is a temporary folder, so this step doesn't apply there.
-3. `webforj.conf` on the classpath, normally from `src/main/resources`
+- **In the project**, as `src/main/resources/webforj.conf`. It's packaged into the WAR and used by default. This is enough when the settings are the same on every machine, or differ only in values that come from [environment variables](#relative-paths).
+- **In a folder on the server**, such as `/etc/myapp/webforj.conf`, named with the `config` parameter. The server then uses this file instead of the one in the WAR. Choose this when an administrator maintains the settings, or when they differ between servers.
 
-:::danger Don't put configuration under `webapps`
-A standalone Jetty or Tomcat deploys every folder in `webapps` as a web app. A `webapps/config.d` folder is then published, by Jetty as `/config` and by Tomcat as `/config.d`, and anyone can download `webforj.conf` and every BBj program and `config.bbx` stored next to it. Use step 2 only where that folder isn't deployed.
-:::
+### Using a file on the server {#using-a-file-on-the-server}
 
-To keep machine-specific settings out of the WAR, keep `webforj.conf` in a folder outside `webapps` and name it with the `config` parameter. The parameter can come from `web.xml`, which fixes the path at build time, or from the server, which leaves the WAR the same on every machine:
+Set the `config` parameter to the absolute path of the file. In `web.xml`, the path is fixed when you build the WAR:
 
 ```xml title="web.xml"
 <context-param>
@@ -52,6 +49,8 @@ To keep machine-specific settings out of the WAR, keep `webforj.conf` in a folde
   <param-value>/etc/myapp/webforj.conf</param-value>
 </context-param>
 ```
+
+To use the same WAR with a different path on each machine, set the parameter in the configuration of the server instead:
 
 ```xml title="Tomcat: $CATALINA_BASE/conf/Catalina/localhost/myapp.xml"
 <Context>
@@ -74,12 +73,21 @@ To keep machine-specific settings out of the WAR, keep `webforj.conf` in a folde
 
 The name of the Tomcat file sets the context path, here `/myapp`. The Jetty file uses the `ee11` environment, which needs the `ee11-deploy` module. Use the package of the environment your Jetty base runs.
 
+:::danger Keep the file out of `webapps`
+Jetty and Tomcat publish folders in `webapps` as web apps. If you store `webforj.conf` in a folder there, anyone can download it, along with the BBj programs and `config.bbx` files next to it.
+
+Without a `config` parameter, the engine also looks for `webapps/config.d/webforj.conf` on the server, or for `webapps/webforj.conf` if there is no `config.d` folder, and prefers it to the file in the WAR. Remove such a file if the app uses settings you didn't expect.
+:::
+
 ### Relative paths {#relative-paths}
 
-Relative paths in the `basis` section, such as program files, a `config.bbx`, or classpath entries, resolve against the **folder of the configuration file**. For a file named with the `config` parameter, that's the folder of that file, so programs and `config.bbx` files can sit next to it. For a `webforj.conf` read from the classpath, that's the folder from step 2, for example `<server base>/webapps/`, and not the folder of your project or of the WAR. In Spring Boot, it's a temporary folder that changes on every start. A path that works in one setup then points at nothing in another.
+Relative paths in the `basis` section, such as program files, a `config.bbx`, or classpath entries, resolve differently for the two places:
+
+- **File on the server**: against the folder of that file, so programs and `config.bbx` files can sit next to it.
+- **File in the WAR**: against the `webapps` folder of the server, and not against your project or the WAR. During development, that's a `webapps` folder in the project folder, and in Spring Boot it's in a temporary folder that changes on every start.
 
 <!-- vale Google.Acronyms = NO -->
-Use absolute paths, or build them from an environment variable. `webforj.conf` uses the [HOCON](https://github.com/lightbend/config/blob/master/HOCON.md) format, which substitutes environment variables:
+With the file in the WAR, use absolute paths, or build them from an environment variable. `webforj.conf` uses the [HOCON](https://github.com/lightbend/config/blob/master/HOCON.md) format, which substitutes environment variables:
 <!-- vale Google.Acronyms = YES -->
 
 ```ini title="webforj.conf"
@@ -119,4 +127,3 @@ An app that works in the IDE can still fail as a service, because the service ru
 - **Environment**: variables such as `BBJ_APP_HOME`, the working folder, and the `jetty.base` or `catalina.base` the container sets
 - **Files**: read access to programs and configuration files, with case-sensitive names on Linux
 - **Configuration**: the `Using configuration` line and the resolved paths that `basis.debug.config` logs
-- **Shared servers**: don't use a production or shared BBjServices for development without agreement from its owners. Some development tooling restarts BBjServices, see [BBjServices](/docs/configuration/deploy-reload/bbjservices).

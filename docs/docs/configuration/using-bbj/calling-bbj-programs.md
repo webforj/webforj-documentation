@@ -22,7 +22,7 @@ List<Object> result = interpreter.call("greet.bbj", "World", "");
 String greeting = (String) result.get(1);
 ```
 
-`call()` throws a `BBjException` when the program can't be found or ends with an error. Treat that as a failure of the operation, and don't fall back to a default value.
+`call()` throws a `BBjException` when the program can't be found or ends with an error.
 
 ## Setting the `PREFIX` {#setting-the-prefix}
 

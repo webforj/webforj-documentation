@@ -128,16 +128,16 @@ basis.defaultpath = "webforj"
 ## Running in Jetty and Tomcat {#running-in-jetty-and-tomcat}
 <!-- vale Google.Headings = YES -->
 
-- **Development**: an archetype project runs the WAR with the Jetty Maven plugin through `mvn`. The working folder is the project folder, which also becomes the server base folder for [where `webforj.conf` is read from](./environment#where-webforjconf-is-read-from).
-- **Jetty**: deploy the WAR to `$JETTY_BASE/webapps` and name an external `webforj.conf` with a context XML file next to it, see [Where `webforj.conf` is read from](./environment#where-webforjconf-is-read-from). Tested with Jetty 12.1 and the `ee11-deploy` module.
+- **Development**: an archetype project runs the WAR with the Jetty Maven plugin through `mvn`. The working folder is the project folder, which also affects how [relative paths](./environment#relative-paths) resolve.
+- **Jetty**: deploy the WAR to `$JETTY_BASE/webapps` and name an external `webforj.conf` with a context XML file next to it, see [Using a file on the server](./environment#using-a-file-on-the-server). Tested with Jetty 12.1 and the `ee11-deploy` module.
 - **Tomcat**: deploy the WAR to `$CATALINA_BASE/webapps` and name an external `webforj.conf` in `$CATALINA_BASE/conf/Catalina/localhost/<app>.xml`. The WAR must contain `jetty-util`, as Tomcat has no Jetty classes. Tested with Tomcat 11.
-- **Not under `webapps`**: on both servers, a `webapps/config.d` folder is published as a web app. Your configuration and BBj sources in it can then be downloaded.
+- **Not under `webapps`**: on both servers, a folder with your configuration and BBj sources under `webapps` is published as a web app, and its files can be downloaded.
 - **Context path**: a BBxServlet named `rating` is served at `/<context path>/rating`. A WAR deployed as `myapp.war` serves it at `/myapp/rating`.
 
 ## When it works in the IDE but not on the server {#when-it-works-in-the-ide-but-not-on-the-server}
 
 1. Turn on `basis.debug.config` and read the startup log of the server. Check which configuration file the engine uses and the absolute paths it resolved.
-2. Compare the server base folder and working folder of the service with those of your development run.
+2. Compare the `jetty.base` or `catalina.base` folder and the working folder of the service with those of your development run.
 3. Check that the environment variables used in `webforj.conf` are set for the service account.
 4. Check that `jetty-util` and the JDBC driver are in `WEB-INF/lib` of the deployed WAR, and that `BBjAdminAPI.jar` isn't. A `system` scope dependency isn't packaged, so the driver is then missing on the server only.
 5. Check file permissions and case-sensitive file names as the service account.

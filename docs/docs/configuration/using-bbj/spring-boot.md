@@ -63,7 +63,7 @@ class BbjDatabaseCheck implements InitializingBean {
 }
 ```
 
-An exception from `afterPropertiesSet()` stops the start before the web server accepts requests, and the log shows `Error creating bean with name 'bbjDatabaseCheck'` with the cause, such as `Incorrect login for user`. An `ApplicationRunner` isn't a substitute, because it runs after the web server has started. Don't fall back to sample or cached data when the database is missing.
+An exception from `afterPropertiesSet()` stops the start before the web server accepts requests, and the log shows `Error creating bean with name 'bbjDatabaseCheck'` with the cause, such as `Incorrect login for user`. An `ApplicationRunner` isn't a substitute, because it runs after the web server has started.
 
 <!-- vale Google.Headings = NO -->
 ## JPA and Hibernate {#jpa-and-hibernate}
@@ -75,7 +75,7 @@ BASIS publishes a Hibernate dialect for BBj as `cloud.basis:bbj-hibernate-dialec
 <dependency>
   <groupId>cloud.basis</groupId>
   <artifactId>bbj-hibernate-dialect-6</artifactId>
-  <version>26.03</version>
+  <version>${bbj.version}</version>
 </dependency>
 ```
 
@@ -136,7 +136,7 @@ basis.bbxservlets {
 }
 ```
 
-The startup log confirms the merge with `Using explicitly provided configuration with "!!webforj.conf"`. A file named with the [`config` parameter](./environment#where-webforjconf-is-read-from) replaces the one from the classpath, also in Spring Boot, and the log then names that file.
+The startup log confirms the merge with `Using explicitly provided configuration with "!!webforj.conf"`. A file named with the [`config` parameter](./environment#using-a-file-on-the-server) replaces the one from the classpath, also in Spring Boot, and the log then names that file.
 
 :::warning Relative paths point to a temporary folder
 The embedded Tomcat of Spring Boot sets `catalina.base` to a new temporary folder on each start, such as `/tmp/tomcat.8080.<number>`. [Relative paths](./environment#relative-paths) in the `basis` section then resolve to `webapps` in that folder, where nothing exists. Use absolute paths or environment variables only.
