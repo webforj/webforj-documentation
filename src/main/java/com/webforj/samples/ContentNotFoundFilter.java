@@ -26,12 +26,19 @@ import java.util.regex.Pattern;
  *   <li>a URL with no built page is answered with the 404 page and status 404
  * </ul>
  *
- * <p>Paths outside the content sections are left to the app. The filter stays inactive when the
- * Docusaurus build is absent, which is the case in development.
+ * <p>Outside the content sections, a built page with a trailing slash is redirected permanently to
+ * the URL without it. Built pages, section roots and existing files pass unchanged. Every other
+ * path is left to the app with an {@code X-Robots-Tag: noindex} header, so the app shell and the
+ * demos are never indexed as empty pages. The filter stays inactive when the Docusaurus build is
+ * absent, which is the case in development.
  */
 public class ContentNotFoundFilter implements Filter {
   private static final Pattern CONTENT =
       Pattern.compile("^/(?:(es|de|fr|nl|fi|zh)/)?(?:docs|blog|cookbook)/.+");
+  private static final Pattern SECTION_ROOT =
+      Pattern.compile("^/(?:(es|de|fr|nl|fi|zh)/)?(?:docs|blog|cookbook)$");
+  private static final String ROBOTS_HEADER = "X-Robots-Tag";
+  private static final String NOINDEX = "noindex";
   private static final String STATIC_ROOT = "static/";
   private static final String NOT_FOUND = "404.html";
   private static final String OVERVIEW = "/overview";
@@ -43,6 +50,7 @@ public class ContentNotFoundFilter implements Filter {
     /** The action to take. */
     public enum Kind {
       PASS,
+      APP,
       REDIRECT,
       NOT_FOUND
     }
@@ -54,6 +62,15 @@ public class ContentNotFoundFilter implements Filter {
      */
     public static Outcome pass() {
       return new Outcome(Kind.PASS, null);
+    }
+
+    /**
+     * Lets the request continue to the app, hidden from search engines.
+     *
+     * @return the outcome
+     */
+    public static Outcome app() {
+      return new Outcome(Kind.APP, null);
     }
 
     /**
@@ -114,14 +131,11 @@ public class ContentNotFoundFilter implements Filter {
     }
 
     var matcher = CONTENT.matcher(path);
+    var canonical = stripTrailingSlashes(path);
     if (!matcher.matches()) {
-      return Outcome.pass();
+      return resolveOutside(path, canonical);
     }
 
-    var canonical = path;
-    while (canonical.endsWith("/")) {
-      canonical = canonical.substring(0, canonical.length() - 1);
-    }
     if (!canonical.equals(path)) {
       return Outcome.redirect(canonical);
     }
@@ -142,6 +156,36 @@ public class ContentNotFoundFilter implements Filter {
     }
 
     return Outcome.notFound("/" + NOT_FOUND);
+  }
+
+  private Outcome resolveOutside(String path, String canonical) {
+    var file = canonical.isEmpty() ? "" : canonical.substring(1);
+    if (file.contains("..")) {
+      return Outcome.app();
+    }
+
+    var builtPage = !file.isEmpty() && fileExists.test(file + ".html");
+    if (!canonical.equals(path) && (builtPage || SECTION_ROOT.matcher(canonical).matches())) {
+      return Outcome.redirect(canonical);
+    }
+
+    if (path.equals("/")
+        || builtPage
+        || SECTION_ROOT.matcher(path).matches()
+        || fileExists.test(stripTrailingSlashes(file) + "/index.html")
+        || (!path.endsWith("/") && fileExists.test(file))) {
+      return Outcome.pass();
+    }
+
+    return Outcome.app();
+  }
+
+  private static String stripTrailingSlashes(String path) {
+    var stripped = path;
+    while (stripped.endsWith("/")) {
+      stripped = stripped.substring(0, stripped.length() - 1);
+    }
+    return stripped;
   }
 
   private boolean isPage(String file) {
@@ -172,6 +216,10 @@ public class ContentNotFoundFilter implements Filter {
         httpResponse.setStatus(HttpServletResponse.SC_NOT_FOUND);
         http.getRequestDispatcher(outcome.target()).forward(request, response);
         return;
+      }
+
+      if (outcome.kind() == Outcome.Kind.APP) {
+        httpResponse.setHeader(ROBOTS_HEADER, NOINDEX);
       }
     }
 
