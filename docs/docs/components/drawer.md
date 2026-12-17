@@ -1,5 +1,6 @@
 ---
 title: Drawer
+title_meta: "Java drawer: slide-in panels from any screen edge"
 sidebar_position: 35
 description: Slide panels in from any screen edge with the Drawer component, ideal for side navigation, filter menus, settings, and stackable popovers.
 ---

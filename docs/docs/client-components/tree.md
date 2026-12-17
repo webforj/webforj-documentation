@@ -1,5 +1,6 @@
 ---
 title: <dwc-tree>
+title_meta: "dwc-tree shadow parts and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: tree
 description: Style the dwc-tree component with CSS variables for indentation, color, and expand-icon theming, plus shadow parts for nodes.

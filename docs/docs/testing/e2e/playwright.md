@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Testing with Playwright
+title_meta: "Playwright Java tests with JUnit for web apps"
 description: Drive a webforJ app from JUnit using the Playwright Java bindings to fill fields, click buttons, and assert rendered output in the browser.
 ---
 

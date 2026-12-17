@@ -1,5 +1,6 @@
 ---
 title: ColumnsLayout
+title_meta: "Responsive multi-column grid layout in Java"
 sidebar_position: 25
 description: Arrange child components into a responsive multi-column grid with the ColumnsLayout component using configurable breakpoints and alignment.
 ---

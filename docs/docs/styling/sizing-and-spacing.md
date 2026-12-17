@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Sizing and Spacing
+title_meta: "Sizing and spacing tokens in webforJ"
 description: Apply a consistent component sizing and spacing scale across layouts using DWC rem-based size and space CSS variables.
 ---
 

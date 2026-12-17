@@ -1,5 +1,6 @@
 ---
 title: Toolbar
+title_meta: "Java toolbar with slots and a compact mode"
 sidebar_position: 145
 description: Lay out action controls with the Toolbar component, placing components into Start, Title, Content, and End slots with compact mode.
 ---

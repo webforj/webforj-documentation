@@ -1,5 +1,6 @@
 ---
 title: Repository
+title_meta: "Java repository: bind data collections to the UI"
 sidebar_position: 1
 description: Bridge data collections to UI components with CollectionRepository, commit changes for automatic sync, and apply base filters.
 ---

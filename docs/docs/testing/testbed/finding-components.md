@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Finding components
+title_meta: "Find components in TestBed UI tests"
 description: Describe the components a TestBed test acts on the way a user picks them out on the page, by type, text, label and what they contain.
 ---
 

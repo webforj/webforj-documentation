@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: Sorting
+title_meta: "Java table sorting by one or multiple columns"
 slug: sorting
 description: Enable per-column sorting on the Table, configure multi-column sorting, and set sort priority programmatically.
 ---

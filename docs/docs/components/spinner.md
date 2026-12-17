@@ -1,5 +1,6 @@
 ---
 title: Spinner
+title_meta: "Java loading spinner with themes, speed and pause"
 sidebar_position: 110
 description: Indicate background activity with the Spinner component, configuring theme, expanse, rotation speed, and pause or resume.
 ---

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Context Results
+title_meta: "Show form errors and focus invalid fields in Java"
 description: Inspect ValidationResult after a BindingContext write, react to BindingContextValidateEvent, and auto-focus the first violation.
 ---
 

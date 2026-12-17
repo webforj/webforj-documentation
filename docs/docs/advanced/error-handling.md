@@ -1,5 +1,6 @@
 ---
 title: Error Handling
+title_meta: "Java web app error handling with custom handlers"
 sidebar_position: 5
 description: Register custom ErrorHandler implementations through the Java Service Provider Interface to respond to specific exceptions in webforJ apps.
 ---

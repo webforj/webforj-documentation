@@ -1,5 +1,6 @@
 ---
 title: Work with the MCP client
+title_meta: "Work with the MCP client from Java"
 sidebar_position: 25
 description: "Let a rendered webforJ MCP App work with its client: send messages to the conversation, keep the model informed, leave the embedded view and follow changes."
 ---

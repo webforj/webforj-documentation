@@ -1,5 +1,6 @@
 ---
 title: Local BLS License
+title_meta: "Local BLS license setup for webforJ"
 sidebar_position: 25
 description: "Configure a webforJ project to request its license from a local BASIS License Service with the blsclient files, your serial number and authorization number."
 ---

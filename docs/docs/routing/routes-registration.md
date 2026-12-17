@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: Routes Registration
+title_meta: "Register and remove routes at runtime in Java"
 description: Register, update, and remove routes at runtime through the RouteRegistry API for dynamic, role-aware navigation.
 ---
 

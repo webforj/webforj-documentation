@@ -1,5 +1,6 @@
 ---
 title: Existing Projects
+title_meta: "Add BBjShip to an existing project"
 sidebar_position: 3
 description: Move an existing webforJ project from the webforJ install plugin to BBjShip with one OpenRewrite run, and what the migration changes in the build and the configuration.
 ---

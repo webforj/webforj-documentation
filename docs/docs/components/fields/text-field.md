@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: TextField
+title_meta: "Java text field for email, phone, URL and search"
 slug: textfield
 description: "Let users enter and edit one line of text with the webforJ TextField, with email, telephone, URL and search types, patterns, placeholders and length limits."
 ---

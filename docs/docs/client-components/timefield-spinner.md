@@ -1,5 +1,6 @@
 ---
 title: <dwc-timefield-spinner>
+title_meta: "dwc-timefield-spinner properties and events"
 sidebar_class_name: sidebar--item__hidden
 slug: timefield-spinner
 description: Style the dwc-timefield-spinner increment controls with CSS variables and shadow parts for stepper appearance and states.

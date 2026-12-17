@@ -1,5 +1,6 @@
 ---
 title: Card
+title_meta: "Java card layout with header, body and footer"
 sidebar_position: 17
 description: Group related content and actions with the Card component, including slotted regions. orientation, elevation, dividers, and click handling.
 ---

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 21
 title: Dynamic Styling
+title_meta: "Style Java table rows and cells from data"
 slug: styling
 description: Apply data-driven CSS to Table rows and cells using setRowPartProvider and setCellPartProvider with shadow part selectors.
 ---

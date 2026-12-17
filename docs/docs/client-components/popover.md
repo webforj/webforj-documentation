@@ -1,5 +1,6 @@
 ---
 title: <dwc-popover>
+title_meta: "dwc-popover CSS variables and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: popover
 description: Theme dwc-popover placement, surface, arrow visibility, and overlay through component-scoped CSS variables and shadow parts.

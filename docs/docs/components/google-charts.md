@@ -1,5 +1,6 @@
 ---
 title: Google Charts
+title_meta: "Java charts: bar, line, pie and geo Google Charts"
 sidebar_position: 50
 description: Render bar, line, pie, geo, and other Google Charts in webforJ using the GoogleChart component with a typed Java options map and data API.
 ---

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 40
 title: Interactivity
+title_meta: "Java table keyboard navigation and shortcuts"
 slug: Interactivity
 description: Reference the keyboard shortcuts that move focus, select rows, and navigate cells in the Table component.
 ---

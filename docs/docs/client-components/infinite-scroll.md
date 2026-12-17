@@ -1,5 +1,6 @@
 ---
 title: <dwc-infinite-scroll>
+title_meta: "dwc-infinite-scroll shadow parts and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: infinite-scroll
 description: Customize the dwc-infinite-scroll client component via CSS variables and shadow parts to theme the loader, sentinel, and scroll container.

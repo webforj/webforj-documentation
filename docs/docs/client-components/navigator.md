@@ -1,5 +1,6 @@
 ---
 title: <dwc-navigator>
+title_meta: "dwc-navigator CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: navigator
 description: Customize the dwc-navigator component appearance with CSS variables and shadow parts for paging controls and indicators.

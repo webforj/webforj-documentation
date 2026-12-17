@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Web Storage
+title_meta: "Cookies, localStorage and sessionStorage in Java"
 description: Persist client-side data through CookieStorage, SessionStorage, and LocalStorage to retain preferences and state across requests and reloads.
 ---
 <!-- vale off -->

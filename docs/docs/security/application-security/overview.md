@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Application Security
+title_meta: "Java web application security: what to protect"
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: How webforJ's server-driven model protects your app, the threats you remain responsible for, and how to keep a deployment secure.

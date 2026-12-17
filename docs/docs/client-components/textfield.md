@@ -1,5 +1,6 @@
 ---
 title: <dwc-textfield>
+title_meta: "dwc-textfield CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: textfield
 description: Customize the dwc-textfield input with CSS variables and shadow parts targeting label, border, prefix, suffix, and clear button.

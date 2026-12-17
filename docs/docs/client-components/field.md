@@ -1,5 +1,6 @@
 ---
 title: <dwc-field>
+title_meta: "dwc-field CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: field
 description: Style the dwc-field client component using CSS variables, shadow parts, and slots to theme inputs, labels, helper text, and prefixes.

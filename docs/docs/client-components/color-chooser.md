@@ -1,5 +1,6 @@
 ---
 title: <dwc-color-chooser>
+title_meta: "dwc-color-chooser CSS variables and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: color-chooser
 description: Customize the dwc-color-chooser client component using CSS variables and shadow parts to theme swatches, sliders, and preview surfaces.

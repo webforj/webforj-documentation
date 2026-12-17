@@ -1,5 +1,6 @@
 ---
 title: Less
+title_meta: "Compile Less to CSS in a Java web app"
 sidebar_position: 40
 description: Compile Less to CSS with the webforj-less extension, bind a class to the stylesheet, and pass Less options through bun.config.ts.
 ---

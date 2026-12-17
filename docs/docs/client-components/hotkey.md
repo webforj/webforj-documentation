@@ -1,5 +1,6 @@
 ---
 title: <dwc-hotkey>
+title_meta: "dwc-hotkey properties and events"
 sidebar_class_name: sidebar--item__hidden
 slug: hotkey
 description: Style the dwc-hotkey client component with CSS variables and shadow parts to theme key cap surfaces, separators, and typography.

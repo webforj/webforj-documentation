@@ -1,5 +1,6 @@
 ---
 title: Scopes
+title_meta: "Spring session, tab and route scopes for web UIs"
 sidebar_position: 16
 description: Use WebforjSessionScope, EnvironmentScope, and RouteScope to control bean lifetimes across sessions, browser tabs, and route hierarchies.
 ---

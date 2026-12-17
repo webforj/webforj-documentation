@@ -1,5 +1,6 @@
 ---
 title: Debugging
+title_meta: "Debug a Java web app in IntelliJ, VS Code, Eclipse"
 sidebar_position: 15
 description: Attach a remote Java debugger to a running webforJ app from Visual Studio Code, IntelliJ IDEA, or Eclipse using Jetty on port 8000.
 ---

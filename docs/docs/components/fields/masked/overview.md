@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Masked Fields
+title_meta: "Java input masks for dates, times and numbers"
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: Enforce structured input for dates, times, numbers, and identifiers with the masked field components and their shared formatting rules.

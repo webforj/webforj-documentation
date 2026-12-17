@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Border
+title_meta: "Border tokens for Java web app styling"
 description: Control component border width, style, color, and radius scale through the DWC border CSS custom properties.
 ---
 

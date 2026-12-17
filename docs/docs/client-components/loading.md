@@ -1,5 +1,6 @@
 ---
 title: <dwc-loading>
+title_meta: "dwc-loading CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: loading
 description: Customize the dwc-loading client component with CSS variables and shadow parts to theme the spinner, backdrop, and loading message.

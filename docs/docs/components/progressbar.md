@@ -1,5 +1,6 @@
 ---
 title: ProgressBar
+title_meta: "Java progress bar: determinate and indeterminate"
 sidebar_position: 90
 description: Visualize task completion with the ProgressBar component, supporting determinate and indeterminate modes, orientation, and themes.
 ---

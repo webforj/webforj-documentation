@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: ColorField
+title_meta: "Java color picker field for web forms"
 slug: colorfield
 description: A component that provides a default browser-based color picker, allowing users to select a color from an input field.
 ---

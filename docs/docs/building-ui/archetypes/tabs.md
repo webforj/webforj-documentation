@@ -1,5 +1,6 @@
 ---
 title: Tabs
+title_meta: "Tabs archetype for a new webforJ app"
 description: Scaffold a webforJ project from the Tabs archetype to organize multiple views or sections behind a clean tabbed interface.
 sidebar_position: 2
 hide_table_of_contents: true

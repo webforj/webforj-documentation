@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Component Architecture
+title_meta: "Component architecture of webforJ"
 description: See how webforJ components are built on the DwcComponent base class, why component classes are final, and why composition replaces inheritance.
 ---
 

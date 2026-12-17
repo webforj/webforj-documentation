@@ -1,5 +1,6 @@
 ---
 title: <dwc-toolbar>
+title_meta: "dwc-toolbar shadow parts and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: toolbar
 description: Style the dwc-toolbar container, slots, and action items with CSS variables and shadow parts for background and spacing.

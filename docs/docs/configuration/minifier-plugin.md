@@ -1,6 +1,7 @@
 ---
 sidebar_position: 40
 title: Minifier Plugin
+title_meta: "Minifier plugin for webforJ assets"
 description: Discover and minify CSS and JavaScript assets referenced by webforJ annotations during the Maven or Gradle production build.
 ---
 

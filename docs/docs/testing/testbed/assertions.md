@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Assertions
+title_meta: "TestBed assertions for Java UI tests"
 description: Check what the user would see on a component with verifyThat, and read failures that name the component and both values.
 ---
 

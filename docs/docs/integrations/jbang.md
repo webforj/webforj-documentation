@@ -1,5 +1,6 @@
 ---
 title: JBang
+title_meta: "Run a Java web app from one file with JBang"
 sidebar_position: 15
 description: Run webforJ apps as single-file JBang scripts with no Maven, Gradle, or project structure for rapid prototyping and demos.
 ---

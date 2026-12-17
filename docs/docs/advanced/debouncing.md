@@ -1,6 +1,7 @@
 ---
 sidebar_position: 21
 title: Debouncing
+title_meta: "Java debounce for search as you type and autosave"
 slug: debouncing
 description: Delay actions until activity settles using the Debouncer class for search-as-you-type, autosave, and other rate-limited UI work.
 ---

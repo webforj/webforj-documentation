@@ -1,5 +1,6 @@
 ---
 title: SCSS and Sass
+title_meta: "Compile SCSS and Sass in a Java web app"
 sidebar_position: 30
 description: Compile SCSS or Sass to CSS with the webforj-scss extension, bind a class to the stylesheet, and set a load path through bun.config.ts.
 ---

@@ -1,5 +1,6 @@
 ---
 title: <dwc-file-save>
+title_meta: "dwc-file-save shadow parts and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: file-save
 description: Style the dwc-file-save client component using CSS variables and shadow parts to theme the save dialog, path input, and action buttons.

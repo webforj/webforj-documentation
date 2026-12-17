@@ -1,5 +1,6 @@
 ---
 title: Agent Skills
+title_meta: "Agent Skills for webforJ AI coding"
 sidebar_position: 10
 description: Install Agent Skills so AI coding assistants follow webforJ workflows for building forms, adding servlets, styling apps, and creating components.
 ---

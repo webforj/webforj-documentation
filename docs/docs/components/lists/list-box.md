@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: ListBox
+title_meta: "Java list box with single or multiple selection"
 slug: listbox
 description: Show a scrollable, always-visible list with the ListBox component, supporting single or multiple selection and keyboard navigation.
 ---

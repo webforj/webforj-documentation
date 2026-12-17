@@ -1,5 +1,6 @@
 ---
 title: <dwc-tab>
+title_meta: "dwc-tab CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: tab
 description: Style the dwc-tab label, icon, and indicator with CSS variables and shadow parts for active, hover, and disabled states.

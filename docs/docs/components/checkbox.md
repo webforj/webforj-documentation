@@ -1,5 +1,6 @@
 ---
 title: CheckBox
+title_meta: "Java checkbox with labels and indeterminate state"
 sidebar_position: 20
 description: Toggle individual settings or pick multiple options with the CheckBox component, supporting text positioning and an indeterminate state.
 ---

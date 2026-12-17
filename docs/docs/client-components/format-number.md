@@ -1,5 +1,6 @@
 ---
 title: <dwc-format-number>
+title_meta: "dwc-format-number shadow parts and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: format-number
 description: Style the dwc-format-number client component with CSS variables, shadow parts, and slots for theming.

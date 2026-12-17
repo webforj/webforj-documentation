@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Navigation Lifecycle
+title_meta: "Java route lifecycle: validate, load data, clean up"
 hide_giscus_comments: true
 description: Coordinate validation, data loading, and cleanup during route transitions with the webforJ navigation lifecycle events.
 ---

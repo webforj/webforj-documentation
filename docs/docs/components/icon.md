@@ -1,5 +1,6 @@
 ---
 title: Icon
+title_meta: "Java SVG icons from Tabler, Feather, Font Awesome"
 sidebar_position: 55
 description: Render scalable SVG icons with the Icon component from Tabler, Feather, Font Awesome, or custom pools loaded on demand from a CDN.
 ---

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Defining Routes
+title_meta: "Java @Route annotation: map URLs to views"
 description: Map URLs to webforJ components with the @Route annotation and define multiple paths to the same view using @RouteAlias.
 ---
 

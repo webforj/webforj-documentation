@@ -1,5 +1,6 @@
 ---
 title: Property Configuration
+title_meta: "webforj.conf properties: entry point, debug, locales"
 sidebar_position: 1
 description: Set webforJ entry points, debug mode, locales, file upload limits, and servlet mappings through webforj.conf and web.xml.
 sidebar_class_name: updated-content

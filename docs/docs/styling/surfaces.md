@@ -1,6 +1,7 @@
 ---
 sidebar_position: 8
 title: Surfaces
+title_meta: "Surface tokens for Java web app styling"
 description: Layer UI hierarchy with three mode-aware DWC surface tokens for page backgrounds, cards, and popovers or dialogs.
 ---
 

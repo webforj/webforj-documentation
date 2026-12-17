@@ -1,5 +1,6 @@
 ---
 title: <dwc-avatar>
+title_meta: "dwc-avatar CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: avatar
 description: Customize the dwc-avatar client component using CSS variables and shadow parts to style size, background, initials, and image rendering.

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Validators
+title_meta: "Custom validators for Java form fields"
 description: Attach validators to bindings with useValidator, implement reusable Validator classes, and override messages per UI field.
 ---
 

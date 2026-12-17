@@ -1,5 +1,6 @@
 ---
 title: <dwc-alert-popover>
+title_meta: "dwc-alert-popover client component properties"
 sidebar_class_name: sidebar--item__hidden
 slug: alert-popover
 description: Style the dwc-alert-popover client component with CSS variables and shadow parts to theme positioning, surface, and animation.

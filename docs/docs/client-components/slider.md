@@ -1,5 +1,6 @@
 ---
 title: <dwc-slider>
+title_meta: "dwc-slider CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: slider
 description: Theme the dwc-slider track, thumb, tick marks, and labels through CSS variables and shadow parts for visual customization.

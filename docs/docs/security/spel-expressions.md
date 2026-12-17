@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: SpEL Expressions
+title_meta: "SpEL security expressions for Java web routes"
 description: Author route authorization rules with Spring Expression Language using @RouteAccess for role, authority, and custom checks.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Build and tests
+title_meta: "Build, watch and test frontend code in webforJ"
 sidebar_position: 40
 description: What the bundler does across the build, the development watch, running frontend tests, tuning a compiler, and producing a minified production bundle.
 ---

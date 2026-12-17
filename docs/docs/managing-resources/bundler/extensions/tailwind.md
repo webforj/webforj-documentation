@@ -1,5 +1,6 @@
 ---
 title: Tailwind
+title_meta: "Use Tailwind CSS in a Java web app"
 sidebar_position: 60
 description: Turn on the webforj-tailwind extension, apply utility classes from a view, and understand how it generates and scans its own stylesheet.
 ---

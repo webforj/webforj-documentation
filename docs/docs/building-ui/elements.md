@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Elements
+title_meta: "Use HTML tags and custom elements in Java"
 description: Integrate raw HTML tags and custom web components in webforJ using the Element class to add children, set content, and call JavaScript functions.
 slug: element
 ---

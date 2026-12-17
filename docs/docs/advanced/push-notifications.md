@@ -1,6 +1,7 @@
 ---
 sidebar_position: 39
 title: Push Notifications
+title_meta: "Java web push notifications: subscribe and send"
 description: Use the Push class, PushSender, and PushMessage to subscribe browsers and send notifications from the server, even when the app isn't open.
 ---
 

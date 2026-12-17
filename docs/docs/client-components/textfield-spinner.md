@@ -1,5 +1,6 @@
 ---
 title: <dwc-textfield-spinner>
+title_meta: "dwc-textfield-spinner properties and events"
 sidebar_class_name: sidebar--item__hidden
 slug: textfield-spinner
 description: Style the dwc-textfield-spinner stepper buttons through CSS variables and shadow parts for size, color, and hover states.

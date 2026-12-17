@@ -1,5 +1,6 @@
 ---
 title: <dwc-terminal>
+title_meta: "dwc-terminal shadow parts and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: terminal
 description: Customize the dwc-terminal console appearance with CSS variables and shadow parts for background, text, cursor, and font.

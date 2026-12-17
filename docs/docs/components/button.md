@@ -1,5 +1,6 @@
 ---
 title: Button
+title_meta: "Java button with icons, themes and click events"
 sidebar_position: 15
 description: Trigger click actions in webforJ with the Button component, including themes, expanses, prefix and suffix icons, and disabled state.
 ---

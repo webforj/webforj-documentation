@@ -1,5 +1,6 @@
 ---
 title: Message
+title_meta: "Java message dialog that waits for the user"
 sidebar_position: 30
 description: Show a blocking MessageDialog with an OK button, configurable message types, alignment, blur, and timeout.
 ---

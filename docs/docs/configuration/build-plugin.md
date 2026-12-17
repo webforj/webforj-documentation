@@ -1,5 +1,6 @@
 ---
 title: webforJ Build Plugin
+title_meta: "webforJ Maven and Gradle plugin: goals and options"
 sidebar_position: 5
 sidebar_class_name: updated-content
 description: Add the webforJ Maven or Gradle plugin to your build, the goals it binds to each phase, and the options it accepts.

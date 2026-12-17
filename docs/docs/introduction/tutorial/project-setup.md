@@ -1,5 +1,6 @@
 ---
 title: Project Setup
+title_meta: "Tutorial: webforJ project setup"
 sidebar_position: 1
 description: "Get the webforJ tutorial project from its source code, startforJ or the command line, learn how it's structured and configured, and run each step's app."
 ---

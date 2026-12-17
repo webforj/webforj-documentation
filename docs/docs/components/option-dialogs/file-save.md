@@ -1,5 +1,6 @@
 ---
 title: File Save
+title_meta: "Java save file dialog with overwrite handling"
 sidebar_position: 15
 description: Prompt users for a save location with the FileSaveDialog, configuring initial path, default filename, and overwrite behavior.
 ---

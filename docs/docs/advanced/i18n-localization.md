@@ -1,6 +1,7 @@
 ---
 sidebar_position: 12
 title: Translation
+title_meta: "Java i18n: translate a web app with bundles"
 description: Resolve localized strings from resource bundles or custom sources with the t() method, MessageFormat placeholders, and browser locale detection.
 ---
 

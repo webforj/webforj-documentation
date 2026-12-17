@@ -1,5 +1,6 @@
 ---
 title: MaskedTimeField
+title_meta: "Java time input mask for 12 and 24-hour formats"
 sidebar_position: 20
 description: Capture time input with the MaskedTimeField, applying 12 or 24-hour masks, format indicators, locale-aware parsing, and validation.
 ---

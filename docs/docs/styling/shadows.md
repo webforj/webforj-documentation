@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Shadows
+title_meta: "Shadow tokens for Java web app styling"
 description: Layer elements with the DWC box-shadow scale from xs to 2xl, with shadows that adapt automatically to light and dark modes.
 ---
 

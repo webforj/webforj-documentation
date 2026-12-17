@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Geolocation
+title_meta: "Get the user's geolocation in a Java web app"
 description: Request and watch the device's geographic position using the Geolocation class, with high-accuracy, timeout, and maximum age controls.
 ---
 

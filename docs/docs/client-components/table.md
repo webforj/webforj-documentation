@@ -1,5 +1,6 @@
 ---
 title: <dwc-table>
+title_meta: "dwc-table shadow parts and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: table
 description: Style the dwc-table grid, header, rows, cells, and selection state with CSS variables and shadow parts for full visual control.

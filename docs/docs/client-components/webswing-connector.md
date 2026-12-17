@@ -1,5 +1,6 @@
 ---
 title: <dwc-webswing-connector>
+title_meta: "dwc-webswing-connector shadow parts and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: webswing-connector
 description: Style the dwc-webswing-connector client component with CSS variables, shadow parts, and slots for theming.

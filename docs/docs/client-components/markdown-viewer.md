@@ -1,5 +1,6 @@
 ---
 title: <dwc-markdown-viewer>
+title_meta: "dwc-markdown-viewer properties and events"
 sidebar_class_name: sidebar--item__hidden
 slug: markdown-viewer
 description: Style the dwc-markdown-viewer component with CSS variables and shadow parts to theme rendered Markdown content, typography, and code blocks.

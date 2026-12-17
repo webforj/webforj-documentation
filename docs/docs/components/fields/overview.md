@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Fields
+title_meta: "Java form fields: labels, helper text, required"
 hide_giscus_comments: true
 description: Share common field properties across webforJ input components, including labels, helper text, required state, spellcheck, and prefix or suffix slots.
 ---

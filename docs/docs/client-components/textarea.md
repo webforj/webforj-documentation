@@ -1,5 +1,6 @@
 ---
 title: <dwc-textarea>
+title_meta: "dwc-textarea CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: textarea
 description: Theme the dwc-textarea multiline input with CSS variables and shadow parts for label, border, padding, and resize handle.

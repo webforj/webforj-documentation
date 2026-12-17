@@ -1,5 +1,6 @@
 ---
 title: Using the DSL
+title_meta: "Build UIs with the webforJ Kotlin DSL"
 sidebar_position: 10
 description: Compose webforJ components with the Kotlin DSL using camelCase builder functions, nested blocks, and receiver-scoped configuration.
 ---

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Route Navigation
+title_meta: "Navigate between pages in a Java web app"
 description: Trigger client-side navigation programmatically with Router.navigate, pass parameters, and switch views without reloads.
 sidebar_class_name: updated-content
 ---

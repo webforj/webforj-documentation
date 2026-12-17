@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Accordion
+title_meta: "Accordion in Java: expand, collapse and nest panels"
 description: Group collapsible panels with the Accordion and AccordionPanel components to toggle visibility and coordinate expand or collapse behavior.
 ---
 

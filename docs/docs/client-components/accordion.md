@@ -1,5 +1,6 @@
 ---
 title: <dwc-accordion>
+title_meta: "dwc-accordion shadow parts and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: accordion
 description: Customize the dwc-accordion client component through CSS variables, shadow parts, and slots to theme expand and collapse panels.

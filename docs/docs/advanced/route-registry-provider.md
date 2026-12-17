@@ -1,5 +1,6 @@
 ---
 title: Route Registry Provider
+title_meta: "Custom route registry provider for Spring, CDI, OSGi"
 sidebar_position: 60
 description: Override default route scanning with a custom SPI provider to integrate Spring, CDI, OSGi, or GraalVM classloaders with webforJ routing.
 ---

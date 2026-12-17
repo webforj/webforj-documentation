@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Lifecycle Listeners
+title_meta: "Run code at Java web app startup and shutdown"
 description: Hook into webforJ app startup and shutdown phases with AppLifecycleListener to initialize services, modify config, or clean up resources.
 ---
 

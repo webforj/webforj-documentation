@@ -1,5 +1,6 @@
 ---
 title: Page Visibility
+title_meta: "Detect when a browser tab is hidden from Java"
 sidebar_position: 32
 description: Detect when the tab hosting your app moves between the foreground and the background, and react in Java.
 ---

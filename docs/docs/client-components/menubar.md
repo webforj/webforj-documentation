@@ -1,5 +1,6 @@
 ---
 title: <dwc-menubar>
+title_meta: "dwc-menubar CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: menubar
 description: Theme the dwc-menubar component with CSS variables and shadow parts that control background, item spacing, and hover states.

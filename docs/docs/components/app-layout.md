@@ -1,5 +1,6 @@
 ---
 title: AppLayout
+title_meta: "Java app layout with header, footer and drawer"
 sidebar_position: 5
 description: Build dashboards and admin shells with the AppLayout component, providing a fixed header, footer, sliding drawer, and scrollable content area.
 ---

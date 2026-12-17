@@ -1,6 +1,7 @@
 ---
 sidebar_position: 25
 title: Large Data Sets
+title_meta: "Java table virtual scrolling for large data sets"
 slug: data
 description: Handle large Table datasets efficiently with virtual scrolling, dynamic row loading, DOM recycling, and overscan tuning.
 ---

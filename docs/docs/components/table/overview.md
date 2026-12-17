@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Table
+title_meta: "Java data table bound to entities and repositories"
 hide_giscus_comments: true
 description: Display tabular data with the Table component, binding entity classes to a Repository to populate columns and render rows.
 ---

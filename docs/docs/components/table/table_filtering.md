@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Filtering
+title_meta: "Filter Java table rows with a predicate"
 slug: filtering
 description: Narrow Table rows by applying a Predicate through the bound Repository, refreshing results on commit.
 ---

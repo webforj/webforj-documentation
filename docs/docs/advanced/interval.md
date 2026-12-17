@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Interval
+title_meta: "Run a Java UI task at a fixed interval"
 description: Schedule recurring events at a fixed delay using the Interval class to refresh data, rotate content, or detect inactivity efficiently.
 ---
 

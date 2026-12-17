@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Routing
+title_meta: "Java client-side routing with deep links and state"
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: Drive client-side navigation in webforJ with URL-based component mapping, deep linking, and preserved app state between views.

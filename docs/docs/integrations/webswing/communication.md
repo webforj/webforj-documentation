@@ -1,5 +1,6 @@
 ---
 title: Communication
+title_meta: "Connect a Swing app to a web app with Webswing"
 sidebar_position: 3
 description: Exchange actions and events between a webforJ app and an embedded Swing app through WebswingConnector lifecycle and custom action handlers.
 ---

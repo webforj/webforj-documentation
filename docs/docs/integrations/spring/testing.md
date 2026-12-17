@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: "Testing with Spring Boot"
+title_meta: "Test Spring Boot views without a browser"
 sidebar_label: "Testing"
 description: Test a webforJ Spring Boot app without a browser with @SpringBootTest and @WebforjTest, with injected beans and Spring Security on routes.
 sidebar_class_name: new-content

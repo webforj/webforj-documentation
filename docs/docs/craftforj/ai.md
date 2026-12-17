@@ -1,5 +1,6 @@
 ---
 title: AI Assistant
+title_meta: "craftforJ AI assistant: steps, approvals and models"
 sidebar_position: 7
 description: A coding agent that works inside your running webforJ app, writes Java freely behind a compile gate, and applies changes with your approval.
 ---

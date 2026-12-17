@@ -1,5 +1,6 @@
 ---
 title: Standard webforJ setup
+title_meta: "MCP Apps without Spring in webforJ"
 sidebar_position: 35
 description: Assemble an MCP server and register webforJ MCP Apps in a standard servlet-based webforJ application.
 ---

@@ -1,5 +1,6 @@
 ---
 title: Creating a Basic App
+title_meta: "Tutorial: create a basic webforJ app"
 sidebar_position: 2
 description: "Tutorial step 1: create the main class of a webforJ and Spring Boot app, add interactive webforJ and HTML element components, and style them with CSS."
 ---

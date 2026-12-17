@@ -1,5 +1,6 @@
 ---
 title: <dwc-choicebox>
+title_meta: "dwc-choicebox CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: choicebox
 description: Style the dwc-choicebox client component with CSS variables and shadow parts to theme the trigger, dropdown panel, and option list.

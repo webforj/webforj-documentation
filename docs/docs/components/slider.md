@@ -1,5 +1,6 @@
 ---
 title: Slider
+title_meta: "Java slider with min, max, ticks and tooltips"
 sidebar_position: 101
 description: Let users pick a numeric value with the Slider component, with configurable range, step, tick marks, labels, and orientation.
 ---

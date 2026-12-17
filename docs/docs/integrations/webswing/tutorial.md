@@ -1,5 +1,6 @@
 ---
 title: "Modernization Tutorial"
+title_meta: "Modernize a Java Swing app for the web: tutorial"
 sidebar_position: 4
 description: Modernize a Swing customer management app step by step by embedding it with WebswingConnector and layering in webforJ dialogs and forms.
 ---

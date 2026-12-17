@@ -1,5 +1,6 @@
 ---
 title: Configure an MCP App
+title_meta: "Configure an MCP App in webforJ"
 sidebar_position: 30
 description: "Configure an MCP App in application.properties or webforj.conf: the public app origin, the clients allowed to embed it, and the external browser domains."
 ---
