@@ -1,6 +1,5 @@
 ---
 title: <dwc-button>
-title_meta: "dwc-button CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: button
 description: Style the dwc-button client component with CSS variables, shadow parts, and slots for color, padding, expanse, and icon placement.

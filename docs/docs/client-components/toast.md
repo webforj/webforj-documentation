@@ -1,6 +1,5 @@
 ---
 title: <dwc-toast>
-title_meta: "dwc-toast CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: toast
 description: Customize dwc-toast appearance via shadow parts, slots, and position-aware CSS variables for surface, theme, and animation.

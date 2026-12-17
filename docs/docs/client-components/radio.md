@@ -1,6 +1,5 @@
 ---
 title: <dwc-radio>
-title_meta: "dwc-radio CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: radio
 description: Style the dwc-radio control, dot, and label via CSS variables and shadow parts for checked, hover, and disabled states.

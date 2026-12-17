@@ -1,6 +1,5 @@
 ---
 title: <dwc-font-chooser>
-title_meta: "dwc-font-chooser properties and events"
 sidebar_class_name: sidebar--item__hidden
 slug: font-chooser
 description: Customize the dwc-font-chooser client component via CSS variables and shadow parts to theme the font list, preview area, and controls.

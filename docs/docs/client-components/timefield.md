@@ -1,6 +1,5 @@
 ---
 title: <dwc-timefield>
-title_meta: "dwc-timefield CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: timefield
 description: Theme the dwc-timefield input through CSS variables and shadow parts for label, border, segments, and picker affordance.

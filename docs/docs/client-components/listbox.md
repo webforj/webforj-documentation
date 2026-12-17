@@ -1,6 +1,5 @@
 ---
 title: <dwc-listbox>
-title_meta: "dwc-listbox CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: listbox
 description: Style the dwc-listbox client component using CSS variables and shadow parts to theme the list surface, items, selection, and scrollbars.

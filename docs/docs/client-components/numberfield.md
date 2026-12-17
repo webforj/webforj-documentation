@@ -1,6 +1,5 @@
 ---
 title: <dwc-numberfield>
-title_meta: "dwc-numberfield CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: numberfield
 description: Theme the dwc-numberfield component through CSS variables and shadow parts targeting input, label, prefix, and suffix areas.

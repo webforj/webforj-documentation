@@ -1,6 +1,5 @@
 ---
 title: <dwc-checkbox>
-title_meta: "dwc-checkbox CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: checkbox
 description: Customize the dwc-checkbox client component using CSS variables and shadow parts to theme box, check icon, label, and focus states.

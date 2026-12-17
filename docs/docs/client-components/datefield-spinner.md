@@ -1,6 +1,5 @@
 ---
 title: <dwc-datefield-spinner>
-title_meta: "dwc-datefield-spinner properties and events"
 sidebar_class_name: sidebar--item__hidden
 slug: datefield-spinner
 description: Style the dwc-datefield-spinner client component with CSS variables and shadow parts to theme date input, spinner buttons, and surface.

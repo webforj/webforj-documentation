@@ -1,6 +1,5 @@
 ---
 title: <dwc-combobox>
-title_meta: "dwc-combobox CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: combobox
 description: Customize the dwc-combobox client component via CSS variables and shadow parts to theme the input, dropdown, and option items.

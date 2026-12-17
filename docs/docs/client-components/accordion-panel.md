@@ -1,6 +1,5 @@
 ---
 title: <dwc-accordion-panel>
-title_meta: "dwc-accordion-panel CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: accordion-panel
 description: Style the dwc-accordion-panel client component using CSS variables, shadow parts, and slots for header, icon, and content customization.

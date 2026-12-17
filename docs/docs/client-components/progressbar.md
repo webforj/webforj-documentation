@@ -1,6 +1,5 @@
 ---
 title: <dwc-progressbar>
-title_meta: "dwc-progressbar CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: progressbar
 description: Customize the dwc-progressbar track, indicator, and label through CSS variables and shadow parts for color and sizing.

@@ -1,6 +1,5 @@
 ---
 title: <dwc-icon-button>
-title_meta: "dwc-icon-button CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: icon-button
 description: Customize the dwc-icon-button client component using CSS variables and shadow parts to theme color, size, hover, and focus states.

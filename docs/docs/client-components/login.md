@@ -1,6 +1,5 @@
 ---
 title: <dwc-login>
-title_meta: "dwc-login shadow parts and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: login
 description: Style the dwc-login client component using CSS variables, shadow parts, and slots to theme the form surface, fields, and action buttons.

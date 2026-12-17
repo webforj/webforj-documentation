@@ -1,6 +1,5 @@
 ---
 title: <dwc-menu>
-title_meta: "dwc-menu CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: menu
 description: Customize the dwc-menu component appearance through CSS variables and shadow parts for surface, spacing, and item styling.

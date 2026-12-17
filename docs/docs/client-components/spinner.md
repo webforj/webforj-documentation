@@ -1,6 +1,5 @@
 ---
 title: <dwc-spinner>
-title_meta: "dwc-spinner CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: spinner
 description: Customize the dwc-spinner loading indicator with CSS variables and shadow parts for size, color, and animation speed.

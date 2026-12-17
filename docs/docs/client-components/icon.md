@@ -1,6 +1,5 @@
 ---
 title: <dwc-icon>
-title_meta: "dwc-icon CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: icon
 description: Style the dwc-icon client component using CSS variables and shadow parts to theme size, color, and stroke for embedded icons.

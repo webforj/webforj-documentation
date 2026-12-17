@@ -1,6 +1,5 @@
 ---
 title: <dwc-columns-layout>
-title_meta: "dwc-columns-layout CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: columns-layout
 description: Style the dwc-columns-layout client component using CSS variables to control column gaps, breakpoints, and responsive spacing.

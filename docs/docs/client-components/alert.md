@@ -1,6 +1,5 @@
 ---
 title: <dwc-alert>
-title_meta: "dwc-alert CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: alert
 description: Customize the dwc-alert client component using CSS variables, shadow parts, and slots to theme banner color, icon, and content.

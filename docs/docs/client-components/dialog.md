@@ -1,6 +1,5 @@
 ---
 title: <dwc-dialog>
-title_meta: "dwc-dialog CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: dialog
 description: Style the dwc-dialog client component via CSS variables, shadow parts, and slots to theme the modal surface, header, body, and footer.

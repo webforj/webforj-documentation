@@ -21,6 +21,10 @@ const UNTRANSLATED_SECTIONS = /^(blog|cookbook)(\/|$)/;
 const LISTING_PAGES =
   /^(search|blog\/archive|blog\/(tags|authors|page)(\/.*)?|cookbook\/tags(\/.*)?)\/?$/;
 
+// Generated styling reference for client-side parts. Readers reach it from the
+// component pages, so it stays out of search engines and the sitemap.
+const CLIENT_COMPONENT_PAGES = /^docs\/client-components(\/|$)/;
+
 function usePathSuffix() {
   const {
     siteConfig: {baseUrl},
@@ -39,14 +43,18 @@ const bcp47ToOpenGraphLocale = (code) => code.replace('-', '_');
 
 // Translations are for visitors of the site, not for search engines: only
 // the default locale is indexed, so pages carry no hreflang alternates and
-// every other locale is marked noindex, as are the listing pages.
+// every other locale is marked noindex, as are the listing and client
+// component pages.
 function LocaleHeaders({untranslated}) {
   const {
     i18n: {currentLocale, defaultLocale, localeConfigs},
   } = useDocusaurusContext();
   const ogLocale = untranslated ? defaultLocale : currentLocale;
+  const pathSuffix = usePathSuffix();
   const hidden =
-    currentLocale !== defaultLocale || LISTING_PAGES.test(usePathSuffix());
+    currentLocale !== defaultLocale ||
+    LISTING_PAGES.test(pathSuffix) ||
+    CLIENT_COMPONENT_PAGES.test(pathSuffix);
 
   return (
     <Head>

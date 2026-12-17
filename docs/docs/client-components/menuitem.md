@@ -1,6 +1,5 @@
 ---
 title: <dwc-menuitem>
-title_meta: "dwc-menuitem CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: menuitem
 description: Style the dwc-menuitem component via CSS variables and shadow parts for label, icon, indicator, and selection states.

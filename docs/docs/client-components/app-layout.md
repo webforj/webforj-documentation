@@ -1,6 +1,5 @@
 ---
 title: <dwc-app-layout>
-title_meta: "dwc-app-layout CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: app-layout
 description: Style the dwc-app-layout client component via CSS variables and shadow parts to theme header, drawer, footer, and content regions.

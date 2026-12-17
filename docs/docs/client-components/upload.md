@@ -1,6 +1,5 @@
 ---
 title: <dwc-upload>
-title_meta: "dwc-upload CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: upload
 description: Customize the dwc-upload drop zone, file list, and progress through CSS variables and shadow parts for visual theming.

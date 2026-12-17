@@ -1,6 +1,5 @@
 ---
 title: <dwc-refresher>
-title_meta: "dwc-refresher shadow parts and properties"
 sidebar_class_name: sidebar--item__hidden
 slug: refresher
 description: Customize the dwc-refresher pull-to-refresh indicator with CSS variables and shadow parts for spinner, icon, and text.

@@ -1,6 +1,5 @@
 ---
 title: <dwc-popupmenu>
-title_meta: "dwc-popupmenu CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: popupmenu
 description: Style the dwc-popupmenu floating surface with CSS variables and shadow parts for elevation, padding, and item appearance.

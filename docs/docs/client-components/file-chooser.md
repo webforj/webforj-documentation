@@ -1,6 +1,5 @@
 ---
 title: <dwc-file-chooser>
-title_meta: "dwc-file-chooser CSS variables and shadow parts"
 sidebar_class_name: sidebar--item__hidden
 slug: file-chooser
 description: Customize the dwc-file-chooser client component with CSS variables and shadow parts to theme the picker dialog, breadcrumbs, and list.
