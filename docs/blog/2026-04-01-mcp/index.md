@@ -1,5 +1,6 @@
 ---
 title: "webforJ, meet Claude"
+title_meta: "Claude Code for Java: set up the webforJ MCP server"
 description: "Set up the webforJ MCP server in Claude Code, set its tool permissions, and use it to generate projects, create themes and search the webforJ knowledge base."
 slug: mcp
 date: 2026-04-01

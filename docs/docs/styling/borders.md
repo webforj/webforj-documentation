@@ -2,7 +2,7 @@
 sidebar_position: 6
 title: Border
 title_meta: "Border tokens for Java web app styling"
-description: Control component border width, style, color, and radius scale through the DWC border CSS custom properties.
+description: "Set border width, style, color and radius in a webforJ app with DWC CSS variables, including palette border colors and one seed that scales every radius."
 ---
 
 The border properties are used to control the component border style and width. See [available border styles](https://developer.mozilla.org/en-US/docs/Web/CSS/border-style).

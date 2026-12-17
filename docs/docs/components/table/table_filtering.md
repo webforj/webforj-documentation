@@ -3,7 +3,7 @@ sidebar_position: 35
 title: Filtering
 title_meta: "Filter Java table rows with a predicate"
 slug: filtering
-description: Narrow Table rows by applying a Predicate through the bound Repository, refreshing results on commit.
+description: "Filter the rows of a webforJ Table in Java: apply a predicate to its repository, for example from a search field, and commit to refresh the visible rows."
 ---
 
 The `Table` component allows you to implement filtering to narrow down displayed data based on specific criteria. Filtering can be achieved by defining a filtering criteria using the `setFilter(Predicate<T> filter)` method provided by the `Repository` associated with the table

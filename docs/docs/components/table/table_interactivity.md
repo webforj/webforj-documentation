@@ -3,7 +3,7 @@ sidebar_position: 40
 title: Interactivity
 title_meta: "Java table keyboard navigation and shortcuts"
 slug: Interactivity
-description: Reference the keyboard shortcuts that move focus, select rows, and navigate cells in the Table component.
+description: "Keyboard shortcuts for the webforJ Table: select rows with Space, focus cells with Enter, and move with the arrow keys, Home, End, Ctrl and Shift + Tab."
 ---
 
 The `Table` component will respond to various keyboard inputs from users to allow for more fine-grained interaction. The following list outlines the various behaviors when the designated key is pressed:

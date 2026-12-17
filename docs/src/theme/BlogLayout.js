@@ -10,8 +10,9 @@ import {
   blogPageRendered,
 } from '@site/src/components/blogViewTransitions';
 
+const BLOG_TITLE = 'Java web development blog: guides and news';
 const BLOG_DESCRIPTION =
-  'News, tutorials, and guides from the webforJ team on building and modernizing business web apps in Java.';
+  'Tutorials, guides and release news from the webforJ team on building business web apps in Java and modernizing Swing and other legacy Java applications.';
 
 // the blog home has no visible title, so its page heading is for screen
 // readers and crawlers only
@@ -56,7 +57,9 @@ export default function BlogLayoutWrapper({ children, ...props }) {
         {isBlogHome && <h1 style={visuallyHidden}>webforJ Blog</h1>}
         {showFilterBar && <BlogFilterBar />}
         {children}
-        {isBlogHome && <PageMetadata description={BLOG_DESCRIPTION} />}
+        {isBlogHome && (
+          <PageMetadata title={BLOG_TITLE} description={BLOG_DESCRIPTION} />
+        )}
       </BlogLayout>
     </HtmlClassNameProvider>
   );
