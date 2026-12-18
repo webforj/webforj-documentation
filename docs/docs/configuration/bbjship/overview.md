@@ -20,6 +20,8 @@ BBjShip is a BBj plugin that deploys webforJ apps to BBjServices. You build and 
 
 BBjShip replaces the webforJ install plugin described in [Running with BBjServices](/docs/configuration/bbj-installation/overview), which is deprecated and will be removed in a future release.
 
+To read BBj data, call BBj programs, or serve BBxServlets from an app that runs outside BBjServices, see [Using BBj from webforJ](/docs/configuration/using-bbj/overview).
+
 :::info Maven only
 BBjShip works with Maven projects through the `webforj-maven-plugin`. The webforJ Gradle plugin doesn't support BBjShip.
 :::
