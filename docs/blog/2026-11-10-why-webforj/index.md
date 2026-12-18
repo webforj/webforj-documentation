@@ -129,4 +129,6 @@ Yes. The webforJ AI plugin gives assistants the MCP server and Agent Skills, and
 
 The quickest way to judge these answers is to build something. Generate a project with [startforJ](https://docs.webforj.com/startforj), follow the [getting started guide](/docs/introduction/getting-started), and build one real screen of your own app in Java.
 
-If you are still comparing options, [Java framework for web applications](/blog/java-framework-for-web-applications) lists what to require from any of them. The decisions a team settles first are laid out in [starting a new Java project](/blog/starting-new-java-project).
+<!-- vale Google.WordListCase = NO -->
+If you are still comparing options, [what to require from a Java web application framework](/blog/java-framework-for-web-applications) applies to any of them. The decisions a team settles first are laid out in [starting a new Java project](/blog/starting-new-java-project).
+<!-- vale Google.WordListCase = YES -->

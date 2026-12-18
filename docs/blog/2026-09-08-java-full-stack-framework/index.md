@@ -186,7 +186,9 @@ Keep a separate frontend if several independent clients need the same API from d
 
 Generate a Spring Boot project with [startforJ](https://docs.webforj.com/startforj), then add the entity, repository, and view from this post. The [getting started guide](/docs/introduction/getting-started) covers prerequisites and the first run.
 
-To check any framework against the same requirements, use the list in [Java framework for web applications](/blog/java-framework-for-web-applications).
+<!-- vale Google.WordListCase = NO -->
+To check any framework against the same requirements, use the [Java web application framework checklist](/blog/java-framework-for-web-applications).
+<!-- vale Google.WordListCase = YES -->
 
 ## Frequently asked questions {#faq}
 
