@@ -1,5 +1,6 @@
 ---
 title: MaskedTimeField
+title_meta: Java time input mask for 12 and 24-hour formats
 sidebar_position: 20
 description: >-
   Saisissez une heure avec MaskedTimeField : masques sur 12 ou 24 heures,

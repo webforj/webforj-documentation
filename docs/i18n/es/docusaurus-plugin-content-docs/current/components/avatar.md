@@ -1,5 +1,6 @@
 ---
 title: Avatar
+title_meta: Java avatar with profile images and initials
 sidebar_position: 7
 description: >-
   Representa a los usuarios con el componente Avatar mediante imágenes de

@@ -1,5 +1,6 @@
 ---
 title: Päivitys versioon 25.00
+title_meta: Upgrade guide to webforJ 25.00
 description: >-
   Päivitä webforJ-sovellus versiosta 24.00 versioon 25.00: Jetty 12 ja
   POM-muutokset, App-luokan API-muutokset, taulukon lajittelu, HTML-renderöinti

@@ -1,5 +1,6 @@
 ---
 title: Handleiding voor modernisering
+title_meta: 'Modernize a Java Swing app for the web: tutorial'
 sidebar_position: 4
 description: >-
   Moderniseer stap voor stap een Swing-app voor klantbeheer door deze in te

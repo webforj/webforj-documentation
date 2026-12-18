@@ -1,5 +1,6 @@
 ---
 title: Esitietovaatimukset
+title_meta: Prerequisites for webforJ development
 description: >-
   webforJ-kehitysympäristöön tarvitaan Java 21 tai uudempi JDK, Maven tai Gradle
   sekä Javaa tukeva editori.

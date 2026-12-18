@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Téléchargement de fichiers
+title_meta: Download a file in the browser from Java
 description: >-
   Déclenchez des téléchargements côté client depuis webforJ avec les méthodes de
   téléchargement de Page, qui acceptent des flux d’entrée, des tableaux

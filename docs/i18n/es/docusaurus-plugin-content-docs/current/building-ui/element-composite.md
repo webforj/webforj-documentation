@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Elemento compuesto
+title_meta: 'Wrap a web component in Java: ElementComposite'
 description: >-
   Envuelve un elemento HTML personalizado o un componente web de terceros en
   Java con ElementComposite y expón sus propiedades, atributos y eventos

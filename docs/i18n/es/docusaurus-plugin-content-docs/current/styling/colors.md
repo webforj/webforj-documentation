@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Colores
+title_meta: Change the color palette of a Java web app
 description: >-
   Configura las paletas de color de DWC con valores semilla de tono y saturación
   que generan variaciones coherentes para tonos primarios, de estado y neutros.

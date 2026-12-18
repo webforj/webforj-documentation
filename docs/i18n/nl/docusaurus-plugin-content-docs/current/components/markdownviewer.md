@@ -1,5 +1,6 @@
 ---
 title: MarkdownViewer
+title_meta: Java markdown viewer with streaming text output
 sidebar_position: 74
 description: >-
   Zet Markdown om naar HTML met de MarkdownViewer-component, met ondersteuning

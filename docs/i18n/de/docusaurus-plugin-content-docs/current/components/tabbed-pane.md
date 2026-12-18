@@ -1,5 +1,6 @@
 ---
 title: TabbedPane
+title_meta: Java tabbed pane with closable tabs and icons
 slug: tabbedpane
 sidebar_position: 125
 description: >-

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: CSS-muuttujat
+title_meta: CSS variables in webforJ apps
 description: >-
   Määritä, rajaa ja hyödynnä CSS:n mukautettuja ominaisuuksia
   webforJ-komponenttien tyylien ohjaamiseen ajon aikana ilman esikäsittelijöitä.

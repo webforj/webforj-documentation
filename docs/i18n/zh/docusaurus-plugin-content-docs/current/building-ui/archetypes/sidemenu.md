@@ -1,5 +1,6 @@
 ---
 title: SideMenu
+title_meta: SideMenu archetype for a new webforJ app
 description: 基于 SideMenu 原型搭建 webforJ 多页面应用，采用侧边栏导航布局和路由内容区域。
 sidebar_position: 3
 hide_table_of_contents: true

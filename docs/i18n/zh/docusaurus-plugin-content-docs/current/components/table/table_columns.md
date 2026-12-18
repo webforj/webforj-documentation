@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: 列
+title_meta: 'Java table columns: size, pin, move and hide'
 slug: columns
 description: 定义 Table 列的标签、值提供器、可见性、可导航性、尺寸设置和用户交互事件。
 _i18n_title_hash: 168b82d33f8073018c50a4f658a02559

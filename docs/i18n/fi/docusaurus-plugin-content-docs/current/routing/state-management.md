@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Tilanhallinta
+title_meta: Keep app state in the URL in a Java web app
 description: >-
   Esitä sovelluksen tila URL-osoitteessa BrowserHistoryn pushState- ja
   replaceState-kutsuilla, jotta kirjanmerkit ja selaimen paluupainike toimivat.

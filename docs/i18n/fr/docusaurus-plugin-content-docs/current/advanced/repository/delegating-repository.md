@@ -1,5 +1,6 @@
 ---
 title: Sources de données personnalisées
+title_meta: Connect a REST API or database to a Java UI
 sidebar_position: 4
 description: >-
   Reliez des API REST, des bases de données ou des services externes aux

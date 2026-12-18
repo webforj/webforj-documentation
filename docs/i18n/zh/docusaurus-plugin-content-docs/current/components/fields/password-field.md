@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: PasswordField
+title_meta: Java password field with show and hide toggle
 slug: passwordfield
 description: 使用 webforJ PasswordField，让用户安全输入密码：支持掩码输入、切换密码可见性、模式匹配以及最小和最大长度限制。
 _i18n_title_hash: 71fe89f5d1e17886e1113e75eb35855e

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Gestion des secrets
+title_meta: Keep passwords and API keys out of Java code
 description: >-
   Gardez les mots de passe de base de données, les clés API et autres secrets
   hors de votre arborescence de sources et de vos fichiers de configuration

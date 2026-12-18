@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 路由
+title_meta: Java client-side routing with deep links and state
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: 通过基于 URL 的组件映射和深度链接，在 webforJ 中实现客户端导航，并在视图间保留应用状态。

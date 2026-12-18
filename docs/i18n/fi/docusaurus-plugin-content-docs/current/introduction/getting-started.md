@@ -1,5 +1,6 @@
 ---
 title: Luo projekti
+title_meta: Create a Java web app project with Maven
 description: >-
   Luo uusi webforJ-projekti arkkityypin pohjalta joko startforJ-verkkovelhon tai
   Maven-komentorivigeneraattorin avulla.

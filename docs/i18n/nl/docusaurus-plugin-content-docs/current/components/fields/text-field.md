@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: TextField
+title_meta: 'Java text field for email, phone, URL and search'
 slug: textfield
 description: >-
   Laat gebruikers één regel tekst invoeren en bewerken met de webforJ TextField,

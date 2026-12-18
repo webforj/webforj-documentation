@@ -1,6 +1,7 @@
 ---
 sidebar_position: 16
 title: MaskDecorator
+title_meta: 'Format strings, numbers and dates with Java masks'
 description: >-
   Formatieren und parsen Sie Zeichenfolgen, Zahlen, Datums- und Zeitangaben
   außerhalb von Eingabefeldern mit derselben Maskensyntax wie bei maskierten

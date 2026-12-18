@@ -1,5 +1,6 @@
 ---
 title: MaskedNumberField
+title_meta: Java number input mask with grouping and decimals
 sidebar_position: 10
 description: 使用 MaskedNumberField 格式化数字输入，并配置掩码字符、分组分隔符、小数分隔符和区域设置。
 _i18n_title_hash: a910f8bc330026c21477f8ab205b5c2e

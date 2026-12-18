@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: Testaaminen Spring Bootilla
+title_meta: Test Spring Boot views without a browser
 sidebar_label: Testaus
 description: >-
   Testaa webforJ Spring Boot -sovellusta selaimetta @SpringBootTest- ja

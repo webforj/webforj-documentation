@@ -1,5 +1,6 @@
 ---
 title: Kolomgroepen
+title_meta: Java table column groups and multi-row headers
 sidebar_position: 7
 description: >-
   Groepeer tabelkolommen onder gedeelde, nestbare koppen over meerdere rijen met

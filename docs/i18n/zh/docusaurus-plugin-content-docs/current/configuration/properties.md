@@ -1,5 +1,6 @@
 ---
 title: 属性配置
+title_meta: 'webforj.conf properties: entry point, debug, locales'
 sidebar_position: 1
 description: 通过 webforj.conf 和 web.xml 配置 webforJ 入口点、调试模式、本地化设置、文件上传限制和 Servlet 映射。
 sidebar_class_name: updated-content

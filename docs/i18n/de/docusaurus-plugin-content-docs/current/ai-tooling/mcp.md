@@ -1,5 +1,6 @@
 ---
 title: MCP-Server
+title_meta: webforJ MCP server for AI coding assistants
 sidebar_position: 5
 description: >-
   Verbinden Sie KI-Assistenten mit dem webforJ MCP-Server für

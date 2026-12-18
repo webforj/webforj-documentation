@@ -1,5 +1,6 @@
 ---
 title: Overstappen vanaf Swing
+title_meta: 'Swing to web: JFrame, layouts and events mapped'
 sidebar_position: 5
 description: >-
   Koppel Java Swing-concepten zoals JFrame, layout managers, listeners, de event

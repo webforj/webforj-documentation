@@ -1,6 +1,7 @@
 ---
 sidebar_position: 9
 title: Tila
+title_meta: State tokens for Java web app styling
 description: >-
   Määritä interaktiivisten komponenttien tilat DWC-tokeneilla: käytöstä
   poistetun tilan peittävyys, kohdistusrenkaan väri ja painalluspalautteen

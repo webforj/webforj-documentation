@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Reittihierarkia
+title_meta: Organize Java routes into parent-child trees
 hide_giscus_comments: true
 description: >-
   Järjestä webforJ-reitit hierarkkisiksi emo–lapsipuiksi näkymäreittien,

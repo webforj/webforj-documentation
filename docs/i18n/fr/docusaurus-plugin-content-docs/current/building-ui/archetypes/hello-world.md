@@ -1,5 +1,6 @@
 ---
 title: HelloWorld
+title_meta: HelloWorld archetype for a new webforJ app
 description: >-
   Générez une application de salutation avec HelloWorld pour voir comment une
   interface webforJ, la mise en page et un gestionnaire d’événements

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: Browser-Konsole
+title_meta: Log to the browser console from Java
 description: >-
   Java-Meldungen mit typisierten Ebenen und formatierter Ausgabe mithilfe des
   BrowserConsole-Utilities in der Browserkonsole protokollieren.

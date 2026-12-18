@@ -1,5 +1,6 @@
 ---
 title: Badge
+title_meta: 'Java badge for counts, status labels and icons'
 sidebar_position: 8
 description: >-
   Muestra recuentos, estados o etiquetas breves con el componente Badge,

@@ -1,5 +1,6 @@
 ---
 title: Laajennukset
+title_meta: 'Bundler extensions in webforJ: bun.config.ts setup'
 hide_giscus_comments: true
 description: >-
   Opi, miten bundler-laajennus tuo kääntäjän käyttöön, millä kolmella tavalla se

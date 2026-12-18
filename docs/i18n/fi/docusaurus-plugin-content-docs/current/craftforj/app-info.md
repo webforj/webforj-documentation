@@ -1,5 +1,6 @@
 ---
 title: Sovelluksen tiedot
+title_meta: App info panel in the craftforJ tool
 sidebar_position: 10
 description: >-
   craftforJ App Info näyttää sovelluksen todellisen käyttöympäristön: webforJ-

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Navigatiestroom
+title_meta: Secured navigation flow in webforJ
 description: >-
   Volg hoe RouteSecurityObserver navigatie onderschept, evaluatoren uitvoert en
   gebruikers omleidt voordat een view wordt weergegeven.

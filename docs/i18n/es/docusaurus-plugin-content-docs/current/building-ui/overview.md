@@ -1,5 +1,6 @@
 ---
 title: Construyendo la interfaz
+title_meta: Build a web UI in Java with components and events
 description: >-
   Crea interfaces de usuario con webforJ en Java combinando componentes,
   diseños, eventos y componentes compuestos, o envolviendo componentes web con

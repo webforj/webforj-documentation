@@ -1,5 +1,6 @@
 ---
 title: Kertaus
+title_meta: Pull to refresh in a Java web app
 sidebar_position: 101
 description: >-
   Ota vieritettävillä alueilla käyttöön päivitys vetämällä

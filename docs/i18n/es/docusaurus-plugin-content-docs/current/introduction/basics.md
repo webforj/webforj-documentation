@@ -1,5 +1,6 @@
 ---
 title: Conceptos básicos de la app
+title_meta: 'webforJ app structure: Application and HomeView'
 description: >-
   Explora las clases Application y HomeView del arquetipo hello-world para ver
   cómo el enrutamiento, las anotaciones y las vistas dan forma a una aplicación

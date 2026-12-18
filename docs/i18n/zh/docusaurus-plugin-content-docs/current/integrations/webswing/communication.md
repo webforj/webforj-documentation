@@ -1,5 +1,6 @@
 ---
 title: 通信
+title_meta: Connect a Swing app to a web app with Webswing
 sidebar_position: 3
 description: 通过 WebswingConnector 生命周期和自定义操作处理器，在 webforJ 应用与嵌入式 Swing 应用之间交换操作和事件。
 _i18n_title_hash: 07a3dd247ad6bec7fe401aa11619959f

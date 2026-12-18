@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: Ordenación
+title_meta: Java table sorting by one or multiple columns
 slug: sorting
 description: >-
   Activa la ordenación por columna en Table, configura la ordenación por varias

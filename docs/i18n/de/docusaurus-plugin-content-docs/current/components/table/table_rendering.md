@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Darstellung
+title_meta: 'Java table cell renderers: badges, icons, links'
 slug: rendering
 description: >-
   Wandeln Sie Table-Zellen mit integrierten Renderern und der Methode

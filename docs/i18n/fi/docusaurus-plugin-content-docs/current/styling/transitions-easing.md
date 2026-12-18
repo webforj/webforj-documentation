@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Siirtymät ja easing
+title_meta: Transition and easing tokens in webforJ
 description: >-
   Animoi käyttöliittymän muutokset yhdenmukaisilla DWC-kestotunnuksilla ja
   cubic-bezier-hidastuskäyrillä, jotta siirtymät tuntuvat luonnollisilta.

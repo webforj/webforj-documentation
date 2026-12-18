@@ -1,6 +1,7 @@
 ---
 sidebar_position: 52
 title: HTML-komponentit
+title_meta: 'Create HTML elements in Java: Div, Anchor, Img'
 description: >-
   Luo sivuja tavallisten HTML-elementtien tyypitetyillä Java-kääreillä, kuten
   Div, Anchor, Paragraph, Img, otsikot ja semanttiset säilöt.

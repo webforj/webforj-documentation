@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: ListBox
+title_meta: Java list box with single or multiple selection
 slug: listbox
 description: 使用 ListBox 组件展示可滚动且始终可见的列表，支持单选或多选以及键盘导航。
 _i18n_title_hash: a0270328c25f151f4e3eda791d349a1e

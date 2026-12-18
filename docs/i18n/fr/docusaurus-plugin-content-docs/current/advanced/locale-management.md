@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: Gestion des paramètres régionaux
+title_meta: 'Set, detect and switch the locale in a Java app'
 description: >-
   Configurez la locale de l’application, détectez-la depuis le navigateur et
   réagissez aux changements de langue à l’exécution via l’interface

@@ -1,5 +1,6 @@
 ---
 title: 创建项目
+title_meta: Create a Java web app project with Maven
 description: 使用 startforJ 网页向导或 Maven 命令行生成器，通过项目原型创建新的 webforJ 项目。
 sidebar_position: 2
 _i18n_title_hash: be86ca474df5e14056bc0f20d2cdb767

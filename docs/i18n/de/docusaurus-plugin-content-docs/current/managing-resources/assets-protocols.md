@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Asset-Protokolle
+title_meta: 'ws://, context:// and icons:// asset URLs in webforJ'
 description: >-
   Referenzieren Sie App-Ressourcen über die webforJ-Protokolle ws, context und
   icons, um statische Dateien, Classpath-Inhalte und dynamische Icons zu laden.

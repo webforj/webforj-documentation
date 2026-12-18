@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Parámetros de consulta
+title_meta: Read URL query parameters in a Java web app
 description: >-
   Lee, convierte tipos e itera sobre los valores de la cadena de consulta de URL
   en vistas de webforJ mediante las API ParametersBag y Location.

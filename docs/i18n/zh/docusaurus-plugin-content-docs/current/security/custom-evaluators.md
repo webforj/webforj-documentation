@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: 自定义评估器
+title_meta: Ownership checks for routes in a Java web app
 description: 编写自定义 RouteSecurityEvaluators，执行超越基于角色权限的上下文感知检查，例如所有权验证。
 _i18n_title_hash: bc2b1c2e298d9f03eab4245d1e096b93
 _i18n_description_hash: 2141a4f92c449ecd3c92743e87cd1a95

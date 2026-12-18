@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Accordion
+title_meta: 'Accordion in Java: expand, collapse and nest panels'
 description: >-
   Agrupa paneles plegables con los componentes Accordion y AccordionPanel para
   alternar su visibilidad y coordinar su expansión o contracción.

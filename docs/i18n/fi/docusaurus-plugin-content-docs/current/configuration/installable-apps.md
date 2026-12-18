@@ -1,5 +1,6 @@
 ---
 title: Asennettavat sovellukset
+title_meta: Installable Java web app with a Web App Manifest
 sidebar_position: 20
 description: >-
   Käytä AppProfile-annotaatiota webforJ-sovelluksessa luodaksesi laitteen

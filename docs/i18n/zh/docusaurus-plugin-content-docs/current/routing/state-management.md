@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: 状态管理
+title_meta: Keep app state in the URL in a Java web app
 description: 通过 BrowserHistory 的 pushState 和 replaceState 将应用状态反映到 URL，支持书签保存和浏览器后退导航。
 _i18n_title_hash: deff2cd7bbe8bd2c81e03c21664ae7d1
 _i18n_description_hash: c11e5ea3c10d7f872927b1be08d3a688

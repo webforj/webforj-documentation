@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: 生产环境加固
+title_meta: Harden a Java web app for production
 description: 在生产环境中安全运行 webforJ 应用的实用步骤，涵盖传输加密、依赖项维护、服务器端检查和漏洞披露。
 _i18n_title_hash: 09f8f90702830845e3d1367de3eca29d
 _i18n_description_hash: 0b6b251e53807e5d480d50424a6d2568

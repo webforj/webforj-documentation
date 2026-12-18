@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 自动升级
+title_meta: Automated webforJ upgrades with OpenRewrite
 description: 使用 OpenRewrite 迁移规则自动升级 webforJ 项目版本，重命名 API、更新依赖项并标记需手动修复的问题。
 _i18n_title_hash: c886957f296bc816bf28d60a7f60bdca
 _i18n_description_hash: 53bc4f38a0e9d1c8e8e2aeefeb18e215

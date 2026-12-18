@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Déclencheurs
+title_meta: Validate Java form fields on change or on blur
 description: >-
   Contrôlez quand webforJ valide les liaisons en activant ou désactivant la
   validation automatique, en utilisant ValueChangeMode et en déclenchant

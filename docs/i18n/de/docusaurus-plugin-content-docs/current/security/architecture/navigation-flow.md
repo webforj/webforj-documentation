@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Navigationsablauf
+title_meta: Secured navigation flow in webforJ
 description: >-
   Verfolgen Sie, wie RouteSecurityObserver die Navigation abfängt, Evaluatoren
   ausführt und Nutzer weiterleitet, bevor eine Ansicht gerendert wird.

@@ -1,5 +1,6 @@
 ---
 title: Groupes de colonnes
+title_meta: Java table column groups and multi-row headers
 sidebar_position: 7
 description: >-
   Regroupez les colonnes de Table sous des en-têtes multiniveaux imbriquables

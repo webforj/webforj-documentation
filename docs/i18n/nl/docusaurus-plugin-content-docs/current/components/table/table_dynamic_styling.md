@@ -1,6 +1,7 @@
 ---
 sidebar_position: 21
 title: Dynamische styling
+title_meta: Style Java table rows and cells from data
 slug: styling
 description: >-
   Pas gegevensgestuurde CSS toe op rijen en cellen van Table met

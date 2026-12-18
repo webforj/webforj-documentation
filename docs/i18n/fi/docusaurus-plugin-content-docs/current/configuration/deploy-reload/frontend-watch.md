@@ -1,5 +1,6 @@
 ---
 title: Frontendin seuranta
+title_meta: 'Frontend watch: live rebuild of frontend sources'
 sidebar_position: 20
 description: >-
   Rakenna src/main/frontend-kansion lähteet uudelleen webforJ-sovelluksen

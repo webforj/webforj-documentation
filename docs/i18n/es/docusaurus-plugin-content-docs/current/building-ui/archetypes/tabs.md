@@ -1,5 +1,6 @@
 ---
 title: Tabs
+title_meta: Tabs archetype for a new webforJ app
 description: >-
   Crea la estructura de un proyecto webforJ a partir del arquetipo Tabs para
   organizar varias vistas o secciones en una interfaz de pestañas limpia.

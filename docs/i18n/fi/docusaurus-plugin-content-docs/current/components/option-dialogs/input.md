@@ -1,5 +1,6 @@
 ---
 title: Syöttövalintaikkuna
+title_meta: 'Java input dialog for text, numbers and dates'
 sidebar_position: 25
 description: >-
   Pyydä käyttäjiä syöttämään tekstiä, numeroita, päivämääriä, värejä tai muita

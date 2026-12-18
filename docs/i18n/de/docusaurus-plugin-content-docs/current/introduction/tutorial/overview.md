@@ -1,5 +1,6 @@
 ---
 title: Übersicht
+title_meta: Java web app tutorial with Spring Boot
 description: >-
   Folge einer sechsstufigen Anleitung, um mit webforJ und Spring Boot eine
   Kundenverwaltungs-App mit Routing, Datenbindung und Layout zu erstellen.

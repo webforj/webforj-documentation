@@ -1,6 +1,7 @@
 ---
 sidebar_class_name: experimental-content
 title: DesktopNotification
+title_meta: Send desktop notifications from a Java web app
 sidebar_position: 29
 description: 使用 DesktopNotification 组件在浏览器窗口之外发送原生操作系统通知，实时推送消息、提醒和状态变更。
 _i18n_title_hash: cbf58d282ae9b23fc615bf55aa495e9a

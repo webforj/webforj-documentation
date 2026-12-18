@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Resurssien tuominen
+title_meta: Add CSS and JavaScript files to a Java web app
 description: >-
   Liitä JavaScript ja CSS webforJ-komponentteihin tai sovellukseen JavaScript-,
   InlineJavaScript-, StyleSheet- ja InlineStyleSheet-annotaatioilla.

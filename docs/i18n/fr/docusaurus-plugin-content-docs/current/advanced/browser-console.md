@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: Console du navigateur
+title_meta: Log to the browser console from Java
 description: >-
   Consignez les messages Java dans la console du navigateur avec des niveaux
   typés et un affichage stylisé grâce à l’utilitaire BrowserConsole.

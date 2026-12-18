@@ -1,5 +1,6 @@
 ---
 title: Splitter
+title_meta: 'Java split pane with resizable, nested panels'
 sidebar_position: 115
 description: >-
   Divide un diseño en paneles principal y de detalle redimensionables con el

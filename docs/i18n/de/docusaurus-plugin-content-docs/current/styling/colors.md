@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Farben
+title_meta: Change the color palette of a Java web app
 description: >-
   Konfigurieren Sie DWC-Farbpaletten anhand von Farbton- und Sättigungswerten,
   die konsistente Abstufungen für Primär-, Status- und neutrale Töne erzeugen.

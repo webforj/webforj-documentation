@@ -1,5 +1,6 @@
 ---
 title: Toast
+title_meta: Java toast notifications with actions and stacking
 sidebar_position: 140
 description: 使用 Toast 组件显示临时通知，并通过 Toast.show 或 open 配置显示时长、主题和位置。
 _i18n_title_hash: 5109e5186f58eddfd59aab2a43505faf

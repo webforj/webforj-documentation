@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Selectie
+title_meta: Java table row selection with checkboxes
 slug: selection
 description: >-
   Stel enkelvoudige, meervoudige of geen selectiemodus in voor de Table en

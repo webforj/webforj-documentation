@@ -1,5 +1,6 @@
 ---
 title: Upload
+title_meta: Java file upload with drag and drop and filters
 sidebar_position: 160
 description: >-
   Selecteer en upload een of meer bestanden vanaf je computer met de

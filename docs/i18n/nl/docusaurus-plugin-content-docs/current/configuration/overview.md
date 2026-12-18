@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Configuratie
+title_meta: 'webforJ configuration: properties, debug, deployment'
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: >-

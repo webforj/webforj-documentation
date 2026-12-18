@@ -1,5 +1,6 @@
 ---
 title: Paquets et ressources
+title_meta: Use npm packages and CSS assets in a Java web app
 sidebar_position: 30
 description: >-
   Déclarez des packages npm, chargez-y un module, ajoutez des dépendances de

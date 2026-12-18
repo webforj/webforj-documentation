@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Accordion
+title_meta: 'Accordion in Java: expand, collapse and nest panels'
 description: >-
   Ryhmittele kokoon taitettavat paneelit Accordion- ja
   AccordionPanel-komponenteilla, joiden avulla voit vaihtaa näkyvyyttä ja ohjata

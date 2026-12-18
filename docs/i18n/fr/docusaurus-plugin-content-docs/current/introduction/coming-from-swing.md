@@ -1,5 +1,6 @@
 ---
 title: Si vous venez de Swing
+title_meta: 'Swing to web: JFrame, layouts and events mapped'
 sidebar_position: 5
 description: >-
   Équivalents webforJ des concepts Java Swing : JFrame, gestionnaires de layout,

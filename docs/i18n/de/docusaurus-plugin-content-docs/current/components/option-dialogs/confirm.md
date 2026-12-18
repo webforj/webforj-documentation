@@ -1,5 +1,6 @@
 ---
 title: Bestätigen
+title_meta: 'Java confirm dialog with yes, no and cancel'
 sidebar_position: 5
 description: >-
   Einen blockierenden ConfirmDialog mit bis zu drei Optionen, konfigurierbaren

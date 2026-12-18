@@ -1,5 +1,6 @@
 ---
 title: Sélecteur de fichiers
+title_meta: Java file chooser dialog for files on the server
 sidebar_position: 10
 description: >-
   Ouvrez une boîte de dialogue FileChooserDialog bloquante pour sélectionner des

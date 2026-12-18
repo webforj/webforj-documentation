@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: 编辑与刷新
+title_meta: Edit Java table rows and refresh the data
 slug: refreshing
 description: 通过修改绑定的 Repository 编辑 Table 行，并调用 commit 通过 RepositoryCommitEvent 刷新 UI。
 _i18n_title_hash: f4de95cd7a20c3ab229fb8c9596e84c7

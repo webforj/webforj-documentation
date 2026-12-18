@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: 路由模式
+title_meta: 'Java route parameters, wildcards and regex'
 description: 定义动态 URL 片段、可选参数、通配符和正则表达式约束，精准匹配 webforJ 路由。
 _i18n_title_hash: e852c1a8c41ae5c7177d4e3e08d466fc
 _i18n_description_hash: 7fd2fcf7b040e6d79a1b6cd69fcfe610

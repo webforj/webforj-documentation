@@ -1,5 +1,6 @@
 ---
 title: Licences et filigrane
+title_meta: webforJ licensing and watermark
 sidebar_position: 45
 description: >-
   Demandez un certificat d’essai webforJ et placez certificate.bls dans le

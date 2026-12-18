@@ -1,5 +1,6 @@
 ---
 title: Spinner
+title_meta: 'Java loading spinner with themes, speed and pause'
 sidebar_position: 110
 description: >-
   Toon achtergrondactiviteit met de Spinner-component en stel thema, grootte,

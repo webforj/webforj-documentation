@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 升级指南
+title_meta: webforJ version upgrade guides
 description: 了解 webforJ 的主版本、次版本和补丁版本发布节奏，并查找应用在不同版本间升级的指南。
 hide_table_of_contents: true
 hide_giscus_comments: true

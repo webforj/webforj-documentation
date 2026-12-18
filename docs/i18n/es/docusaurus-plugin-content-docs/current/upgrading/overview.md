@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Guías de actualización
+title_meta: webforJ version upgrade guides
 description: >-
   Conoce la cadencia de lanzamientos de webforJ para versiones principales,
   secundarias y de parche, y cómo actualizar aplicaciones entre versiones.

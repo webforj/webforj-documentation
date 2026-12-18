@@ -1,5 +1,6 @@
 ---
 title: Button
+title_meta: 'Java button with icons, themes and click events'
 sidebar_position: 15
 description: >-
   Déclenchez des actions au clic dans webforJ avec le composant Button : thèmes,

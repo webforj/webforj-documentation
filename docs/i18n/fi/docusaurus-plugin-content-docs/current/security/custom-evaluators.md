@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Mukautetut arvioijat
+title_meta: Ownership checks for routes in a Java web app
 description: >-
   Kirjoita mukautettuja RouteSecurityEvaluators-luokkia kontekstitietoisiin
   tarkistuksiin, kuten omistajuuden varmistamiseen roolipohjaisten

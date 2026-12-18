@@ -1,6 +1,7 @@
 ---
 sidebar_position: 40
 title: Minifiointilisäosa
+title_meta: Minifier plugin for webforJ assets
 description: >-
   Tunnista ja minifioi webforJ-annotaatioissa viitatut CSS- ja
   JavaScript-resurssit Maven- tai Gradle-tuotantokoontien aikana.

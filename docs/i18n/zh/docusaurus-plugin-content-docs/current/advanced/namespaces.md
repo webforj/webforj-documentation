@@ -1,5 +1,6 @@
 ---
 title: 命名空间
+title_meta: Share state between sessions in a Java web app
 sidebar_position: 40
 description: 使用 Private、Group 和 Global 命名空间，在会话、线程组或整个 JVM 范围内共享线程安全的键值状态。
 _i18n_title_hash: 13d28e8dfc702e3456e0767dff9a128a

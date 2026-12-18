@@ -1,5 +1,6 @@
 ---
 title: craftforJ-tietoturva
+title_meta: craftforJ security settings
 sidebar_label: Tietoturva
 sidebar_position: 9
 description: >-

@@ -1,5 +1,6 @@
 ---
 title: Vereisten
+title_meta: Prerequisites for webforJ development
 description: >-
   Wat een webforJ-ontwikkelomgeving nodig heeft: een JDK voor Java 21 of hoger,
   Maven of Gradle en een editor met Java-ondersteuning.

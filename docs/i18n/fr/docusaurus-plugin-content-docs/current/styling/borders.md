@@ -1,11 +1,13 @@
 ---
 sidebar_position: 6
 title: Bordure
+title_meta: Border tokens for Java web app styling
 description: >-
-  Contrôlez l’épaisseur, le style, la couleur et l’échelle du rayon des bordures
-  du composant à l’aide des propriétés CSS personnalisées de DWC.
+  Réglez les bordures d’une application webforJ avec les variables CSS DWC :
+  épaisseur, style, rayon, couleurs de palette et valeur de base pour tous les
+  rayons.
 _i18n_title_hash: 070554647306343cbea29ebfdd278ba8
-_i18n_description_hash: 17bf5d9150820aa1fb0756cc188ef746
+_i18n_description_hash: 6147f7de5d479f979b7207fe6c5d3616
 _i18n_hash: aec4d011f38db8c5a7a6c324eb76d724
 ---
 Les propriétés de bordure sont utilisées pour contrôler le style et la largeur de la bordure du composant. Voir [les styles de bordure disponibles](https://developer.mozilla.org/en-US/docs/Web/CSS/border-style).

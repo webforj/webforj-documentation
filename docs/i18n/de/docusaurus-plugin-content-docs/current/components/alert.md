@@ -1,5 +1,6 @@
 ---
 title: Alert
+title_meta: Java alert messages with themes and close events
 sidebar_position: 5
 description: >-
   Zeigen Sie mit der Alert-Komponente kontextbezogene Feedbackmeldungen an – mit

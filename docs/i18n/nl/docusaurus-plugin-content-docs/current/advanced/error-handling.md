@@ -1,5 +1,6 @@
 ---
 title: Foutafhandeling
+title_meta: Java web app error handling with custom handlers
 sidebar_position: 5
 description: >-
   Registreer aangepaste ErrorHandler-implementaties via de Java Service Provider

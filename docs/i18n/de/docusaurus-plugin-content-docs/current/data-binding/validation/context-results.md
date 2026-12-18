@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Kontextergebnisse
+title_meta: Show form errors and focus invalid fields in Java
 description: >-
   Prüfen Sie ValidationResult nach einem Schreibvorgang von BindingContext,
   reagieren Sie auf BindingContextValidateEvent und setzen Sie den Fokus

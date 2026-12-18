@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: ComboBox
+title_meta: Java combo box with custom values and placeholder
 slug: combobox
 description: >-
   Combina una lista desplegable y un campo de texto en ComboBox para elegir

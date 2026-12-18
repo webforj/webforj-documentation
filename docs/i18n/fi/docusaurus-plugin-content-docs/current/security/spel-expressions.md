@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: SpEL-lausekkeet
+title_meta: SpEL security expressions for Java web routes
 description: >-
   Määritä reittien käyttöoikeussäännöt Spring Expression Language -kielellä
   @RouteAccess-annotaatiolla rooli-, käyttöoikeus- ja mukautettuja tarkistuksia

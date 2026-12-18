@@ -1,5 +1,6 @@
 ---
 title: Erweiterungen
+title_meta: 'Bundler extensions in webforJ: bun.config.ts setup'
 hide_giscus_comments: true
 description: >-
   Erfahren Sie, wie eine Bundler-Erweiterung einen Compiler einbindet, drei

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Testen met Playwright
+title_meta: Playwright Java tests with JUnit for web apps
 description: >-
   Bestuur een webforJ-app vanuit JUnit met de Playwright Java-bindings: vul
   velden in, klik op knoppen en controleer de weergegeven uitvoer in de browser.

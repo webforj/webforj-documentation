@@ -1,5 +1,6 @@
 ---
 title: 仓库
+title_meta: 'Java repository: bind data collections to the UI'
 sidebar_position: 1
 description: 将数据集合与 UI 组件连接起来，使用 CollectionRepository 提交更改以自动同步，并应用基础筛选条件。
 _i18n_title_hash: 33fcf2b3ec4686d9cd06051c726d0ba2

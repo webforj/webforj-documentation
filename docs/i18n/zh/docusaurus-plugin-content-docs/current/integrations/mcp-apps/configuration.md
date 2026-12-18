@@ -1,5 +1,6 @@
 ---
 title: 配置 MCP 应用
+title_meta: Configure an MCP App in webforJ
 sidebar_position: 30
 description: >-
   在 application.properties 或 webforj.conf 中配置 MCP

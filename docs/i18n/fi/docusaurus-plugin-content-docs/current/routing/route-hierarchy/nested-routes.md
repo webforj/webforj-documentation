@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Sisäkkäiset reitit
+title_meta: 'Nested routes in Java: share layouts across views'
 description: >-
   Luo ylä- ja alireittien hierarkioita @Route-reitin outlet-parametrilla, jotta
   voit jakaa asetteluja ja käyttää käyttöliittymää uudelleen eri näkymissä.

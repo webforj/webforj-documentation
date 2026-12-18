@@ -1,5 +1,6 @@
 ---
 title: Thème
+title_meta: Edit the app theme with craftforJ
 sidebar_position: 6
 description: >-
   Ajustez les jetons de design DWC d’une application webforJ en cours

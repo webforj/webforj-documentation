@@ -1,5 +1,6 @@
 ---
 title: Diálogo de entrada
+title_meta: 'Java input dialog for text, numbers and dates'
 sidebar_position: 25
 description: >-
   Solicita a los usuarios texto, números, fechas, colores u otros valores

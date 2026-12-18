@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: Bearbeiten und Aktualisieren
+title_meta: Edit Java table rows and refresh the data
 slug: refreshing
 description: >-
   Bearbeiten Sie Tabellenzeilen, indem Sie das gebundene Repository ändern, und

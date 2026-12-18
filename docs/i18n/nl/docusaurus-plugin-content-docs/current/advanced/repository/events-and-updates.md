@@ -1,5 +1,6 @@
 ---
 title: Events en updates
+title_meta: 'Java repository events: refresh the UI on commit'
 sidebar_position: 5
 description: >-
   Reageer op commits in de repository met listeners voor RepositoryCommitEvent,

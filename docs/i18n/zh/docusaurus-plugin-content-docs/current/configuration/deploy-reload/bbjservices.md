@@ -1,5 +1,6 @@
 ---
 title: BBjServices
+title_meta: Live reload and hotswap with BBjServices
 sidebar_position: 45
 sidebar_class_name: new-content
 description: 为通过 BBjShip 在本机 BBjServices 中运行的 webforJ 应用配置实时重载和热替换。

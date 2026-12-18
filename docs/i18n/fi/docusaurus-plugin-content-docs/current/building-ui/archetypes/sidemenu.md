@@ -1,5 +1,6 @@
 ---
 title: SideMenu
+title_meta: SideMenu archetype for a new webforJ app
 description: >-
   Luo SideMenu-arkkityypistä webforJ-monisivusovelluksen runko, jossa on
   sivupalkkinavigointi ja reititetty sisältöalue.

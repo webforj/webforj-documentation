@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Komponenttien ymmärtäminen
+title_meta: Component fundamentals in webforJ
 description: >-
   Tutustu webforJ-komponenttihierarkiaan, koostamiseen periytymisen sijaan,
   elinkaaren vaiheisiin ja vastuualuekohtaisiin rajapintoihin ennen

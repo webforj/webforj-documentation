@@ -1,5 +1,6 @@
 ---
 title: Paikallinen BLS-lisenssi
+title_meta: Local BLS license setup for webforJ
 sidebar_position: 25
 description: >-
   Määritä webforJ-projekti hakemaan lisenssi paikalliselta BASIS License Service

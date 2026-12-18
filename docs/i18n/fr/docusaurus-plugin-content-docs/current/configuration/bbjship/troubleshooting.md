@@ -1,5 +1,6 @@
 ---
 title: Dépannage de BBjShip
+title_meta: BBjShip troubleshooting guide
 sidebar_label: Dépannage
 sidebar_position: 8
 description: >-

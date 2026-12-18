@@ -1,5 +1,6 @@
 ---
 title: 使用输入打开视图
+title_meta: Open an MCP App view with input
 sidebar_position: 15
 description: 在路由式 MCP App 中接收结构化启动输入，让 AI 选择视图的初始状态，并选择客户端用于展示该视图的显示模式。
 _i18n_title_hash: 641ce292c434e6351081c2192b2fb20c

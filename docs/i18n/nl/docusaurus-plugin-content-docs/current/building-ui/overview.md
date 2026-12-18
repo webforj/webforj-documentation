@@ -1,5 +1,6 @@
 ---
 title: Gebruikersinterface Bouwen
+title_meta: Build a web UI in Java with components and events
 description: >-
   Bouw gebruikersinterfaces met webforJ in Java door componenten, lay-outs,
   gebeurtenissen en composites te combineren, of webcomponenten met elementen te

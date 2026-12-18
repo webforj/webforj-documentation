@@ -1,5 +1,6 @@
 ---
 title: MCP-asiakkaan käyttö
+title_meta: Work with the MCP client from Java
 sidebar_position: 25
 description: >-
   Kytke renderöity webforJ MCP-sovellus asiakkaaseen: lähetä viestejä

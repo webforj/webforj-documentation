@@ -1,5 +1,6 @@
 ---
 title: Alert
+title_meta: Java alert messages with themes and close events
 sidebar_position: 5
 description: 使用 Alert 组件显示上下文反馈消息，涵盖主题、尺寸、可关闭状态与关闭事件，以及丰富内容。
 _i18n_title_hash: b92071d61c88498171928745ca53078b

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Arquitectura de componentes
+title_meta: Component architecture of webforJ
 description: >-
   Descubre cómo los componentes de webforJ se construyen sobre la clase base
   DwcComponent, por qué sus clases son finales y por qué la composición

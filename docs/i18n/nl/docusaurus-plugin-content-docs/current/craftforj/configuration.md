@@ -1,5 +1,6 @@
 ---
 title: craftforJ-configuratie
+title_meta: Configure the craftforJ development tool
 sidebar_label: Configuratie
 sidebar_position: 8
 description: >-

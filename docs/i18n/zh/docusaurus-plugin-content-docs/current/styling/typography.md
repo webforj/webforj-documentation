@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: 字体排印
+title_meta: Typography tokens for Java web apps
 description: 借助 DWC 排版 CSS 自定义属性，统一调整 webforJ 应用的字体、字号、字重和行高。
 _i18n_title_hash: 603850e072131401265c4fc01027db93
 _i18n_description_hash: d3d0f2dd8584ca8d89a71da697864551

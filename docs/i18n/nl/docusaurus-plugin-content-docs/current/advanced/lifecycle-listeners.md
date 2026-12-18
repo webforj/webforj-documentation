@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Levenscyclus-listeners
+title_meta: Run code at Java web app startup and shutdown
 description: >-
   Koppel aan de opstart- en afsluitfasen van een webforJ-app met
   AppLifecycleListener om services te initialiseren, configuratie aan te passen

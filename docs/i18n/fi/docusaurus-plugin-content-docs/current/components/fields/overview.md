@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Kentät
+title_meta: 'Java form fields: labels, helper text, required'
 hide_giscus_comments: true
 description: >-
   Käytä yhteisiä kenttäominaisuuksia webforJ-syötekomponenteissa, kuten

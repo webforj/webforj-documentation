@@ -1,5 +1,6 @@
 ---
 title: Hintergrundaufgaben
+title_meta: Spring @Async jobs with live UI progress in Java
 sidebar_position: 25
 description: >-
   Führen Sie Spring-@Async-Dienste aus webforJ-Ansichten aus und übertragen Sie

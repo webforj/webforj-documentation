@@ -1,5 +1,6 @@
 ---
 title: Informations sur l'app
+title_meta: App info panel in the craftforJ tool
 sidebar_position: 10
 description: >-
   craftforJ App Info révèle ce qui fait réellement tourner votre application :

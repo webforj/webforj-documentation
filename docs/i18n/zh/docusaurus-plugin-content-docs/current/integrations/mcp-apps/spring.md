@@ -1,5 +1,6 @@
 ---
 title: Spring Boot MCP 应用
+title_meta: Build an MCP App with Spring Boot and Spring AI
 sidebar_position: 5
 description: >-
   在 Spring Boot 应用中，通过 Spring AI MCP 服务器将带路由的 webforJ 视图发布为 MCP App，让 AI

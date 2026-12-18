@@ -1,5 +1,6 @@
 ---
 title: Jetty
+title_meta: Jetty Maven plugin for webforJ apps
 sidebar_position: 40
 description: >-
   Start een webforJ-app op de ingebouwde Jetty-server met de Maven Jetty-plugin,

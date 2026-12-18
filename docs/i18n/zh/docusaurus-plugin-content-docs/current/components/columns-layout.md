@@ -1,5 +1,6 @@
 ---
 title: ColumnsLayout
+title_meta: Responsive multi-column grid layout in Java
 sidebar_position: 25
 description: 使用 ColumnsLayout 组件，通过可配置的断点和对齐方式，将子组件排列为响应式多列网格。
 _i18n_title_hash: ca48f926bd9a89a10984d9aebb802fb1

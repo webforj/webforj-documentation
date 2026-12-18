@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: 使用 Spring Boot 进行测试
+title_meta: Test Spring Boot views without a browser
 sidebar_label: 测试
 description: >-
   使用 @SpringBootTest 和 @WebforjTest，无需浏览器即可测试 webforJ Spring Boot 应用，并在路由上使用注入的

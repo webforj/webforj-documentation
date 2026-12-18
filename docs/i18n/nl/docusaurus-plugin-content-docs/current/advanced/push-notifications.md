@@ -1,6 +1,7 @@
 ---
 sidebar_position: 39
 title: Pushmeldingen
+title_meta: 'Java web push notifications: subscribe and send'
 description: >-
   Gebruik de klasse Push, PushSender en PushMessage om browsers te abonneren en
   meldingen vanaf de server te verzenden, zelfs als de app niet geopend is.

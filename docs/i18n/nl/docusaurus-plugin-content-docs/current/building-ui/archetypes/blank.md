@@ -1,5 +1,6 @@
 ---
 title: Leeg
+title_meta: Blank archetype for a new webforJ app
 description: >-
   Maak een minimaal webforJ-project aan op basis van het lege archetype om je
   appstructuur vanaf nul op te bouwen, zonder vooraf gedefinieerde componenten.

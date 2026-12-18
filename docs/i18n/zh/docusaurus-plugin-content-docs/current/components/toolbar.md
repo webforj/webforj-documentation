@@ -1,5 +1,6 @@
 ---
 title: Toolbar
+title_meta: Java toolbar with slots and a compact mode
 sidebar_position: 145
 description: 使用 Toolbar 组件布局操作控件，并通过紧凑模式将组件放入 Start、Title、Content 和 End 插槽。
 _i18n_title_hash: ef05c8098cdb2b34e39c80515fc037bd

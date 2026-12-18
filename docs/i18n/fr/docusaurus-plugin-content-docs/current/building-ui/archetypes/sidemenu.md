@@ -1,5 +1,6 @@
 ---
 title: SideMenu
+title_meta: SideMenu archetype for a new webforJ app
 description: >-
   Générez une application webforJ multipage à partir de l’archétype SideMenu,
   avec une navigation latérale et une zone de contenu routée.

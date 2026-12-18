@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Selaimen tallennus
+title_meta: 'Cookies, localStorage and sessionStorage in Java'
 description: >-
   Säilytä asiakaspuolen tiedot CookieStorage-, SessionStorage- ja
   LocalStorage-ratkaisuilla, jotta asetukset ja tila pysyvät tallessa pyyntöjen

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 0
 title: 原型
+title_meta: Project archetypes for webforJ apps
 description: 选择 SideMenu、Tabs、Blank 或 HelloWorld 等入门模板，使用预构建的结构和依赖项搭建 webforJ 项目。
 hide_table_of_contents: true
 hide_giscus_comments: true

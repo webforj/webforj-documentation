@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Väitteet
+title_meta: TestBed assertions for Java UI tests
 description: >-
   Tarkista verifyThat-menetelmällä, mitä käyttäjä näkisi komponentissa, ja lue
   virheet, joissa mainitaan komponentti ja molemmat arvot.

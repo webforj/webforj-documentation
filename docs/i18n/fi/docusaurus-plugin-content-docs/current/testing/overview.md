@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Testaus
+title_meta: 'Java web app testing: unit, browserless and E2E'
 description: >-
   Yhdistä JUnit-yksikkötestit Selenium- tai Playwright-pohjaisiin päästä päähän
   -testeihin webforJ-komponenttien, logiikan ja kokonaisten käyttäjäpolkujen

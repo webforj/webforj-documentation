@@ -1,6 +1,7 @@
 ---
 sidebar_position: 38
 title: Sovelluksen merkit
+title_meta: Set an app icon badge from Java
 description: >-
   Aseta ilmoitusmerkit käyttöjärjestelmän sovelluskuvakkeeseen App.setBadge- ja
   selaimen välilehden favicon-kuvakkeeseen Page.setIconBadge-menetelmillä ja

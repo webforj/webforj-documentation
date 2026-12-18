@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Intervalo
+title_meta: Run a Java UI task at a fixed interval
 description: >-
   Programa eventos recurrentes con un intervalo fijo mediante la clase Interval
   para actualizar datos, rotar contenido o detectar la inactividad de forma

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: ChoiceBox
+title_meta: Java dropdown select list with the ChoiceBox
 slug: choicebox
 description: 使用 ChoiceBox 下拉菜单从固定选项中选择单个值，并支持下拉类型样式、最大行数和键盘导航。
 _i18n_title_hash: 35c46e73340f12c2526025d732117e14

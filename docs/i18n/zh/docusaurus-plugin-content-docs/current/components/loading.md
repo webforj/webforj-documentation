@@ -1,5 +1,6 @@
 ---
 title: 加载中
+title_meta: Java loading overlay with spinner and backdrop
 sidebar_position: 65
 description: 使用 Loading 组件覆盖父容器，在异步任务期间阻止交互，并自定义背景遮罩和加载指示器。
 _i18n_title_hash: 16bfbf9c462762cf1cba4134ec53c504

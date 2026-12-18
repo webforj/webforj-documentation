@@ -1,5 +1,6 @@
 ---
 title: Vahvista
+title_meta: 'Java confirm dialog with yes, no and cancel'
 sidebar_position: 5
 description: >-
   Näytä modaalinen ConfirmDialog, jossa on enintään kolme vaihtoehtoa,

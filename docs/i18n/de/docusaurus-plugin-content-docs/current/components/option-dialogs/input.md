@@ -1,5 +1,6 @@
 ---
 title: Eingabedialog
+title_meta: 'Java input dialog for text, numbers and dates'
 sidebar_position: 25
 description: >-
   Lassen Sie Nutzer mit dem modalen InputDialog Texte, Zahlen, Datumsangaben,

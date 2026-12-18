@@ -1,5 +1,6 @@
 ---
 title: Repositorio
+title_meta: 'Java repository: bind data collections to the UI'
 sidebar_position: 1
 description: >-
   Vincula colecciones de datos con componentes de interfaz mediante

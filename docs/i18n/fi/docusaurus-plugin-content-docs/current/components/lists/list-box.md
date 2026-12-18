@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: ListBox
+title_meta: Java list box with single or multiple selection
 slug: listbox
 description: >-
   Näytä vieritettävä ja aina näkyvissä oleva luettelo ListBox-komponentilla. Se

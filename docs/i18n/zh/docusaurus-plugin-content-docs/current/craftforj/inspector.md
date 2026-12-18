@@ -1,5 +1,6 @@
 ---
 title: 检查组件
+title_meta: Inspect components with craftforJ
 sidebar_position: 3
 sidebar_class_name: new-content
 description: 浏览 webforJ 构建的组件树，从页面中选择组件，并在应用运行时更改其属性。

@@ -1,5 +1,6 @@
 ---
 title: Werken met gegevens
+title_meta: 'Tutorial: work with data in webforJ'
 sidebar_position: 3
 description: >-
   Tutorial stap 2: maak een klantgegevensmodel met Spring-annotaties, beheer de

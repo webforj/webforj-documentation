@@ -1,5 +1,6 @@
 ---
 title: Opslagplaats
+title_meta: 'Java repository: bind data collections to the UI'
 sidebar_position: 1
 description: >-
   Koppel gegevenscollecties aan UI-componenten met CollectionRepository, commit

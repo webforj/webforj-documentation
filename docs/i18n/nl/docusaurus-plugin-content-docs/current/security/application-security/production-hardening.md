@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Productie-hardening
+title_meta: Harden a Java web app for production
 description: >-
   Praktische stappen om een webforJ-app veilig in productie te draaien: van
   transportversleuteling en bijgewerkte afhankelijkheden tot servercontroles en

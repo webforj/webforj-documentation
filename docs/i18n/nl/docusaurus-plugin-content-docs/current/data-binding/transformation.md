@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Transformatie
+title_meta: Convert field values in Java data binding
 sidebar_class_name: new-content
 description: >-
   Converteer tussen UI- en modeldatatypen in webforJ-bindings door de

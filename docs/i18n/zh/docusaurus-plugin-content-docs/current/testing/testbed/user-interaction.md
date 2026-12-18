@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: 用户交互
+title_meta: Simulate user interaction in TestBed
 description: 像用户一样通过手势操作 TestBed 测试中的组件，并获取用户触发的相同事件。
 _i18n_title_hash: b379ae9cadefbfa19b3cb284b2a4f17f
 _i18n_description_hash: 245b62a7ddafa9e115c0f775c7d15ccd

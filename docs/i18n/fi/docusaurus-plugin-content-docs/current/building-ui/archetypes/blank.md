@@ -1,5 +1,6 @@
 ---
 title: Tyhjä
+title_meta: Blank archetype for a new webforJ app
 description: >-
   Luo minimaalinen webforJ-projekti tyhjän arkkityypin pohjalta ja rakenna
   sovelluksesi alusta ilman ennalta määritettyjä komponentteja.

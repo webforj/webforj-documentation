@@ -1,5 +1,6 @@
 ---
 title: 路由
+title_meta: Browse app routes with craftforJ
 sidebar_position: 5
 description: 查看正在运行的 webforJ 应用中所有已注册的路由，从 craftforJ 导航至这些路由，并修改其声明的访问规则。
 _i18n_title_hash: b41067229f91bece9cdfc66681cdd7a3

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 8
 title: Oppervlakken
+title_meta: Surface tokens for Java web app styling
 description: >-
   Breng een UI-hiërarchie aan met drie modusafhankelijke DWC-oppervlaktokens
   voor pagina-achtergronden, kaarten en popovers of dialogen.

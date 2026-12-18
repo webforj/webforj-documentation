@@ -1,6 +1,7 @@
 ---
 sidebar_position: 52
 title: Componentes HTML
+title_meta: 'Create HTML elements in Java: Div, Anchor, Img'
 description: >-
   Crea páginas con wrappers tipados de Java para elementos HTML estándar como
   Div, Anchor, Paragraph, Img, encabezados y contenedores semánticos.

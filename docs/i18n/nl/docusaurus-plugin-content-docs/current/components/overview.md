@@ -1,5 +1,6 @@
 ---
 title: UI-componenten
+title_meta: Java UI component library for web apps
 sidebar_position: 85
 hide_table_of_contents: true
 hide_giscus_comments: true

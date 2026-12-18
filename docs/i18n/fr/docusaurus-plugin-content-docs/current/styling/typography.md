@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Typographie
+title_meta: Typography tokens for Java web apps
 description: >-
   Ajustez la famille, la taille et le poids des polices, ainsi que la hauteur de
   ligne dans vos applications webforJ grâce aux propriétés CSS personnalisées de

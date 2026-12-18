@@ -1,5 +1,6 @@
 ---
 title: Inloggen
+title_meta: Java login form with custom fields and validation
 sidebar_position: 70
 description: >-
   Toon een authenticatiedialoog met de Login-component, inclusief afhandeling

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Benutzerinteraktion
+title_meta: Simulate user interaction in TestBed
 description: >-
   Interagieren Sie mit den Komponenten eines TestBed-Tests wie ein Nutzer und
   erhalten Sie dieselben Ereignisse, die ein Nutzer auslöst.

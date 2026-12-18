@@ -1,5 +1,6 @@
 ---
 title: Drawer
+title_meta: 'Java drawer: slide-in panels from any screen edge'
 sidebar_position: 35
 description: >-
   Tuo paneelit näkyviin näytön mistä tahansa reunasta Drawer-komponentilla. Se

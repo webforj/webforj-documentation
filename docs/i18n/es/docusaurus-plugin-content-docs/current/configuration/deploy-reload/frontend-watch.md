@@ -1,5 +1,6 @@
 ---
 title: Supervisión del frontend
+title_meta: 'Frontend watch: live rebuild of frontend sources'
 sidebar_position: 20
 description: >-
   Reconstruye src/main/frontend mientras se ejecuta una aplicación webforJ;

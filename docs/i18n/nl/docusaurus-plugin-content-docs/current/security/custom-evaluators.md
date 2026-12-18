@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Aangepaste evaluators
+title_meta: Ownership checks for routes in a Java web app
 description: >-
   Schrijf aangepaste RouteSecurityEvaluators voor contextafhankelijke controles,
   zoals eigendomsverificatie naast rolgebaseerde machtigingen.

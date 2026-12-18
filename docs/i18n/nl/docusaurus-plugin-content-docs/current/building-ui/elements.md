@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Elementen
+title_meta: Use HTML tags and custom elements in Java
 description: >-
   Integreer onbewerkte HTML-tags en aangepaste webcomponenten in webforJ met de
   klasse Element om kinderen toe te voegen, inhoud in te stellen en

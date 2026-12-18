@@ -1,5 +1,6 @@
 ---
 title: 对象与字符串表
+title_meta: Store objects app-wide or per session in Java
 sidebar_position: 45
 description: >-
   使用 ObjectTable、SessionObjectTable 和 StringTable，在整个应用范围或每个 HTTP 会话中存储共享的 Java

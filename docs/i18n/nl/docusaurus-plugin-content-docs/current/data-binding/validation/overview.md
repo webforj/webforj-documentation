@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Validatie
+title_meta: 'Java form validation: rules, triggers and errors'
 hide_giscus_comments: true
 hide_table_of_contents: true
 description: >-

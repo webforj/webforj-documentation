@@ -1,5 +1,6 @@
 ---
 title: Suorittaminen BBjServicesin avulla
+title_meta: Deprecated webforJ install plugin for BBjServices
 hide_table_of_contents: true
 description: >-
   Vanhentunut webforJ-asennuslaajennus sovellusten suorittamiseen

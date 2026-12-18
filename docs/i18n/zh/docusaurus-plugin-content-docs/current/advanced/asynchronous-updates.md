@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 55
 title: 异步更新
+title_meta: Update a Java web UI from a background thread
 description: 在 UI 线程之外运行后台任务，并使用 Environment.runLater 和 PendingResult 安全地将更新推送回 webforJ 组件。
 _i18n_title_hash: 589533c21ad25ddb1775c794c511ee80
 _i18n_description_hash: 8c7c3d8f064c7a419a71b23d335ec740

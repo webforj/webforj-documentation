@@ -1,5 +1,6 @@
 ---
 title: Benutzeroberfläche erstellen
+title_meta: Build a web UI in Java with components and events
 description: >-
   Erstellen Sie Benutzeroberflächen mit webforJ in Java, indem Sie Komponenten,
   Layouts, Ereignisse und Composites kombinieren oder Web Components mit

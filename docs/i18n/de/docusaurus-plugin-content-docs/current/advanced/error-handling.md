@@ -1,5 +1,6 @@
 ---
 title: Fehlerbehandlung
+title_meta: Java web app error handling with custom handlers
 sidebar_position: 5
 description: >-
   Registrieren Sie benutzerdefinierte ErrorHandler-Implementierungen mithilfe

@@ -1,5 +1,6 @@
 ---
 title: 文件选择器
+title_meta: Java file chooser dialog for files on the server
 sidebar_position: 10
 description: 打开阻塞式 FileChooserDialog，让用户从服务器选择文件或目录，并设置选择模式和初始路径。
 _i18n_title_hash: a673521f69c30df2ae8266bd6ccfecec

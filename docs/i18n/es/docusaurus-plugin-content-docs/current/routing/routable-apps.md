@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Apps enrutables
+title_meta: Enable routing in a Java app with @Routify
 description: >-
   Activa el enrutamiento de webforJ con la anotación @Routify para explorar
   paquetes, gestionar marcos y controlar el historial del navegador.

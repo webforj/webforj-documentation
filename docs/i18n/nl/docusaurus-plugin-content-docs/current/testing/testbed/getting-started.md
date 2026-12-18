@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Aan de slag
+title_meta: Write a Java UI test with JUnit and no browser
 description: >-
   Voeg webforJ TestBed toe als afhankelijkheid; schrijf een browserloze
   JUnit-test die via ComponentLocator en UserInteraction een view toevoegt en

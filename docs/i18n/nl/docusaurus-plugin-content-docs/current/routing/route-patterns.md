@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Routepatronen
+title_meta: 'Java route parameters, wildcards and regex'
 description: >-
   Definieer dynamische URL-segmenten, optionele parameters, wildcards en
   regexvoorwaarden om webforJ-routes nauwkeurig te matchen.

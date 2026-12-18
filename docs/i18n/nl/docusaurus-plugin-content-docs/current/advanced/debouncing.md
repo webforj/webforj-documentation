@@ -1,6 +1,7 @@
 ---
 sidebar_position: 21
 title: Debouncen
+title_meta: Java debounce for search as you type and autosave
 slug: debouncing
 description: >-
   Voer acties pas uit wanneer de activiteit tot rust komt met de klasse

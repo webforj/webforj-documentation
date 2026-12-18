@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Elemente
+title_meta: Use HTML tags and custom elements in Java
 description: >-
   Mit der Element-Klasse fügen Sie in webforJ HTML-Tags und benutzerdefinierte
   Webkomponenten hinzu, setzen Inhalte und rufen JavaScript-Funktionen auf.

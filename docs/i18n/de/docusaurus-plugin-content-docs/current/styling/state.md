@@ -1,6 +1,7 @@
 ---
 sidebar_position: 9
 title: Zustand
+title_meta: State tokens for Java web app styling
 description: >-
   Gestalten Sie Zustände interaktiver Komponenten mit DWC-Tokens für
   deaktivierte Deckkraft, Fokusrahmenfarbe und Skalierungseffekte beim Drücken.

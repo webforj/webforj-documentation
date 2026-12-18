@@ -1,5 +1,6 @@
 ---
 title: Configuración de Propiedades
+title_meta: 'webforj.conf properties: entry point, debug, locales'
 sidebar_position: 1
 description: >-
   Configura los puntos de entrada de webforJ, el modo de depuración, las

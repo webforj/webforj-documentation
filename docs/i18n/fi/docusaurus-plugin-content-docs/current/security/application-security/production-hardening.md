@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Tuotannon kovennus
+title_meta: Harden a Java web app for production
 description: >-
   Ohjeita webforJ-sovelluksen turvalliseen tuotantokäyttöön: siirtoyhteyden
   salaus, riippuvuuksien päivitys, palvelinpuolen tarkistukset ja tietojen

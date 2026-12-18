@@ -1,5 +1,6 @@
 ---
 title: Hotswap
+title_meta: 'Java hotswap: apply class changes, no restart'
 sidebar_position: 10
 sidebar_class_name: new-content
 description: >-

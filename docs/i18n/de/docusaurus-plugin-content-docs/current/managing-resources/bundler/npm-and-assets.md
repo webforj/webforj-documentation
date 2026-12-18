@@ -1,5 +1,6 @@
 ---
 title: Pakete und Assets
+title_meta: Use npm packages and CSS assets in a Java web app
 sidebar_position: 30
 description: >-
   npm-Pakete deklarieren, Module daraus laden, Build-Abhängigkeiten

@@ -1,5 +1,6 @@
 ---
 title: Auffrischung
+title_meta: Pull to refresh in a Java web app
 sidebar_position: 101
 description: >-
   Pull-to-Refresh für scrollbare Bereiche mit der Refresher-Komponente

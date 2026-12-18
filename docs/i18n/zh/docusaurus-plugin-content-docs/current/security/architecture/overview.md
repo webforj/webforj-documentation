@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 安全架构
+title_meta: Security architecture of webforJ
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: 探索构建自定义安全实现所需的基础接口与模式，突破 Spring Security 的限制。

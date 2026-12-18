@@ -1,5 +1,6 @@
 ---
 title: Si vienes de Swing
+title_meta: 'Swing to web: JFrame, layouts and events mapped'
 sidebar_position: 5
 description: >-
   Relaciona conceptos de Swing como JFrame, administradores de diseño,

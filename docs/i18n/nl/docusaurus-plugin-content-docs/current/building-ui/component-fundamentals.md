@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Componenten begrijpen
+title_meta: Component fundamentals in webforJ
 description: >-
   Begrijp de componenthiërarchie van webforJ, compositie boven overerving,
   levenscyclusfasen en interfaces voor aspecten voordat u aangepaste componenten

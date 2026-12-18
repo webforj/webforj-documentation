@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: 绑定
+title_meta: Bind a Java bean to UI fields with BindingContext
 description: 通过 BindingContext 将 Java Bean 属性绑定到 webforJ UI 组件，实现模型与视图之间的读写同步。
 _i18n_title_hash: 7f6d3619d9855ce68f747dbc829eb7c1
 _i18n_description_hash: 4f8f35d7dc178f4e8971bdd0f46f32e5

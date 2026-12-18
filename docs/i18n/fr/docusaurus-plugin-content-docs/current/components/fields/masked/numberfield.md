@@ -1,5 +1,6 @@
 ---
 title: MaskedNumberField
+title_meta: Java number input mask with grouping and decimals
 sidebar_position: 10
 description: >-
   Formatez les saisies numériques avec MaskedNumberField grâce à des caractères

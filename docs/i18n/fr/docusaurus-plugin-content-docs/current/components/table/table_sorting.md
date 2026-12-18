@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: Tri
+title_meta: Java table sorting by one or multiple columns
 slug: sorting
 description: >-
   Activez le tri par colonne dans Table, configurez le tri sur plusieurs

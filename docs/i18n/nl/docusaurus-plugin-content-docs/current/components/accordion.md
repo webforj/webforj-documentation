@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Accordion
+title_meta: 'Accordion in Java: expand, collapse and nest panels'
 description: >-
   Groepeer inklapbare panelen met de Accordion- en AccordionPanel-componenten om
   de zichtbaarheid te schakelen en uit- of inklapgedrag af te stemmen.

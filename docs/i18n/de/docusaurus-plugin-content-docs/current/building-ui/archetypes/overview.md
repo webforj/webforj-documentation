@@ -1,6 +1,7 @@
 ---
 sidebar_position: 0
 title: Archetypen
+title_meta: Project archetypes for webforJ apps
 description: >-
   Wählen Sie ein Starter-Archetype wie SideMenu, Tabs, Blank oder HelloWorld, um
   ein webforJ-Projekt mit vorgefertigter Struktur und Abhängigkeiten anzulegen.

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 40
 title: TimeField
+title_meta: Java time picker with min and max time
 slug: timefield
 description: >-
   Eine Komponente, die über ein Eingabefeld eine browserbasierte

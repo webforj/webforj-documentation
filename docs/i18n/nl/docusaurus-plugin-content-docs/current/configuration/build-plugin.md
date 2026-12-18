@@ -1,5 +1,6 @@
 ---
 title: webforJ-buildplug-in
+title_meta: 'webforJ Maven and Gradle plugin: goals and options'
 sidebar_position: 5
 sidebar_class_name: updated-content
 description: >-

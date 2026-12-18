@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: ChoiceBox
+title_meta: Java dropdown select list with the ChoiceBox
 slug: choicebox
 description: >-
   Kies één waarde uit een vaste set met de dropdown van ChoiceBox, inclusief

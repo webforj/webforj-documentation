@@ -1,4 +1,5 @@
 ---
+title_meta: Local BBjServices installation for webforJ
 sidebar_position: 4
 description: 在本地安装 BBj，并使用插件管理器配置 webforJ 插件，以便应用连接本地 BBjServices 实例运行。
 _i18n_description_hash: e66215e66c69da295722149782c9611b

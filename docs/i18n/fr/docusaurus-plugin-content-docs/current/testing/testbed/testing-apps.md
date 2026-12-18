@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Tester des applications
+title_meta: Test whole apps with TestBed
 description: >-
   Lancez un test TestBed avec les routes ou l’application entière, naviguez,
   testez les routes sécurisées, répondez aux boîtes de dialogue, contrôlez les

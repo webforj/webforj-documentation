@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Modèles de route
+title_meta: 'Java route parameters, wildcards and regex'
 description: >-
   Définissez des segments d’URL dynamiques, des paramètres facultatifs, des
   jokers et des contraintes regex pour faire correspondre précisément les routes

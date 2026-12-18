@@ -1,6 +1,7 @@
 ---
 sidebar_position: 38
 title: App-badges
+title_meta: Set an app icon badge from Java
 description: >-
   Voeg meldingsbadges toe aan het app-pictogram van het besturingssysteem met
   App.setBadge en aan het favicon van het browsertabblad met Page.setIconBadge;

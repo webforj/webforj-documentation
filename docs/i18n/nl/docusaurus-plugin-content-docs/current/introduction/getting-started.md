@@ -1,5 +1,6 @@
 ---
 title: Een project maken
+title_meta: Create a Java web app project with Maven
 description: >-
   Maak een nieuw webforJ-project op basis van een archetype met de
   startforJ-webwizard of een Maven-generator via de opdrachtregel.

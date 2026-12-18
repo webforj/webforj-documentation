@@ -1,5 +1,6 @@
 ---
 title: 错误处理
+title_meta: Java web app error handling with custom handlers
 sidebar_position: 5
 description: 通过 Java 服务提供者接口注册自定义 ErrorHandler 实现，以响应 webforJ 应用中的特定异常。
 _i18n_title_hash: ef43236673ca0bb606b14091061ac271

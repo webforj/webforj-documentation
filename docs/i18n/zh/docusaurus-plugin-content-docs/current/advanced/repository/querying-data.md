@@ -1,5 +1,6 @@
 ---
 title: 查询数据
+title_meta: 'Filter, sort and paginate a Java repository'
 sidebar_position: 3
 description: 使用 QueryableRepository 和 RepositoryCriteria 为内存集合或外部数据源构建类型安全的筛选、排序和分页。
 _i18n_title_hash: 7c9ca50a0502b5634e20a005ccaa3f46

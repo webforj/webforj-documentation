@@ -1,6 +1,7 @@
 ---
 sidebar_position: 21
 title: Viiveellinen käsittely
+title_meta: Java debounce for search as you type and autosave
 slug: debouncing
 description: >-
   Viivytä toimintoja toiminnan rauhoittumiseen asti Debouncer-luokalla: käytä

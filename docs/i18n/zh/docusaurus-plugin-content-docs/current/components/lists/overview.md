@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: 列表
+title_meta: 'Java select lists: ChoiceBox, ComboBox, ListBox'
 hide_giscus_comments: true
 description: 管理 ChoiceBox、ComboBox 和 ListBox 的通用列表功能，包括 ListItem 对象、添加、移除和选择 API。
 _i18n_title_hash: 691d1860ec58dd973e803e209697d065

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 21
 title: Dynaaminen tyylittely
+title_meta: Style Java table rows and cells from data
 slug: styling
 description: >-
   Määritä Table-riveille ja -soluille dataohjattua CSS:ää setRowPartProvider- ja

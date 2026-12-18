@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: 生命周期观察者
+title_meta: Run Java code when a route is entered or left
 description: 通过实现 WillEnter、DidEnter、WillLeave、DidLeave 和 Activate 观察者接口，接入路由生命周期的各个阶段。
 _i18n_title_hash: 9f0a5c4e88206bb2e0f2b5879c53689c
 _i18n_description_hash: 3d7af4df66125852029789abf4e3281e

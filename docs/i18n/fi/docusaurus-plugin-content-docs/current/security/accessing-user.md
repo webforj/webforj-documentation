@@ -1,5 +1,6 @@
 ---
 title: Käyttäjän käsittely
+title_meta: Get the current Spring Security user in a Java UI
 sidebar_position: 4
 description: >-
   Lue nykyinen käyttäjä, roolit ja käyttöoikeudet Spring Securityn

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Liipaisimet
+title_meta: Validate Java form fields on change or on blur
 description: >-
   Hallitse, milloin webforJ validoi sidokset kytkemällä automaattisen
   validoinnin päälle tai pois, käyttämällä ValueChangeMode-asetusta ja

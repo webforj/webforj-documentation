@@ -1,5 +1,6 @@
 ---
 title: Plugin Installeren
+title_meta: webforJ install plugin options for BBjServices
 sidebar_position: 3
 displayed_sidebar: documentationSidebar
 description: >-

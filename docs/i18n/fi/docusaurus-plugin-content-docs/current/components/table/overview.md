@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Table
+title_meta: Java data table bound to entities and repositories
 hide_giscus_comments: true
 description: >-
   Näytä taulukkomuotoiset tiedot Table-komponentilla sitomalla entiteettiluokat

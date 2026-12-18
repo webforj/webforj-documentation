@@ -1,5 +1,6 @@
 ---
 title: Sécurité de craftforJ
+title_meta: craftforJ security settings
 sidebar_label: Sécurité
 sidebar_position: 9
 description: >-

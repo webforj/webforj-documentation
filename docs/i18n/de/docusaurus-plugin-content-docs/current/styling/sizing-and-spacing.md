@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Größen und Abstände
+title_meta: Sizing and spacing tokens in webforJ
 description: >-
   Nutzen Sie DWC-CSS-Variablen auf rem-Basis für Größen und Abstände, um
   layoutsübergreifend einheitliche Skalierungen zu erzielen.

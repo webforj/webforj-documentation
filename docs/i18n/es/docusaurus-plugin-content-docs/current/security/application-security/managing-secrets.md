@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Gestión de secretos
+title_meta: Keep passwords and API keys out of Java code
 description: >-
   Mantén las contraseñas de bases de datos, las claves de API y otros secretos
   fuera del árbol de código fuente y los archivos de configuración de webforJ;

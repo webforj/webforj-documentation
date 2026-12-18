@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Elinkaaritarkkailijat
+title_meta: Run Java code when a route is entered or left
 description: >-
   Osallistu reitin elinkaaren vaiheisiin toteuttamalla WillEnter-, DidEnter-,
   WillLeave-, DidLeave- ja Activate-tarkkailijarajapinnat.

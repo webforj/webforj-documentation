@@ -1,5 +1,6 @@
 ---
 title: Upload
+title_meta: Java file upload with drag and drop and filters
 sidebar_position: 160
 description: 使用 Upload 组件从本地设备选择并上传一个或多个文件，支持拖放、筛选，以及按单个文件或批次跟踪事件。
 _i18n_title_hash: 91412465ea9169dfd901dd5e7c96dd99

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 39
 title: Notifications push
+title_meta: 'Java web push notifications: subscribe and send'
 description: >-
   Utilisez la classe Push, PushSender et PushMessage pour abonner les
   navigateurs et envoyer des notifications depuis le serveur, même lorsque

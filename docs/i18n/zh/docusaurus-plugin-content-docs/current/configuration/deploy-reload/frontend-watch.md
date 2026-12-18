@@ -1,5 +1,6 @@
 ---
 title: 前端监听
+title_meta: 'Frontend watch: live rebuild of frontend sources'
 sidebar_position: 20
 description: 在 webforJ 应用运行期间重新构建 src/main/frontend 下的源文件：样式表和图像输出会就地应用，脚本输出则会重新加载视图。
 _i18n_title_hash: 87d66a6e5b9e657405313f309833cd07

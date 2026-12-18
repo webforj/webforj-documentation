@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Spalten
+title_meta: 'Java table columns: size, pin, move and hide'
 slug: columns
 description: >-
   Definieren Sie Tabellenspalten mit Beschriftungen, Wertlieferanten,

@@ -1,5 +1,6 @@
 ---
 title: Tailwind
+title_meta: Use Tailwind CSS in a Java web app
 sidebar_position: 60
 description: >-
   Activez l’extension webforj-tailwind, appliquez des classes utilitaires depuis

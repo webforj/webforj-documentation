@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Schaduwonderdelen
+title_meta: 'CSS ::part() selector: style shadow DOM elements'
 description: >-
   Benader de shadow DOM van webforJ-componenten met de CSS-selector ::part() om
   interne elementen te stylen en encapsulatie te behouden.

@@ -1,5 +1,6 @@
 ---
 title: Agentin taidot
+title_meta: Agent Skills for webforJ AI coding
 sidebar_position: 10
 description: >-
   Asenna Agent Skills ohjaamaan tekoälyavustajia webforJ-työnkuluissa:

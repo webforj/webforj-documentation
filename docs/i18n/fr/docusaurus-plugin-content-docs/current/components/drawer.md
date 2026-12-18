@@ -1,5 +1,6 @@
 ---
 title: Drawer
+title_meta: 'Java drawer: slide-in panels from any screen edge'
 sidebar_position: 35
 description: >-
   Faites apparaître des panneaux depuis n’importe quel bord de l’écran avec le

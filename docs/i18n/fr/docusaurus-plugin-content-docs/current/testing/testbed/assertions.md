@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Assertions
+title_meta: TestBed assertions for Java UI tests
 description: >-
   Vérifiez ce qu’un utilisateur verrait sur un composant avec verifyThat, et
   consultez les échecs qui nomment le composant et les deux valeurs.

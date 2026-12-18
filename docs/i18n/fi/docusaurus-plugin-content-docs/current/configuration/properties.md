@@ -1,5 +1,6 @@
 ---
 title: Ominaisuuksien määrittäminen
+title_meta: 'webforj.conf properties: entry point, debug, locales'
 sidebar_position: 1
 description: >-
   Määritä webforJ-sovelluksen käynnistyspisteet, virheenkorjaustila,

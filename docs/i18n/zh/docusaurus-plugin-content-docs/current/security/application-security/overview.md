@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 应用安全
+title_meta: 'Java web application security: what to protect'
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: webforJ 的服务器驱动模型如何保护你的应用、你仍需负责应对的威胁，以及如何确保部署安全。

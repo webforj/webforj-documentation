@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Upgrade-handleidingen
+title_meta: webforJ version upgrade guides
 description: >-
   Begrijp het releaseritme van webforJ voor major-, minor- en patchversies en
   vind richtlijnen voor het upgraden van apps tussen releases.

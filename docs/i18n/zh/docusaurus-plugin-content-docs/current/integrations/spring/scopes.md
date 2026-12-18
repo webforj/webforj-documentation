@@ -1,5 +1,6 @@
 ---
 title: 作用域
+title_meta: 'Spring session, tab and route scopes for web UIs'
 sidebar_position: 16
 description: >-
   使用 WebforjSessionScope、EnvironmentScope 和 RouteScope 控制 Bean

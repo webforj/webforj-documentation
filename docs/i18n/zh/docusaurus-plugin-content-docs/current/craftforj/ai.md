@@ -1,5 +1,6 @@
 ---
 title: AI 助手
+title_meta: 'craftforJ AI assistant: steps, approvals and models'
 sidebar_position: 7
 description: 可在运行中的 webforJ 应用内工作的编程代理，能在编译检查机制下自由编写 Java，并在获得你批准后应用更改。
 _i18n_title_hash: 3542743c69e8fceb06c77e5e17299c89

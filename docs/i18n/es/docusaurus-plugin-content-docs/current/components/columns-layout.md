@@ -1,5 +1,6 @@
 ---
 title: ColumnsLayout
+title_meta: Responsive multi-column grid layout in Java
 sidebar_position: 25
 description: >-
   Organiza los componentes secundarios en una cuadrícula adaptable de varias

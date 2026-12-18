@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Snapshot-Tests
+title_meta: Snapshot testing for Java UIs with JUnit
 sidebar_label: Momentaufnahmen
 description: >-
   Vergleichen Sie alle Inhalte einer Ansicht mit einer gespeicherten

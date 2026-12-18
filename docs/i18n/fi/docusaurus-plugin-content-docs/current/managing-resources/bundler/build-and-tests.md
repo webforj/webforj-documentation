@@ -1,5 +1,6 @@
 ---
 title: Käännös ja testit
+title_meta: 'Build, watch and test frontend code in webforJ'
 sidebar_position: 40
 description: >-
   Mitä bundleri tekee koonnissa, kehityksen watch-tilassa, frontend-testien

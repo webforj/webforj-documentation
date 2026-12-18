@@ -1,5 +1,6 @@
 ---
 title: 输入对话框
+title_meta: 'Java input dialog for text, numbers and dates'
 sidebar_position: 25
 description: 使用模态 InputDialog 和消息类型样式，提示用户输入文本、数字、日期、颜色或其他类型的值。
 _i18n_title_hash: d867ebf3ebffb0f9cf6b9a02eca2d859

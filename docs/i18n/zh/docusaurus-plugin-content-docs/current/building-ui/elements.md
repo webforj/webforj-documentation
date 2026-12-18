@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: 元素
+title_meta: Use HTML tags and custom elements in Java
 description: 使用 Element 类在 webforJ 中集成原生 HTML 标签和自定义 Web 组件，添加子元素、设置内容并调用 JavaScript 函数。
 slug: element
 _i18n_title_hash: aa56a2e65d8106aef3c61e4f6bf94fdb

@@ -1,5 +1,6 @@
 ---
 title: craftforJ 安全性
+title_meta: craftforJ security settings
 sidebar_label: 安全性
 sidebar_position: 9
 description: craftforJ 在项目中可访问的内容、它如何限制访问，以及如何确认其在生产环境中已禁用。

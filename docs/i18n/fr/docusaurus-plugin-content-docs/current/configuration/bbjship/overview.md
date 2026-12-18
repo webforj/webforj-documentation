@@ -1,5 +1,6 @@
 ---
 title: BBjShip
+title_meta: BBjShip deployment for webforJ apps
 sidebar_position: 1
 hide_table_of_contents: true
 description: >-

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Elinkaarikuuntelijat
+title_meta: Run code at Java web app startup and shutdown
 description: >-
   Käytä AppLifecycleListeneriä webforJ-sovelluksen käynnistys- ja
   sammutusvaiheissa palvelujen alustamiseen, määritysten muokkaamiseen tai

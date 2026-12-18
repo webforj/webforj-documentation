@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Levenscyclus-observers
+title_meta: Run Java code when a route is entered or left
 description: >-
   Haak in op fasen van de routelevenscyclus door de observerinterfaces
   WillEnter, DidEnter, WillLeave, DidLeave en Activate te implementeren.

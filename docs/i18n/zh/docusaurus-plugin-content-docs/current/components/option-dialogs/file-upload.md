@@ -1,5 +1,6 @@
 ---
 title: 文件上传
+title_meta: Java upload dialog with type and size limits
 sidebar_position: 20
 description: 使用 FileUploadDialog 接收客户端上传文件，并返回 UploadedFile，供你在服务器端筛选、移动和处理。
 _i18n_title_hash: 99e8ebaa5ad2fafe4e141574f6b4a73f

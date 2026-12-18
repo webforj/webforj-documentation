@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: TextField
+title_meta: 'Java text field for email, phone, URL and search'
 slug: textfield
 description: >-
   Permettez aux utilisateurs de saisir et modifier une ligne de texte avec le

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Transformación
+title_meta: Convert field values in Java data binding
 sidebar_class_name: new-content
 description: >-
   Convierte entre los tipos de datos de la interfaz y del modelo en los enlaces

@@ -1,5 +1,6 @@
 ---
 title: 使用数据
+title_meta: 'Tutorial: work with data in webforJ'
 sidebar_position: 3
 description: 教程第 2 步：使用 Spring 注解创建客户数据模型、管理数据，并在 webforJ Table 组件中展示。
 _i18n_title_hash: 3ffdb1797f04c23a215070b004733b13

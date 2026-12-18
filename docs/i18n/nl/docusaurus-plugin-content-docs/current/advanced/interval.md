@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Interval
+title_meta: Run a Java UI task at a fixed interval
 description: >-
   Plan terugkerende gebeurtenissen met een vaste vertraging met de klasse
   Interval om gegevens te vernieuwen, inhoud te rouleren of inactiviteit

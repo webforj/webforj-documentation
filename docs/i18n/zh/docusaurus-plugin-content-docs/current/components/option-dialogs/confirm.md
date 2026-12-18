@@ -1,5 +1,6 @@
 ---
 title: 确认
+title_meta: 'Java confirm dialog with yes, no and cancel'
 sidebar_position: 5
 description: 显示一个阻塞式 ConfirmDialog，支持最多三个选项、可配置的按钮组、消息类型和超时行为。
 _i18n_title_hash: 70d9be9b139893aa6c69b5e77e614311

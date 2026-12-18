@@ -1,5 +1,6 @@
 ---
 title: Eigenschaftskonfiguration
+title_meta: 'webforj.conf properties: entry point, debug, locales'
 sidebar_position: 1
 description: >-
   Konfigurieren Sie webforJ-Einstiegspunkte, Debug-Modus, Gebietsschemata,

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 16
 title: MaskDecorator
+title_meta: 'Format strings, numbers and dates with Java masks'
 description: 使用与 webforJ 掩码字段相同的掩码语法，在输入字段之外格式化和解析字符串、数字、日期和时间。
 _i18n_title_hash: a6dbdff539df9fc63cb6c6dd75d65e63
 _i18n_description_hash: d23fc1a918bd7c7cf5b77e574f20b472

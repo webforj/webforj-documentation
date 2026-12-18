@@ -1,5 +1,6 @@
 ---
 title: Déploiement
+title_meta: Package and deploy webforJ apps with BBjShip goals
 sidebar_position: 5
 description: >-
   Empaquetez, déployez et désinstallez des applications webforJ dans BBjServices

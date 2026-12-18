@@ -1,5 +1,6 @@
 ---
 title: Naamruimten
+title_meta: Share state between sessions in a Java web app
 sidebar_position: 40
 description: >-
   Deel threadveilige key-value-state tussen sessies, threadgroepen of de hele

@@ -1,5 +1,6 @@
 ---
 title: Google Charts
+title_meta: 'Java charts: bar, line, pie and geo Google Charts'
 sidebar_position: 50
 description: >-
   使用类型化的 Java 选项映射和数据 API，通过 GoogleChart 组件在 webforJ 中渲染柱状图、折线图、饼图、地理图及其他 Google

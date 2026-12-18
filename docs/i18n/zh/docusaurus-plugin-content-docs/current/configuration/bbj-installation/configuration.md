@@ -1,5 +1,6 @@
 ---
 title: 安装插件
+title_meta: webforJ install plugin options for BBjServices
 sidebar_position: 3
 displayed_sidebar: documentationSidebar
 description: 为 BBjServices 部署配置 webforJ 安装 Maven 插件，包括部署 URL、类名、发布名称和调试标志。

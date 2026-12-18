@@ -1,5 +1,6 @@
 ---
 title: TextArea
+title_meta: Java text area with character limits and wrapping
 sidebar_position: 130
 description: 通过 TextArea 组件处理多行输入，支持段落管理、字符数限制、自动换行和验证。
 _i18n_title_hash: 24f61a4979dc619f0818897243ddb6c6

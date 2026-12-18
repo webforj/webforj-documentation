@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 12
 title: Reittisiirtymät
+title_meta: Animate page transitions in a Java web app
 description: >-
   Animoi reittien vaihtumista @RouteTransition-annotaatiolla häivytyksillä,
   liu’utuksilla ja zoomauksilla View Transitions API:n avulla.

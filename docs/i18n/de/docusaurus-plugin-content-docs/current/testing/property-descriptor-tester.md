@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 4
 title: PropertyDescriptorTester
+title_meta: PropertyDescriptorTester for components
 description: >-
   Prüfen Sie PropertyDescriptor-Felder umschlossener Webkomponenten mit
   PropertyDescriptorTester anhand von Gettern, Settern und Standardwerten.

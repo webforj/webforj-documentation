@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: 元素组合
+title_meta: 'Wrap a web component in Java: ElementComposite'
 description: >-
   使用 ElementComposite 在 Java 中封装自定义 HTML 元素或第三方 Web 组件，并通过 Java API 暴露其属性、HTML
   特性和事件。

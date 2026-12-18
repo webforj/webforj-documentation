@@ -1,5 +1,6 @@
 ---
 title: 前提条件
+title_meta: Prerequisites for webforJ development
 description: webforJ 开发环境需要 Java 21 或更高版本的 JDK、Maven 或 Gradle，以及支持 Java 的编辑器。
 sidebar_position: 1
 _i18n_title_hash: ee68e5b99222bbc29a480fcb0d1d6ee2

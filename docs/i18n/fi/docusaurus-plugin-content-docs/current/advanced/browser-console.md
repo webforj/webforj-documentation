@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: Selaimen konsoli
+title_meta: Log to the browser console from Java
 description: >-
   Kirjaa Java-viestit selaimen konsoliin tasoluokituksilla ja tyylitellyllä
   tulosteella BrowserConsole-apuohjelman avulla.

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Navigatielevenscyclus
+title_meta: 'Java route lifecycle: validate, load data, clean up'
 hide_giscus_comments: true
 description: >-
   Coördineer validatie, gegevens laden en opruimen tijdens routeovergangen met

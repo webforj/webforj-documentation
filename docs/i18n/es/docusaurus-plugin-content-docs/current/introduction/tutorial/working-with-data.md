@@ -1,5 +1,6 @@
 ---
 title: Trabajando con datos
+title_meta: 'Tutorial: work with data in webforJ'
 sidebar_position: 3
 description: >-
   Tutorial paso 2: crea un modelo de datos de clientes con anotaciones de

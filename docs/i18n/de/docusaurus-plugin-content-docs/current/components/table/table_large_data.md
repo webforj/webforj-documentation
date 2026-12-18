@@ -1,6 +1,7 @@
 ---
 sidebar_position: 25
 title: Große Datensätze
+title_meta: Java table virtual scrolling for large data sets
 slug: data
 description: >-
   Große Table-Datensätze effizient verwalten – mit virtuellem Scrollen,

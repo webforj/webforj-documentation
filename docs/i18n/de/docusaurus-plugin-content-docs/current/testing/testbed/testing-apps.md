@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Apps testen
+title_meta: Test whole apps with TestBed
 description: >-
   Starten Sie einen TestBed-Test für Routen oder die gesamte App, navigieren
   Sie, testen Sie geschützte Routen, beantworten Sie Dialoge und Browserabfragen

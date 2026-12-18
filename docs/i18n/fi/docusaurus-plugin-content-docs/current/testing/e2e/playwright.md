@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Testaaminen Playwrightilla
+title_meta: Playwright Java tests with JUnit for web apps
 description: >-
   Ohjaa webforJ-sovellusta JUnitista Playwrightin Java-sidosten avulla: täytä
   kenttiä, napsauta painikkeita ja tarkista selaimessa näkyvä tulos.

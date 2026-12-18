@@ -1,5 +1,6 @@
 ---
 title: Selaimen historia
+title_meta: Control browser history and the URL from Java
 sidebar_position: 30
 description: >-
   Navigoi selainhistoriassa, lisää tai korvaa historiamerkintöjä Javasta ja

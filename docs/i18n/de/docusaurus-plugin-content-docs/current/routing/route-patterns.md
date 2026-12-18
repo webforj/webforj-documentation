@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Routen-Muster
+title_meta: 'Java route parameters, wildcards and regex'
 description: >-
   Definieren Sie dynamische URL-Segmente, optionale Parameter, Platzhalter und
   Regex-Einschränkungen, um webforJ-Routen präzise abzugleichen.

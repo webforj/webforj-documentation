@@ -1,5 +1,6 @@
 ---
 title: MCP-palvelin
+title_meta: webforJ MCP server for AI coding assistants
 sidebar_position: 5
 description: >-
   Yhdistä tekoälyavustajat webforJ MCP -palvelimeen dokumentaation

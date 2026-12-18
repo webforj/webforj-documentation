@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Geneste routes
+title_meta: 'Nested routes in Java: share layouts across views'
 description: >-
   Stel hiërarchieën van ouder-kindroutes samen met de outletparameter van @Route
   om lay-outs te delen en UI in verschillende weergaven te hergebruiken.

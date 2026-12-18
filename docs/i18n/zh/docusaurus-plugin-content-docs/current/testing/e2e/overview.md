@@ -1,5 +1,6 @@
 ---
 title: 端到端（E2E）测试
+title_meta: End-to-end testing for Java web apps
 description: 使用 Selenium 和 Playwright 等浏览器自动化工具，对 webforJ 应用执行端到端测试，模拟真实用户流程。
 hide_table_of_contents: true
 hide_giscus_comments: true

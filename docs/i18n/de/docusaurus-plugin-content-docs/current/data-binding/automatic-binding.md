@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Automatische Bindung
+title_meta: Bind form fields to Java bean properties by name
 description: >-
   Binden Sie UI-Felder mit BindingContext.of und den Annotationen UseProperty,
   BindingExclude und UseValidator automatisch an Bean-Eigenschaften.

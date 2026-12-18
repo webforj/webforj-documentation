@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: 报告器
+title_meta: Show custom validation messages in a Java form
 description: 通过 DefaultBindingReporter 展示验证结果，或使用 useReporter 回调为绑定附加自定义报告器。
 _i18n_title_hash: 33224a43ff84f1a2547d0b6b171715c0
 _i18n_description_hash: 95a0ed8a06d35ed608b37f9fbee9f328

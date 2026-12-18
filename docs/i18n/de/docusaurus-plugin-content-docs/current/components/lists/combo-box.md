@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: ComboBox
+title_meta: Java combo box with custom values and placeholder
 slug: combobox
 description: >-
   Die ComboBox kombiniert Dropdown-Liste und Texteingabe, sodass Nutzer

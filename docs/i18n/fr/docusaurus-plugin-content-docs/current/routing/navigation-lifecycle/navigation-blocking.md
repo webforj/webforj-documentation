@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Blocage de navigation
+title_meta: Warn about unsaved changes before leaving a page
 description: >-
   Interceptez la navigation avec les gestionnaires de veto WillLeaveObserver et
   l’événement beforeunload pour protéger les modifications non enregistrées.

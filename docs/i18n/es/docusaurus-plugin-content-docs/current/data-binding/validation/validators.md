@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Validadores
+title_meta: Custom validators for Java form fields
 description: >-
   Asocia validadores a las vinculaciones con useValidator, implementa clases
   Validator reutilizables y personaliza los mensajes por campo de la interfaz.

@@ -1,5 +1,6 @@
 ---
 title: Événements et mises à jour
+title_meta: 'Java repository events: refresh the UI on commit'
 sidebar_position: 5
 description: >-
   Réagissez aux commits du dépôt avec des écouteurs RepositoryCommitEvent,

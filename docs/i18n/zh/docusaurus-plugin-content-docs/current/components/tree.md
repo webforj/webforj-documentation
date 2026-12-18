@@ -1,5 +1,6 @@
 ---
 title: Tree
+title_meta: Java tree view with icons and lazy loaded nodes
 sidebar_position: 150
 description: 使用 Tree 组件展示层级数据，通过 TreeNode 的父子关系实现展开与折叠，并支持图标和选择。
 _i18n_title_hash: 3b0c14770e6bd663518496da60f524da

@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 40
 title: Näkymäsiirtymät
+title_meta: 'View Transition API in Java: fade, slide and zoom'
 description: >-
   Animoi DOM-muutoksia selaimen View Transition API:n avulla ja lisää
   komponenttitilojen välille häivytys-, liuku-, zoomaus- ja jaettuja

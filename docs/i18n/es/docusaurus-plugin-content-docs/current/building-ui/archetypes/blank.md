@@ -1,5 +1,6 @@
 ---
 title: En blanco
+title_meta: Blank archetype for a new webforJ app
 description: >-
   Crea un proyecto mínimo de webforJ a partir del arquetipo en blanco y
   construye la estructura de tu aplicación desde cero, sin componentes

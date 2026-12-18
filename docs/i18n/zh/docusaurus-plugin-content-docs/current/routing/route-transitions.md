@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 12
 title: 路由过渡
+title_meta: Animate page transitions in a Java web app
 description: 使用 @RouteTransition 注解为路由切换添加动画，通过 View Transitions API 实现淡入淡出、滑动和缩放效果。
 _i18n_title_hash: 46bff1a9c2d84b64bff08216ce3d5374
 _i18n_description_hash: 927840bad917d8e80f032c1d11618827

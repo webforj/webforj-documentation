@@ -1,5 +1,6 @@
 ---
 title: 架构
+title_meta: Architecture of the webforJ framework
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: 探索 webforJ 架构，了解客户端与服务器交互、BBj 控件映射以及 DwcComponent 基础。

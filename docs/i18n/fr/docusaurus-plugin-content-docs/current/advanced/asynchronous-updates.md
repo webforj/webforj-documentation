@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 55
 title: Mises à jour asynchrones
+title_meta: Update a Java web UI from a background thread
 description: >-
   Exécutez les tâches en arrière-plan hors du thread de l’interface et
   transmettez les mises à jour en toute sécurité aux composants webforJ avec

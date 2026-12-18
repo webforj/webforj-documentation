@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Arvioijaketju
+title_meta: Security evaluator chain in webforJ
 description: >-
   Arvioi reittien käyttöoikeudet prioriteettijärjestyksessä toimivalla
   arvioijaketjulla vastuuketjumallia hyödyntäen.

@@ -1,5 +1,6 @@
 ---
 title: 'DSL:n käyttö'
+title_meta: Build UIs with the webforJ Kotlin DSL
 sidebar_position: 10
 description: >-
   Rakenna webforJ-komponentteja Kotlin DSL:llä camelCase-rakentajafunktioiden,

@@ -1,5 +1,6 @@
 ---
 title: 保存文件
+title_meta: Java save file dialog with overwrite handling
 sidebar_position: 15
 description: 使用 FileSaveDialog 提示用户选择保存位置，并配置初始路径、默认文件名和覆盖行为。
 _i18n_title_hash: a6ed317bd67229e42bb06f70e8df0215

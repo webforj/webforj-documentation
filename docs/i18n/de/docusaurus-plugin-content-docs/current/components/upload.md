@@ -1,5 +1,6 @@
 ---
 title: Hochladen
+title_meta: Java file upload with drag and drop and filters
 sidebar_position: 160
 description: >-
   Wählen Sie mit der Upload-Komponente eine oder mehrere lokale Dateien aus und

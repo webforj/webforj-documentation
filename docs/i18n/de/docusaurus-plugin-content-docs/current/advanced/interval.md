@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Intervall
+title_meta: Run a Java UI task at a fixed interval
 description: >-
   Planen Sie wiederkehrende Ereignisse mit festem Zeitabstand mithilfe der
   Interval-Klasse, um Daten zu aktualisieren, Inhalte zu wechseln oder

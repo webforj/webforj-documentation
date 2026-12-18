@@ -1,5 +1,6 @@
 ---
 title: Von Swing kommend
+title_meta: 'Swing to web: JFrame, layouts and events mapped'
 sidebar_position: 5
 description: >-
   Java-Swing-Konzepte wie JFrame, Layout-Manager, Listener, Event Dispatch

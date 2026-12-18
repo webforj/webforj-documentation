@@ -1,5 +1,6 @@
 ---
 title: Licenties en watermerk
+title_meta: webforJ licensing and watermark
 sidebar_position: 45
 description: >-
   Vraag een webforJ-proefcertificaat aan en plaats certificate.bls in de

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: Testen mit Spring Boot
+title_meta: Test Spring Boot views without a browser
 sidebar_label: Testen
 description: >-
   Teste eine webforJ-Spring-Boot-Anwendung ohne Browser mit @SpringBootTest und

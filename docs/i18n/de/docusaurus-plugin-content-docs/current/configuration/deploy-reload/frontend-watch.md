@@ -1,5 +1,6 @@
 ---
 title: Frontend-Überwachung
+title_meta: 'Frontend watch: live rebuild of frontend sources'
 sidebar_position: 20
 description: >-
   Erstellen Sie die Quellen unter src/main/frontend während des Betriebs einer

@@ -1,5 +1,6 @@
 ---
 title: 路由与 Composites
+title_meta: 'Tutorial: routing and composites'
 sidebar_position: 4
 description: 教程第 3 步：将 UI 移至独立页面，为新客户添加页面，并使用路由、复合组件和 ColumnsLayout 将它们连接起来。
 _i18n_title_hash: 83bb9e48a7d161810744afd1d7db2dd3

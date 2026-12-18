@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Automaattiset päivitykset
+title_meta: Automated webforJ upgrades with OpenRewrite
 description: >-
   Päivitä webforJ-projektit versiosta toiseen automaattisesti
   OpenRewrite-resepteillä, jotka nimeävät API:t uudelleen, päivittävät

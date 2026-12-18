@@ -1,11 +1,13 @@
 ---
 sidebar_position: 6
 title: Borde
+title_meta: Border tokens for Java web app styling
 description: >-
-  Controla el ancho, estilo, color y escala del radio de borde del componente
-  mediante las propiedades CSS personalizadas de borde de DWC.
+  Configura bordes en una app de webforJ con variables CSS de DWC: ancho,
+  estilo, color, radios, colores de borde de la paleta y una semilla que escala
+  todos los radios.
 _i18n_title_hash: 070554647306343cbea29ebfdd278ba8
-_i18n_description_hash: 17bf5d9150820aa1fb0756cc188ef746
+_i18n_description_hash: 6147f7de5d479f979b7207fe6c5d3616
 _i18n_hash: aec4d011f38db8c5a7a6c324eb76d724
 ---
 Las propiedades de borde se utilizan para controlar el estilo y el ancho del borde del componente. Consulta los [estilos de borde disponibles](https://developer.mozilla.org/en-US/docs/Web/CSS/border-style).

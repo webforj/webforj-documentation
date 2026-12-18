@@ -1,5 +1,6 @@
 ---
 title: Bestanden uploaden
+title_meta: Java upload dialog with type and size limits
 sidebar_position: 20
 description: >-
   Leg uploads van clients vast met de FileUploadDialog. Deze retourneert een

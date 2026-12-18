@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Routen-Hierarchie
+title_meta: Organize Java routes into parent-child trees
 hide_giscus_comments: true
 description: >-
   Organisieren Sie webforJ-Routen in Eltern-Kind-Bäumen mit View-Routen,

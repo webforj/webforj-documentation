@@ -1,5 +1,6 @@
 ---
 title: 扩展 DSL
+title_meta: Extend the webforJ Kotlin DSL
 sidebar_position: 20
 description: 使用 HasComponents 扩展函数和 init 辅助函数，将自定义组件和复合小部件添加到 webforJ Kotlin DSL 中。
 _i18n_title_hash: 014c4cceda14f1687856a5a58adbbeaf

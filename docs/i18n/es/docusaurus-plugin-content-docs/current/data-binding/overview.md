@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Enlace de datos
+title_meta: 'Java data binding: connect forms to your model'
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: >-

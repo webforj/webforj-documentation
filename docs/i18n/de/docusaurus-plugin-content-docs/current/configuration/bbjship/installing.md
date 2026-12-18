@@ -1,5 +1,6 @@
 ---
 title: BBjShip installieren
+title_meta: Install BBjShip for webforJ apps
 sidebar_position: 4
 description: >-
   Installieren Sie BBjShip auf Ihrem eigenen Rechner mit dem

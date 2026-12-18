@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: 渲染
+title_meta: 'Java table cell renderers: badges, icons, links'
 slug: rendering
 description: 使用内置渲染器和 setRenderer 方法，将 Table 单元格转换为文本、徽章、图标、链接或自定义 HTML。
 _i18n_title_hash: a6e8f9aed2ac6481dc25a18a33342d03

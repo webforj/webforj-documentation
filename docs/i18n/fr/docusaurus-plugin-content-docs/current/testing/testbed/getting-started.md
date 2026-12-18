@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Bien démarrer
+title_meta: Write a Java UI test with JUnit and no browser
 description: >-
   Ajoutez webforJ TestBed, créez un test JUnit sans navigateur qui ajoute une
   vue et interagit avec elle via ComponentLocator et UserInteraction, puis

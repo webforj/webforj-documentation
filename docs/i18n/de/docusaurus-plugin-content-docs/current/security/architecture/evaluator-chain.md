@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Evaluator-Kette
+title_meta: Security evaluator chain in webforJ
 description: >-
   Prüfen Sie den Routenzugriff mithilfe einer nach Priorität geordneten Kette
   von Evaluatoren nach dem Chain-of-Responsibility-Muster.

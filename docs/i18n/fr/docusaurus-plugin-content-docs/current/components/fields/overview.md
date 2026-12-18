@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Champs
+title_meta: 'Java form fields: labels, helper text, required'
 hide_giscus_comments: true
 description: >-
   Partagez les propriétés de champ communes aux composants de saisie webforJ :

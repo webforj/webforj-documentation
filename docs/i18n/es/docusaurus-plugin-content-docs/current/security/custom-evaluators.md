@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Evaluadores personalizados
+title_meta: Ownership checks for routes in a Java web app
 description: >-
   Escribe RouteSecurityEvaluators personalizados para comprobaciones
   contextuales, como verificar la propiedad más allá de los permisos basados en

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Columnas
+title_meta: 'Java table columns: size, pin, move and hide'
 slug: columns
 description: >-
   Define las columnas de Table con etiquetas, proveedores de valores,

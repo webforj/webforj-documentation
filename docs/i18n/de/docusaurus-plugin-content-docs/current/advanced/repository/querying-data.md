@@ -1,5 +1,6 @@
 ---
 title: Daten abfragen
+title_meta: 'Filter, sort and paginate a Java repository'
 sidebar_position: 3
 description: >-
   Implementiere typisierte Filter, Sortierung und Paginierung mit

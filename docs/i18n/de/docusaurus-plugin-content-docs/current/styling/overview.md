@@ -1,5 +1,6 @@
 ---
 title: Gestaltung
+title_meta: 'Style a Java web app: CSS, themes and Figma kit'
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: >-

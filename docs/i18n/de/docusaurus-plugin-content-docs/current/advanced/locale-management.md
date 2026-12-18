@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: Locale-Verwaltung
+title_meta: 'Set, detect and switch the locale in a Java app'
 description: >-
   Konfigurieren Sie das Locale der App, erkennen Sie es automatisch anhand des
   Browsers und reagieren Sie über das LocaleObserver-Interface auf Sprachwechsel

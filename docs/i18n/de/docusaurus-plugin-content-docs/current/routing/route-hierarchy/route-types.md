@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Routen-Typen
+title_meta: View routes vs layout routes in a Java web app
 description: >-
   Unterscheiden Sie in webforJ Ansichts-Routen, die URL-Segmenten zugeordnet
   sind, von Layout-Routen, die gemeinsame UI umschließen, ohne den Pfad zu

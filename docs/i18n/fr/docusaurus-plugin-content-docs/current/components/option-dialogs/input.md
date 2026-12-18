@@ -1,5 +1,6 @@
 ---
 title: Boîte de dialogue de saisie
+title_meta: 'Java input dialog for text, numbers and dates'
 sidebar_position: 25
 description: >-
   Demandez aux utilisateurs de saisir du texte, des nombres, des dates, des

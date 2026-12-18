@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: 断言
+title_meta: TestBed assertions for Java UI tests
 description: 使用 verifyThat 检查用户在组件上看到的内容，并查看注明组件和两个值的失败信息。
 _i18n_title_hash: c2835ffac5b588bf228fce7aff4d3432
 _i18n_description_hash: 6573b8db1f12ca8529bf287ae6684bb6

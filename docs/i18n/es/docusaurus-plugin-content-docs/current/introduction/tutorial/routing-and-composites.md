@@ -1,5 +1,6 @@
 ---
 title: Enrutamiento y Composites
+title_meta: 'Tutorial: routing and composites'
 sidebar_position: 4
 description: >-
   Paso 3 del tutorial: traslada la interfaz a su propia página, añade una página

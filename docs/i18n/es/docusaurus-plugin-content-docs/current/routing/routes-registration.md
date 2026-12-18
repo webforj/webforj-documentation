@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: Registro de rutas
+title_meta: Register and remove routes at runtime in Java
 description: >-
   Registra, actualiza y elimina rutas en tiempo de ejecución mediante la API
   RouteRegistry para una navegación dinámica adaptada a roles.

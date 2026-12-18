@@ -1,5 +1,6 @@
 ---
 title: Sovelluksen perusteet
+title_meta: 'webforJ app structure: Application and HomeView'
 description: >-
   Tutustu hello-world-arkkityypin Application- ja HomeView-luokkiin ja katso,
   miten reititys, annotaatiot ja näkymät muovaavat webforJ-sovellusta.

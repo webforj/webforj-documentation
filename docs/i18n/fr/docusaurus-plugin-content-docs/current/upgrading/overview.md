@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Guides de mise à niveau
+title_meta: webforJ version upgrade guides
 description: >-
   Comprenez le cycle de publication de webforJ pour les versions majeures,
   mineures et correctives, et découvrez comment mettre à niveau vos

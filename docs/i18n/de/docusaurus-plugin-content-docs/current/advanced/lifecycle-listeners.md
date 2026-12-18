@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Lifecycle-Listener
+title_meta: Run code at Java web app startup and shutdown
 description: >-
   Mit AppLifecycleListener auf Start und Beenden einer webforJ-App reagieren, um
   Dienste zu initialisieren, Konfiguration anzupassen oder Ressourcen

@@ -1,5 +1,6 @@
 ---
 title: Upload
+title_meta: Java file upload with drag and drop and filters
 sidebar_position: 160
 description: >-
   Valitse ja lataa paikalliselta koneelta tiedostoja Upload-komponentilla: käytä

@@ -1,5 +1,6 @@
 ---
 title: Licencia BLS local
+title_meta: Local BLS license setup for webforJ
 sidebar_position: 25
 description: >-
   Configure un proyecto webforJ para solicitar su licencia a un BASIS License

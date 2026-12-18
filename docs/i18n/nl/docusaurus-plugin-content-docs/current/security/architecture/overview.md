@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Beveiligingsarchitectuur
+title_meta: Security architecture of webforJ
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: >-

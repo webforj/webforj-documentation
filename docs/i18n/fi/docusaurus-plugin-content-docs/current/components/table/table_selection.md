@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Valinta
+title_meta: Java table row selection with checkboxes
 slug: selection
 description: >-
   Määritä Table-taulukon valintatilaksi yksittäisvalinta, monivalinta tai ei

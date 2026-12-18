@@ -1,5 +1,6 @@
 ---
 title: Virheiden käsittely
+title_meta: Java web app error handling with custom handlers
 sidebar_position: 5
 description: >-
   Rekisteröi mukautetut ErrorHandler-toteutukset Java Service Provider Interface

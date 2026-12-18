@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Optiedialogen
+title_meta: JOptionPane-style dialogs for Java web apps
 hide_giscus_comments: true
 description: >-
   Bouw modale dialoogvensters in webforJ die de serveruitvoering blokkeren

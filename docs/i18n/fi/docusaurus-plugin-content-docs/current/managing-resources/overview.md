@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Resurssien hallinta
+title_meta: 'Manage JavaScript, CSS and static assets in webforJ'
 description: >-
   Hallinnoi JavaScript-, CSS- ja muita resursseja webforJ-sovelluksissa
   deklaratiivisilla annotaatioilla, ajonaikaisilla injektiorajapinnoilla ja

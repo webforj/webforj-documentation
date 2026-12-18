@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Tapahtumat
+title_meta: 'Java UI events: listeners, payloads, custom events'
 description: >-
   Kuuntele komponenttitapahtumia, lue tapahtuman sisältö, määritä
   elementtitapahtumia ja lähetä omia mukautettuja tapahtumia EventDispatcherin

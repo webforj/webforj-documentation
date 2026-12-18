@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Navigoinnin elinkaari
+title_meta: 'Java route lifecycle: validate, load data, clean up'
 hide_giscus_comments: true
 description: >-
   Koordinoi validointi, tietojen lataus ja siivous reittisiirtymien aikana

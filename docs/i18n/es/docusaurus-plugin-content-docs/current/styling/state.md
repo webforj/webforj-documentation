@@ -1,6 +1,7 @@
 ---
 sidebar_position: 9
 title: Estado
+title_meta: State tokens for Java web app styling
 description: >-
   Estiliza los estados interactivos de los componentes con tokens DWC para la
   opacidad de deshabilitado, el color del anillo de foco y la escala al

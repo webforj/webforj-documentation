@@ -1,5 +1,6 @@
 ---
 title: SCSS et Sass
+title_meta: Compile SCSS and Sass in a Java web app
 sidebar_position: 30
 description: >-
   Compilez du SCSS ou du Sass en CSS avec l’extension webforj-scss, associez une

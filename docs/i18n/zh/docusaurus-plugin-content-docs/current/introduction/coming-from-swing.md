@@ -1,5 +1,6 @@
 ---
 title: 从 Swing 转来
+title_meta: 'Swing to web: JFrame, layouts and events mapped'
 sidebar_position: 5
 description: >-
   将 Java Swing 概念（如 JFrame、布局管理器、监听器、事件分发线程、表格模型、JOptionPane 和 CardLayout）映射到

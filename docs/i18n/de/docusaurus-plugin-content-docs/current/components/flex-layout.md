@@ -1,5 +1,6 @@
 ---
 title: FlexLayout
+title_meta: 'Java flexbox layout: rows, columns and wrapping'
 sidebar_position: 45
 description: >-
   Ordnen Sie Elemente mit der FlexLayout-Komponente in Zeilen oder Spalten an

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Routen definieren
+title_meta: 'Java @Route annotation: map URLs to views'
 description: >-
   Ordnen Sie URLs mit der Annotation @Route webforJ-Komponenten zu und
   definieren Sie mit @RouteAlias mehrere Pfade für dieselbe Ansicht.

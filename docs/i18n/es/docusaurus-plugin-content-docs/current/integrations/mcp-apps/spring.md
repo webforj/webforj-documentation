@@ -1,5 +1,6 @@
 ---
 title: Apps MCP con Spring Boot
+title_meta: Build an MCP App with Spring Boot and Spring AI
 sidebar_position: 5
 description: >-
   Publica una vista de webforJ con rutas como aplicación MCP mediante un

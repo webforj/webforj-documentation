@@ -1,5 +1,6 @@
 ---
 title: Toegang tot de gebruiker
+title_meta: Get the current Spring Security user in a Java UI
 sidebar_position: 4
 description: >-
   Lees de huidige gebruiker, rollen en autoriteiten uit Spring Security's

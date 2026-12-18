@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 路由层级
+title_meta: Organize Java routes into parent-child trees
 hide_giscus_comments: true
 description: 将 webforJ 路由组织成父子树结构，包含视图路由、布局路由、出口和嵌套组件。
 _i18n_title_hash: 9efa0a285cc1eb30cf7a63d79dc97170

@@ -1,5 +1,6 @@
 ---
 title: Yleiskatsaus
+title_meta: Java web app tutorial with Spring Boot
 description: >-
   Seuraa kuusivaiheista opasta ja rakenna asiakashallintasovellus webforJ:llä ja
   Spring Bootilla. Lisää siihen reititys, tietojen sidonta ja asettelu.

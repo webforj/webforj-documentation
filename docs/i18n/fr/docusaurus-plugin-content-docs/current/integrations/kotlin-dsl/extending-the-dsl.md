@@ -1,5 +1,6 @@
 ---
 title: Étendre la DSL
+title_meta: Extend the webforJ Kotlin DSL
 sidebar_position: 20
 description: >-
   Ajoutez des composants personnalisés et des widgets composites au DSL Kotlin

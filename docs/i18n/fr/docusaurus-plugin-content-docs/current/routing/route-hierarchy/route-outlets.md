@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Points de sortie de route
+title_meta: 'Route outlets: render child routes in a parent view'
 description: >-
   Affichez les routes enfants dans des conteneurs parents à l’aide des points
   d’insertion HasComponents, des cadres et de l’interface RouteOutlet.

@@ -1,5 +1,6 @@
 ---
 title: Upload
+title_meta: Java file upload with drag and drop and filters
 sidebar_position: 160
 description: >-
   Selecciona y sube uno o varios archivos del equipo local con el componente

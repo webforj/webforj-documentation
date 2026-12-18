@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Accordion
+title_meta: 'Accordion in Java: expand, collapse and nest panels'
 description: >-
   Gruppieren Sie einklappbare Bereiche mit den Komponenten Accordion und
   AccordionPanel, um ihre Sichtbarkeit umzuschalten und das Auf- und Zuklappen

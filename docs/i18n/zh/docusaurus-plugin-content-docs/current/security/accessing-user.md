@@ -1,5 +1,6 @@
 ---
 title: 访问用户
+title_meta: Get the current Spring Security user in a Java UI
 sidebar_position: 4
 description: 在 webforJ 视图中，从 Spring Security 的 SecurityContextHolder 读取当前用户、角色和权限。
 _i18n_title_hash: 0f0e722ca6ee385a8194f6269374b2fa

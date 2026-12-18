@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 4
 title: PropertyDescriptorTester
+title_meta: PropertyDescriptorTester for components
 description: >-
   使用 PropertyDescriptorTester 检查 getter、setter 和默认值，验证包装后的 Web 组件中的
   PropertyDescriptor 字段。

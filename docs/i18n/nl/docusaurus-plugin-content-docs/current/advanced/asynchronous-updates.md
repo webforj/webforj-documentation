@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 55
 title: Asynchrone updates
+title_meta: Update a Java web UI from a background thread
 description: >-
   Voer achtergrondtaken uit buiten de UI-thread en stuur updates veilig terug
   naar webforJ-componenten met Environment.runLater en PendingResult.

@@ -1,5 +1,6 @@
 ---
 title: BBjShip-vianetsintä
+title_meta: BBjShip troubleshooting guide
 sidebar_label: Vianmääritys
 sidebar_position: 8
 description: >-

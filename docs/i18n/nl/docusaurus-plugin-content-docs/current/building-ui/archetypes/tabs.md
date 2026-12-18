@@ -1,5 +1,6 @@
 ---
 title: Tabs
+title_meta: Tabs archetype for a new webforJ app
 description: >-
   Maak een webforJ-project op basis van het Tabs-archetype om meerdere weergaven
   of secties overzichtelijk te organiseren in een interface met tabbladen.

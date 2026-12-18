@@ -1,5 +1,6 @@
 ---
 title: ColumnsLayout
+title_meta: Responsive multi-column grid layout in Java
 sidebar_position: 25
 description: >-
   Rangschik onderliggende componenten in een responsief raster met meerdere

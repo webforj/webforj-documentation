@@ -1,5 +1,6 @@
 ---
 title: Pruebas de extremo a extremo (E2E)
+title_meta: End-to-end testing for Java web apps
 description: >-
   Ejecuta pruebas de extremo a extremo en aplicaciones webforJ con herramientas
   de automatización del navegador como Selenium y Playwright para simular flujos

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Automaattinen sidonta
+title_meta: Bind form fields to Java bean properties by name
 description: >-
   Sido käyttöliittymän kentät automaattisesti beanin ominaisuuksiin
   BindingContext.of-metodin avulla käyttäen UseProperty-, BindingExclude- ja

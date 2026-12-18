@@ -1,5 +1,6 @@
 ---
 title: Comunicación
+title_meta: Connect a Swing app to a web app with Webswing
 sidebar_position: 3
 description: >-
   Intercambia acciones y eventos entre una aplicación webforJ y una aplicación

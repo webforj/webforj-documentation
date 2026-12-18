@@ -1,6 +1,7 @@
 ---
 sidebar_position: 12
 title: Traducción
+title_meta: 'Java i18n: translate a web app with bundles'
 description: >-
   Resuelve cadenas localizadas desde paquetes de recursos o fuentes
   personalizadas con el método t(), marcadores de posición de MessageFormat y

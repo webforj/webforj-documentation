@@ -1,6 +1,7 @@
 ---
 sidebar_position: 52
 title: HTML组件
+title_meta: 'Create HTML elements in Java: Div, Anchor, Img'
 description: 使用 Div、Anchor、Paragraph、Img、标题和语义化容器等标准 HTML 元素的类型化 Java 封装来构建页面。
 _i18n_title_hash: 5108cbe4b9d8de5912e5861ed524a8b9
 _i18n_description_hash: 993358240d21cf5f8876182600d49f70

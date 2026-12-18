@@ -1,6 +1,7 @@
 ---
 sidebar_position: 16
 title: MaskDecorator
+title_meta: 'Format strings, numbers and dates with Java masks'
 description: >-
   Formatez et analysez des chaînes de caractères, des nombres, des dates et des
   heures hors des champs de saisie, avec la même syntaxe de masque que les

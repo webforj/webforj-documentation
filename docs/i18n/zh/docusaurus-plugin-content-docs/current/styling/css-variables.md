@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: CSS 变量
+title_meta: CSS variables in webforJ apps
 description: 定义、限定作用域并使用 CSS 自定义属性，无需预处理器即可在运行时控制 webforJ 组件样式。
 _i18n_title_hash: 2d7e2edeeba349ead8ed25e6c5760a7d
 _i18n_description_hash: 036f57c7d8da4b9c825604c84a4db45e

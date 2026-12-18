@@ -1,5 +1,6 @@
 ---
 title: Tiedoston lähettäminen
+title_meta: Java upload dialog with type and size limits
 sidebar_position: 20
 description: >-
   Vastaanota käyttäjän tiedostolataukset FileUploadDialogilla ja saat

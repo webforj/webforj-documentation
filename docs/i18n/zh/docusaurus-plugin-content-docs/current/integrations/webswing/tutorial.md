@@ -1,5 +1,6 @@
 ---
 title: 现代化教程
+title_meta: 'Modernize a Java Swing app for the web: tutorial'
 sidebar_position: 4
 description: 通过嵌入 WebswingConnector，并逐步添加 webforJ 对话框和表单，逐步实现 Swing 客户管理应用的现代化。
 _i18n_title_hash: ce2c1617b227110c5e8667caef525848

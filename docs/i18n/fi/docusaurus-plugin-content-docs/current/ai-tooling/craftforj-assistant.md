@@ -1,5 +1,6 @@
 ---
 title: craftforJ-avustaja
+title_meta: 'craftforJ Assistant: coding agent for a running app'
 sidebar_position: 2
 description: >-
   Käynnissä olevaan webforJ-sovellukseesi integroitu koodausagentti, joka

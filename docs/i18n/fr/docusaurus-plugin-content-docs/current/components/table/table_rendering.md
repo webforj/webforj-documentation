@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Rendu
+title_meta: 'Java table cell renderers: badges, icons, links'
 slug: rendering
 description: >-
   Transformez les cellules de Table en texte, badges, icônes, liens ou HTML

@@ -1,5 +1,6 @@
 ---
 title: 构建用户界面
+title_meta: Build a web UI in Java with components and events
 description: 使用 Java 组合组件、布局、事件和复合组件，或通过元素封装 Web 组件，构建 webforJ 用户界面。
 hide_table_of_contents: true
 hide_giscus_comments: true

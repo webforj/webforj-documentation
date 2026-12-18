@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Selección
+title_meta: Java table row selection with checkboxes
 slug: selection
 description: >-
   Configura los modos de selección única, múltiple o sin selección en Table y

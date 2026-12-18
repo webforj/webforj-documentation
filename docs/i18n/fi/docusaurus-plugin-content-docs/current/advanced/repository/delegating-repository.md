@@ -1,5 +1,6 @@
 ---
 title: Mukautetut tietolähteet
+title_meta: Connect a REST API or database to a Java UI
 sidebar_position: 4
 description: >-
   Yhdistä REST-rajapinnat, tietokannat tai ulkoiset palvelut

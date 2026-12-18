@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: SpEL-Ausdrücke
+title_meta: SpEL security expressions for Java web routes
 description: >-
   Definieren Sie Autorisierungsregeln für Routen mit der Spring Expression
   Language und @RouteAccess – für Rollen, Berechtigungen und benutzerdefinierte

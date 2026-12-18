@@ -1,5 +1,6 @@
 ---
 title: Navigator
+title_meta: Java pagination bar with page numbers and layouts
 sidebar_position: 75
 description: >-
   Lisää sivutuksen ohjaimet Navigator-komponentilla ja liitä se Paginator- tai

@@ -1,5 +1,6 @@
 ---
 title: 代理技能
+title_meta: Agent Skills for webforJ AI coding
 sidebar_position: 10
 description: 安装 Agent Skills，让 AI 编码助手遵循 webforJ 工作流，构建表单、添加 Servlet、为应用设置样式并创建组件。
 _i18n_title_hash: 29708548a94fe2952a0598dca6411701

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Salidas de ruta
+title_meta: 'Route outlets: render child routes in a parent view'
 description: >-
   Renderiza rutas hijas dentro de contenedores principales mediante outlets
   HasComponents, frames y la interfaz RouteOutlet.

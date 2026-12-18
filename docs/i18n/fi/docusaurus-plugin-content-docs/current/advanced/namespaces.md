@@ -1,5 +1,6 @@
 ---
 title: Nimiavaruudet
+title_meta: Share state between sessions in a Java web app
 sidebar_position: 40
 description: >-
   Jaa säieturvallista avain–arvo-tilaa istuntojen, säieryhmien tai koko JVM:n

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 25
 title: NumberField
+title_meta: 'Java number field with min, max and step values'
 slug: numberfield
 description: >-
   Een component die een standaard browsergebaseerd invoerveld biedt voor

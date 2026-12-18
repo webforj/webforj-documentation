@@ -1,5 +1,6 @@
 ---
 title: 前端测试
+title_meta: Frontend testing for webforJ apps
 sidebar_position: 5
 description: 使用 Bun 测试运行器测试 webforJ 应用的 TypeScript 源码和客户端逻辑，了解如何将测试文件放在前端源码旁边以及如何运行测试。
 _i18n_title_hash: 68de7033809511e9c6c5947b06b149d6

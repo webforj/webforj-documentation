@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Lijsten
+title_meta: 'Java select lists: ChoiceBox, ComboBox, ListBox'
 hide_giscus_comments: true
 description: >-
   Beheer gedeelde lijstfuncties voor ChoiceBox, ComboBox en ListBox, waaronder

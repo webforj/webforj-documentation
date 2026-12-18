@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Zusicherungen
+title_meta: TestBed assertions for Java UI tests
 description: >-
   Prüfen Sie, was Nutzer bei einer Komponente mit verifyThat sehen, und lesen
   Sie Fehlermeldungen, die die Komponente und beide Werte nennen.

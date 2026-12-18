@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: JavaScript ausführen
+title_meta: Execute JavaScript from Java and read the result
 description: >-
   Führen Sie clientseitiges JavaScript aus Java heraus mit executeJs,
   executeJsAsync und executeJsVoidAsync auf App- oder Elementebene aus.

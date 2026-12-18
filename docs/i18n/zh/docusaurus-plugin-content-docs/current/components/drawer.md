@@ -1,5 +1,6 @@
 ---
 title: Drawer
+title_meta: 'Java drawer: slide-in panels from any screen edge'
 sidebar_position: 35
 description: 使用 Drawer 组件从屏幕任意边缘滑入面板，适用于侧边导航、筛选菜单、设置和可堆叠弹出层。
 _i18n_title_hash: 9b1ed2cbe56f7a315f0a365d2b97cb59

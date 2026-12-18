@@ -1,5 +1,6 @@
 ---
 title: SCSS 和 Sass
+title_meta: Compile SCSS and Sass in a Java web app
 sidebar_position: 30
 description: 使用 webforj-scss 扩展将 SCSS 或 Sass 编译为 CSS，将类绑定到样式表，并通过 bun.config.ts 设置加载路径。
 _i18n_title_hash: 9bd51327ee5db5248d9c4d0c207c9650

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 12
 title: Traduction
+title_meta: 'Java i18n: translate a web app with bundles'
 description: >-
   Résolvez les chaînes localisées via t(), depuis des bundles de ressources ou
   sources personnalisées, avec les marqueurs MessageFormat et la locale du

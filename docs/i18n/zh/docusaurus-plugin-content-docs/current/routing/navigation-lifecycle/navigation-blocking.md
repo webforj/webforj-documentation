@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: 导航阻止
+title_meta: Warn about unsaved changes before leaving a page
 description: 使用 WillLeaveObserver 否决处理程序和 beforeunload 事件拦截导航，防止未保存的更改丢失。
 _i18n_title_hash: f77bf38ee81cebb7c3385d40529ae2b4
 _i18n_description_hash: 8f209d7ebac58484a6ef0ce3f318daf6

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: 安全注解
+title_meta: '@RolesAllowed and @PermitAll on Java web routes'
 description: >-
   使用 @AnonymousAccess、@PermitAll、@RolesAllowed 和 @DenyAll 注解，以声明式方式限制 webforJ
   路由访问。

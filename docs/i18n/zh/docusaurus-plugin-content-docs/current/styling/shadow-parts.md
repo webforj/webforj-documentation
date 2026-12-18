@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: 阴影部件
+title_meta: 'CSS ::part() selector: style shadow DOM elements'
 description: '使用 CSS ::part() 选择器深入 webforJ 组件的 shadow DOM，为内部元素设置样式，同时保留封装性。'
 _i18n_title_hash: 31662a0c4a4442424487da769c5b3950
 _i18n_description_hash: 99f09e929e55f230ab49324e4bac39bd

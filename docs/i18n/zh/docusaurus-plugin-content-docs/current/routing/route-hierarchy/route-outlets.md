@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: 路由出口
+title_meta: 'Route outlets: render child routes in a parent view'
 description: 使用 HasComponents 出口、框架和 RouteOutlet 接口在父容器中渲染子路由。
 _i18n_title_hash: d56ab21a3ee2335468187aa95009f477
 _i18n_description_hash: d16eb4f7cd58ebe5849ed9566df13ad4

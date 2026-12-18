@@ -1,6 +1,7 @@
 ---
 sidebar_position: 52
 title: HTML Componenten
+title_meta: 'Create HTML elements in Java: Div, Anchor, Img'
 description: >-
   Bouw pagina's op met getypeerde Java-wrappers voor standaard HTML-elementen
   zoals Div, Anchor, Paragraph, Img, koppen en semantische containers.

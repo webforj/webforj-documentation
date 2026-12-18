@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Almacenamiento web
+title_meta: 'Cookies, localStorage and sessionStorage in Java'
 description: >-
   Persiste datos del lado del cliente con CookieStorage, SessionStorage y
   LocalStorage para conservar preferencias y estado entre solicitudes y

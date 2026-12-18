@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 55
 title: Asynkroniset päivitykset
+title_meta: Update a Java web UI from a background thread
 description: >-
   Suorita taustatyö käyttöliittymäsäikeen ulkopuolella ja välitä päivitykset
   turvallisesti webforJ-komponenteille Environment.runLater- ja

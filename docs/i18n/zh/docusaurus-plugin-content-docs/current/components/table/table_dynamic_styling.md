@@ -1,6 +1,7 @@
 ---
 sidebar_position: 21
 title: 动态样式
+title_meta: Style Java table rows and cells from data
 slug: styling
 description: >-
   使用 setRowPartProvider 和 setCellPartProvider 配合 shadow part 选择器，为 Table

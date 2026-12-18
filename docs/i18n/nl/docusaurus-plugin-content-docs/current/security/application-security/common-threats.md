@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Veelvoorkomende bedreigingen
+title_meta: 'Prevent XSS, CSRF and SQL injection in Java'
 description: >-
   Hoe XSS, CSRF en SQL-injectie webforJ-apps treffen, wat het framework
   afhandelt en waarvoor u zelf verantwoordelijk blijft.

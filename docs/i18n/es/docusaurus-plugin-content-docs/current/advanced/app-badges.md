@@ -1,6 +1,7 @@
 ---
 sidebar_position: 38
 title: Insignias de la app
+title_meta: Set an app icon badge from Java
 description: >-
   Configura insignias de notificación en el icono de la app del sistema con
   App.setBadge y en el favicon de la pestaña con Page.setIconBadge; descubre qué

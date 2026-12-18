@@ -1,5 +1,6 @@
 ---
 title: Opfrisser
+title_meta: Pull to refresh in a Java web app
 sidebar_position: 101
 description: >-
   Activeer pull-to-refresh in scrollbare gebieden met de Refresher-component,

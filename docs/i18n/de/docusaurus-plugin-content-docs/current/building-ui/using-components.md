@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Verwendung von Komponenten
+title_meta: 'Set text, attributes, CSS classes and styles in Java'
 description: >-
   Konfigurieren Sie webforJ-Komponenten in Java mit Texten, Attributen, IDs,
   Inline-Stilen und CSS-Klassen, die Aussehen und Verhalten bestimmen.

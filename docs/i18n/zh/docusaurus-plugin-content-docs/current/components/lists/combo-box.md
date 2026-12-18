@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: ComboBox
+title_meta: Java combo box with custom values and placeholder
 slug: combobox
 description: 在 ComboBox 中结合下拉列表与文本输入框，让用户选择预设项或输入自定义值，并支持占位符。
 _i18n_title_hash: fd249a0c28275ebf9d4c8464ca2225cf

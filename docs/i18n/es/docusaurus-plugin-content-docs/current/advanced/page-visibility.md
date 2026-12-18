@@ -1,11 +1,13 @@
 ---
 title: Visibilidad de la página
+title_meta: Detect when a browser tab is hidden from Java
 sidebar_position: 32
 description: >-
-  Detecta cuándo la pestaña que aloja tu aplicación pasa del primer plano al
-  segundo plano y reacciona en Java.
+  Detecta en Java cuándo un usuario cambia a otra pestaña del navegador,
+  minimiza la ventana o regresa, con getVisibilityState y un listener de cambio
+  de visibilidad.
 _i18n_title_hash: 81265a8a403fe0ab7cad1d253e17af5b
-_i18n_description_hash: 321fc422134e216464334627cf977f82
+_i18n_description_hash: 033d50aa60a8158aab7eedfe4e059fb9
 _i18n_hash: 8382d0314f6143663c03e11409de08d5
 ---
 <DocChip chip='since' label='26.01' />

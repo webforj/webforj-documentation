@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 40
 title: Overgangen tussen weergaven
+title_meta: 'View Transition API in Java: fade, slide and zoom'
 description: >-
   Animeer DOM-wijzigingen met de View Transition API van de browser, met fade-,
   slide-, zoom- en gedeelde morph-effecten tussen componentstatussen.

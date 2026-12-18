@@ -1,5 +1,6 @@
 ---
 title: Päivitys versioon 26.00
+title_meta: Upgrade guide to webforJ 26.00
 description: >-
   Päivitä webforJ-sovellus versiosta 25.00 versioon 26.00: Java 21 tai 25, uusi
   Maven-repository-URL, Spring Boot, Table- ja Repository API -muutokset sekä

@@ -1,5 +1,6 @@
 ---
 title: Lokale BLS-licentie
+title_meta: Local BLS license setup for webforJ
 sidebar_position: 25
 description: >-
   Configureer een webforJ-project om met blsclient-bestanden, uw serienummer en

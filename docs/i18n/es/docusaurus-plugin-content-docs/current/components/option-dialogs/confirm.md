@@ -1,5 +1,6 @@
 ---
 title: Confirmar
+title_meta: 'Java confirm dialog with yes, no and cancel'
 sidebar_position: 5
 description: >-
   Muestra un ConfirmDialog modal con hasta tres opciones, conjuntos de botones

@@ -1,5 +1,6 @@
 ---
 title: Button
+title_meta: 'Java button with icons, themes and click events'
 sidebar_position: 15
 description: 使用 webforJ 的 Button 组件触发点击操作，了解主题、尺寸、前缀和后缀图标以及禁用状态。
 _i18n_title_hash: 87b7760f14fbff78d8819291f36ab9a0

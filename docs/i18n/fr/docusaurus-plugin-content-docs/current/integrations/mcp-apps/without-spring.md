@@ -1,11 +1,13 @@
 ---
 title: Installation webforJ standard
+title_meta: MCP Apps without Spring in webforJ
 sidebar_position: 35
 description: >-
-  Mettez en place un serveur MCP et enregistrez des applications MCP webforJ
-  dans une application webforJ standard basée sur les servlets.
+  Créez une application MCP en Java sans Spring Boot : ajoutez les dépendances,
+  démarrez le serveur MCP via un initialiseur de servlet et enregistrez les vues
+  webforJ.
 _i18n_title_hash: 9df35a71000cce7561e7b362f282e9f7
-_i18n_description_hash: 185ca2cc41536027995045dfe388a5e1
+_i18n_description_hash: 278f5929c1bc9d390a78eb24b2b12591
 _i18n_hash: 0d4b2a9da02c480934e5527e0c6d4a44
 ---
 La configuration standard crée le serveur MCP, enregistre son servlet et installe le support webforJ lui-même.

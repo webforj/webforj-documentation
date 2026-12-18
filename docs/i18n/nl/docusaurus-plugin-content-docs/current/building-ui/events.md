@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Gebeurtenissen
+title_meta: 'Java UI events: listeners, payloads, custom events'
 description: >-
   Luister naar componentgebeurtenissen, lees de eventpayload, configureer
   elementgebeurtenissen en verstuur je eigen aangepaste gebeurtenissen met de

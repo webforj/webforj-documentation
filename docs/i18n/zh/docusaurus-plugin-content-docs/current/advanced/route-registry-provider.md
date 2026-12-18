@@ -1,5 +1,6 @@
 ---
 title: 路由注册提供程序
+title_meta: 'Custom route registry provider for Spring, CDI, OSGi'
 sidebar_position: 60
 description: 使用自定义 SPI 提供程序覆盖默认路由扫描，将 Spring、CDI、OSGi 或 GraalVM 类加载器与 webforJ 路由集成。
 _i18n_title_hash: 547b4c801c5dfa92a205fc30c6d5e854

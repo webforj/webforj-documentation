@@ -1,5 +1,6 @@
 ---
 title: 安装与配置
+title_meta: 'Webswing setup: run a Swing app in a web page'
 sidebar_position: 2
 description: >-
   安装 Webswing 服务器，在管理控制台注册 Swing 应用，并配置 CORS，以便 webforJ 使用 WebswingConnector

@@ -1,5 +1,6 @@
 ---
 title: Installeerbare apps
+title_meta: Installable Java web app with a Web App Manifest
 sidebar_position: 20
 description: >-
   Annoteer een webforJ-app met AppProfile om een Web App Manifest met

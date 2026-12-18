@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Renderen
+title_meta: 'Java table cell renderers: badges, icons, links'
 slug: rendering
 description: >-
   Zet Table-cellen om in tekst, badges, pictogrammen, links of aangepaste HTML

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Intervalle
+title_meta: Run a Java UI task at a fixed interval
 description: >-
   Planifiez des événements récurrents à intervalle fixe avec la classe Interval
   pour actualiser les données, faire tourner le contenu ou détecter l’inactivité

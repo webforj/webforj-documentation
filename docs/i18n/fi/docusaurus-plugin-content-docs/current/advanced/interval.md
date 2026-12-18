@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Aikaväli
+title_meta: Run a Java UI task at a fixed interval
 description: >-
   Ajasta toistuvia tapahtumia kiinteällä viiveellä Interval-luokan avulla
   tietojen päivittämiseen, sisällön vaihtamiseen tai toimettomuuden

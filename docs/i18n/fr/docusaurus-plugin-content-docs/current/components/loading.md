@@ -1,5 +1,6 @@
 ---
 title: Chargement
+title_meta: Java loading overlay with spinner and backdrop
 sidebar_position: 65
 description: >-
   Superposez le composant Loading à un conteneur parent pour bloquer les

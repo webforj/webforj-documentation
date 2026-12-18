@@ -1,5 +1,6 @@
 ---
 title: Spring Boot
+title_meta: Add a Java web UI to a Spring Boot app
 sidebar_position: 10
 description: >-
   Générez un projet webforJ Spring Boot avec startforJ ou les archétypes Maven,

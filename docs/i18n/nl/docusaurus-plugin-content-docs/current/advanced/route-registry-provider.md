@@ -1,5 +1,6 @@
 ---
 title: Route-registry-provider
+title_meta: 'Custom route registry provider for Spring, CDI, OSGi'
 sidebar_position: 60
 description: >-
   Overschrijf de standaard routescanning met een aangepaste SPI-provider om

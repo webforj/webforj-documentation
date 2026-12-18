@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: 浏览器控制台
+title_meta: Log to the browser console from Java
 description: 使用 BrowserConsole 工具将 Java 日志消息输出到浏览器控制台，并支持类型化日志级别和样式化输出。
 _i18n_title_hash: 6f2ee7ba1b1e5b6578e906d6668c151e
 _i18n_description_hash: e4f28991dd108877c1762cfaf098d444

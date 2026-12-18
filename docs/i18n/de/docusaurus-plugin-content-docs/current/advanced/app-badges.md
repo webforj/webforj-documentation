@@ -1,6 +1,7 @@
 ---
 sidebar_position: 38
 title: App-Badges
+title_meta: Set an app icon badge from Java
 description: >-
   Badges mit App.setBadge am Betriebssystem-App-Symbol und Page.setIconBadge am
   Browser-Tab-Favicon anzeigen – samt nötigen Voraussetzungen.

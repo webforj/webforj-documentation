@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Secrets verwalten
+title_meta: Keep passwords and API keys out of Java code
 description: >-
   Halten Sie Datenbankpasswörter, API-Schlüssel und andere Geheimnisse aus Ihrem
   webforJ-Quellbaum und Ihren Konfigurationsdateien heraus, indem Sie sie zur

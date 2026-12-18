@@ -1,6 +1,7 @@
 ---
 sidebar_position: 9
 title: 状态
+title_meta: State tokens for Java web app styling
 description: 使用 DWC 令牌设置交互式组件状态，包括禁用透明度、焦点环颜色和按压反馈缩放比例。
 _i18n_title_hash: 46a2a41cc6e552044816a2d04634545d
 _i18n_description_hash: 4effbc72c67b895751e8bbca5732a23f

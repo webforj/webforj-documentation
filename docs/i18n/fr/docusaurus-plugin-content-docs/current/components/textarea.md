@@ -1,5 +1,6 @@
 ---
 title: TextArea
+title_meta: Java text area with character limits and wrapping
 sidebar_position: 130
 description: >-
   Saisissez du texte sur plusieurs lignes avec le composant TextArea, avec

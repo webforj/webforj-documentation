@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Geolocalización
+title_meta: Get the user's geolocation in a Java web app
 description: >-
   Solicita y supervisa la ubicación geográfica del dispositivo mediante la clase
   Geolocation, con controles de precisión, tiempo de espera y antigüedad máxima.

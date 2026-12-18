@@ -1,5 +1,6 @@
 ---
 title: Mise à niveau vers 25.00
+title_meta: Upgrade guide to webforJ 25.00
 description: >-
   Mettez à niveau votre app webforJ de 24.00 à 25.00 : Jetty 12, changements du
   POM et de l’API de la classe App, tri des tableaux et rendu HTML dans les

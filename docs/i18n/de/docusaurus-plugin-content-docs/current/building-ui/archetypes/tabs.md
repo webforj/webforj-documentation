@@ -1,5 +1,6 @@
 ---
 title: Tabs
+title_meta: Tabs archetype for a new webforJ app
 description: >-
   Erstellen Sie das Grundgerüst eines webforJ-Projekts mit dem Tabs-Archetyp, um
   mehrere Ansichten oder Bereiche übersichtlich in einer klaren Tab-Oberfläche

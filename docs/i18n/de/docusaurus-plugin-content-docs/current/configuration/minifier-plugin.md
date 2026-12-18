@@ -1,6 +1,7 @@
 ---
 sidebar_position: 40
 title: Minifier-Plugin
+title_meta: Minifier plugin for webforJ assets
 description: >-
   CSS- und JavaScript-Assets, auf die webforJ-Annotationen verweisen, während
   des Maven- oder Gradle-Produktionsbuilds ermitteln und minimieren.

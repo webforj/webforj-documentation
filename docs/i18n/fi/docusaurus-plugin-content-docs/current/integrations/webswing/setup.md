@@ -1,5 +1,6 @@
 ---
 title: Asennus ja määritys
+title_meta: 'Webswing setup: run a Swing app in a web page'
 sidebar_position: 2
 description: >-
   Asenna Webswing-palvelin, rekisteröi Swing-sovellus hallintakonsolissa ja

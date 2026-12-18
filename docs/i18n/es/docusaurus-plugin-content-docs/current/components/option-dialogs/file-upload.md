@@ -1,5 +1,6 @@
 ---
 title: Carga de archivos
+title_meta: Java upload dialog with type and size limits
 sidebar_position: 20
 description: >-
   Captura archivos cargados por el cliente con FileUploadDialog y obtén un

@@ -1,5 +1,6 @@
 ---
 title: AI-assistent
+title_meta: 'craftforJ AI assistant: steps, approvals and models'
 sidebar_position: 7
 description: >-
   Een codeeragent die in je draaiende webforJ-app werkt, vrij Java schrijft met

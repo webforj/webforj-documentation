@@ -1,6 +1,7 @@
 ---
 sidebar_position: 8
 title: Oberflächen
+title_meta: Surface tokens for Java web app styling
 description: >-
   Gestalten Sie eine UI-Hierarchie mit drei modusabhängigen
   DWC-Oberflächentokens für Seitenhintergründe, Karten sowie Popovers oder

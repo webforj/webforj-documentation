@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Suojaus
+title_meta: 'Java route security: authentication and roles'
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: >-

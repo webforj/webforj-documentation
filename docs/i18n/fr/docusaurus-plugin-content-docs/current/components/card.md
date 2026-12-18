@@ -1,5 +1,6 @@
 ---
 title: Card
+title_meta: 'Java card layout with header, body and footer'
 sidebar_position: 17
 description: >-
   Regroupez les contenus et actions associés avec le composant Card, y compris

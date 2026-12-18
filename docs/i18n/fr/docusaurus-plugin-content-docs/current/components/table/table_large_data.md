@@ -1,6 +1,7 @@
 ---
 sidebar_position: 25
 title: Grands ensembles de données
+title_meta: Java table virtual scrolling for large data sets
 slug: data
 description: >-
   Gérez efficacement les grands jeux de données de Table grâce au défilement

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Assets importeren
+title_meta: Add CSS and JavaScript files to a Java web app
 description: >-
   Koppel JavaScript en CSS aan webforJ-componenten of de app met de annotaties
   JavaScript, InlineJavaScript, StyleSheet en InlineStyleSheet.

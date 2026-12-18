@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Navigointivirta
+title_meta: Secured navigation flow in webforJ
 description: >-
   Seuraa, miten RouteSecurityObserver sieppaa navigoinnin, ajaa arvioijat ja
   ohjaa käyttäjät uudelleen ennen näkymän renderöintiä.

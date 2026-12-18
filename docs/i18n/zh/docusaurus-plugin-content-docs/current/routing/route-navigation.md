@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: 路由导航
+title_meta: Navigate between pages in a Java web app
 description: 使用 Router.navigate 以编程方式触发客户端导航、传递参数，并在不重新加载页面的情况下切换视图。
 sidebar_class_name: updated-content
 _i18n_title_hash: c5ea3746fbe3df3509bcb240f3fb6699

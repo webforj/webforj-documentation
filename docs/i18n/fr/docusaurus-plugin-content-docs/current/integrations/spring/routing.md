@@ -1,5 +1,6 @@
 ---
 title: Routage avec Spring
+title_meta: Inject Spring beans into Java web views
 sidebar_label: Routage
 sidebar_position: 15
 description: >-

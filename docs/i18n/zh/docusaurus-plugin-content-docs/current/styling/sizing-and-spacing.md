@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: 尺寸与间距
+title_meta: Sizing and spacing tokens in webforJ
 description: 使用 DWC 基于 rem 的尺寸和间距 CSS 变量，在各类布局中统一组件尺寸与间距尺度。
 _i18n_title_hash: c90e72ac432a0d05b25985d0532144c9
 _i18n_description_hash: ce424529b081c0661f49736ded38b9d4

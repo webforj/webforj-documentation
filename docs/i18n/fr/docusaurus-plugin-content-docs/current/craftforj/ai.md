@@ -1,5 +1,6 @@
 ---
 title: Assistant IA
+title_meta: 'craftforJ AI assistant: steps, approvals and models'
 sidebar_position: 7
 description: >-
   Un agent de codage dans votre application webforJ en cours d’exécution écrit

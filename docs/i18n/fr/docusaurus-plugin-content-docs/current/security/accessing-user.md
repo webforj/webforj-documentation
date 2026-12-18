@@ -1,5 +1,6 @@
 ---
 title: Accès à l'utilisateur
+title_meta: Get the current Spring Security user in a Java UI
 sidebar_position: 4
 description: >-
   Accédez à l’utilisateur connecté, aux rôles et aux autorités depuis le

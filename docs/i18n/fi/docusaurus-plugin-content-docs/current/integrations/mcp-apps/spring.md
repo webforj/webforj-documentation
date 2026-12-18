@@ -1,5 +1,6 @@
 ---
 title: Spring Boot MCP-sovellukset
+title_meta: Build an MCP App with Spring Boot and Spring AI
 sidebar_position: 5
 description: >-
   Julkaise reititetty webforJ-näkymä MCP-sovelluksena Spring AI MCP -palvelimen

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Tests avec Playwright
+title_meta: Playwright Java tests with JUnit for web apps
 description: >-
   Pilotez une application webforJ depuis JUnit avec l’API Java de Playwright
   pour remplir des champs, cliquer sur des boutons et vérifier le résultat dans

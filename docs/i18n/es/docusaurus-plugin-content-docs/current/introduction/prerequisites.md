@@ -1,5 +1,6 @@
 ---
 title: Requisitos previos
+title_meta: Prerequisites for webforJ development
 description: >-
   Qué necesita un entorno de desarrollo de webforJ: un JDK de Java 21 o
   superior, Maven o Gradle y un editor compatible con Java.

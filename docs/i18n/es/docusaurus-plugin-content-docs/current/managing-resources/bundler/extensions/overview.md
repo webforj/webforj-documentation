@@ -1,5 +1,6 @@
 ---
 title: Extensiones
+title_meta: 'Bundler extensions in webforJ: bun.config.ts setup'
 hide_giscus_comments: true
 description: >-
   Entiende cómo una extensión del empaquetador aporta un compilador, las tres

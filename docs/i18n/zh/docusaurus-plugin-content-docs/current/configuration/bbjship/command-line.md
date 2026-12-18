@@ -1,5 +1,6 @@
 ---
 title: 命令行
+title_meta: BBjShip command line reference
 sidebar_position: 7
 description: 管理员在 BBj 机器上运行的 bbjship 命令，用于管理部署端点、已部署应用、开发运行实例和 BBjServices。
 _i18n_title_hash: 660d3da18fc989381d42918e74f47399

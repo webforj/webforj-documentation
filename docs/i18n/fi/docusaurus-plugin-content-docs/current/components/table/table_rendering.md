@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Renderöinti
+title_meta: 'Java table cell renderers: badges, icons, links'
 slug: rendering
 description: >-
   Muuta Table-solut tekstiksi, tunnisteiksi, kuvakkeiksi, linkeiksi tai

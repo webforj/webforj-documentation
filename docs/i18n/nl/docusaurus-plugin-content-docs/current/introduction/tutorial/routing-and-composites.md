@@ -1,5 +1,6 @@
 ---
 title: Routing en Composites
+title_meta: 'Tutorial: routing and composites'
 sidebar_position: 4
 description: >-
   Tutorialstap 3: verplaats de UI naar een eigen pagina, voeg een pagina voor

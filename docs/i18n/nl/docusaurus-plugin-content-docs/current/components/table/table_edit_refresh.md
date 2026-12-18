@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: Bewerken en vernieuwen
+title_meta: Edit Java table rows and refresh the data
 slug: refreshing
 description: >-
   Bewerk tabelrijen door de gebonden Repository aan te passen en roep commit aan

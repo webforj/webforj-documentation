@@ -1,5 +1,6 @@
 ---
 title: Agent-vaardigheden
+title_meta: Agent Skills for webforJ AI coding
 sidebar_position: 10
 description: >-
   Installeer Agent Skills zodat AI-codeerassistenten de workflows van webforJ

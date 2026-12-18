@@ -1,5 +1,6 @@
 ---
 title: Modernisointitutoriaali
+title_meta: 'Modernize a Java Swing app for the web: tutorial'
 sidebar_position: 4
 description: >-
   Modernisoi Swing-asiakashallintasovellus vaihe vaiheelta upottamalla se

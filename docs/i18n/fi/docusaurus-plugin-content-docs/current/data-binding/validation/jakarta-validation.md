@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Jakarta-validointi
+title_meta: Jakarta Bean Validation in a Java web form
 description: >-
   Käytä Jakarta Bean Validation -annotaatioita bean-ominaisuuksiin ja ota
   JakartaValidator käyttöön BindingContextissä kieli- ja alueasetukset

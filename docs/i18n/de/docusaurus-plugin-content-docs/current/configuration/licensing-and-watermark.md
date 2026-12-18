@@ -1,5 +1,6 @@
 ---
 title: Lizenzierung und Wasserzeichen
+title_meta: webforJ licensing and watermark
 sidebar_position: 45
 description: >-
   Beantragen Sie ein webforJ-Testzertifikat und legen Sie certificate.bls im

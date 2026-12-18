@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Kolommen
+title_meta: 'Java table columns: size, pin, move and hide'
 slug: columns
 description: >-
   Definieer Table-kolommen met labels, waardeleveranciers, zichtbaarheid,

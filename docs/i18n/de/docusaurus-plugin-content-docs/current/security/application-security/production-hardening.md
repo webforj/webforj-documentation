@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Produktions-Härtung
+title_meta: Harden a Java web app for production
 description: >-
   Praktische Schritte für den sicheren Betrieb einer webforJ-App in der
   Produktion – von Transportverschlüsselung und Abhängigkeitspflege bis zu

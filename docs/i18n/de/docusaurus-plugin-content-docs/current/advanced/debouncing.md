@@ -1,6 +1,7 @@
 ---
 sidebar_position: 21
 title: Entprellung
+title_meta: Java debounce for search as you type and autosave
 slug: debouncing
 description: >-
   Verzögern Sie Aktionen, bis sich die Aktivität beruhigt hat – mit der Klasse

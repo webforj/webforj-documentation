@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Menaces courantes
+title_meta: 'Prevent XSS, CSRF and SQL injection in Java'
 description: >-
   Menaces web courantes (XSS, CSRF, injection SQL) dans webforJ : ce que le
   framework prend en charge et ce qui reste de votre responsabilité.

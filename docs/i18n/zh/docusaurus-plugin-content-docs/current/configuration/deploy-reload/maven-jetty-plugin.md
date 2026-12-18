@@ -1,5 +1,6 @@
 ---
 title: Jetty
+title_meta: Jetty Maven plugin for webforJ apps
 sidebar_position: 40
 description: 使用 Maven Jetty 插件在内嵌 Jetty 服务器上运行 webforJ 应用，并在开发过程中启用实时重载和热替换。
 _i18n_title_hash: 95dd2e7e150f2e8a04c35a78cb15b3e5
