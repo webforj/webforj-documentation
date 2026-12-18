@@ -18,7 +18,7 @@ Matthew Hawkins:
 Ben Brennan:
   name: Ben Brennan
   image_url: /img/authors/bbrennan.jpg
-  title: Technical Writer
+  title: Lead Technical Writer
   page: true
   socials:
     github: bbrennanbasis
@@ -34,7 +34,6 @@ Eric Handtke:
 Garrison Osteen:
   name: Garrison Osteen
   image_url: /img/authors/gosteen.jpg
-  title: Lead Technical Writer
   page: true
   socials:
     github: gosteenBASIS
