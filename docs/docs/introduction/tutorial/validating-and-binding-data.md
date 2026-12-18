@@ -29,9 +29,9 @@ Running the app automatically opens a new browser at `http://localhost:8080`.
 
 ## Defining validation rules {#defining-validation-rules}
 
-Developing an app with editable data should include validation. Validation checks help maintain meaningful and accurate user-submitted data. If left unchecked, it could lead to issues, so it’s important to catch the kinds of errors users can make when filling out a form in real time.
+Developing an app with editable data should include validation. Validation checks help maintain meaningful and accurate user-submitted data. If left unchecked, it could lead to issues, so it's important to catch the kinds of errors users can make when filling out a form in real time.
 
-Since what’s considered valid can differ between properties, you'll need to define what makes each property valid and inform the user if there's something that's invalid. Fortunately, you can easily do this with [Jakarta Validation](https://beanvalidation.org). Jakarta validation allows you to add constraints to properties as annotations.
+Since what's considered valid can differ between properties, you'll need to define what makes each property valid and inform the user if there's something that's invalid. Fortunately, you can easily do this with [Jakarta Validation](https://beanvalidation.org). Jakarta validation allows you to add constraints to properties as annotations.
 
 This tutorial uses two Jakarta annotations, `@NotEmpty` and `@Pattern`. `@NotEmpty` checks for null and empty strings, while `@Pattern` checks if the property matches a regular expression that you set. Both annotations allow you to add a message to display when the property becomes invalid.
 
@@ -143,7 +143,7 @@ See the [Jakarta Bean Validation constraints reference](https://jakarta.ee/speci
 
 ## Binding the fields {#binding-the-fields}
 
-To use the validation checks in `Customer` for the UI in `FormView`, you’ll make a `BindingContext` for data binding. Before data binding, each field in `FormView` required an event listener to sync with a Spring entity `Customer` manually. Creating a `BindingContext` in `FormView` binds and automatically syncs the `Customer` data model to the UI components.
+To use the validation checks in `Customer` for the UI in `FormView`, you'll make a `BindingContext` for data binding. Before data binding, each field in `FormView` required an event listener to sync with a Spring entity `Customer` manually. Creating a `BindingContext` in `FormView` binds and automatically syncs the `Customer` data model to the UI components.
 
 ### Creating a `BindingContext` {#creating-a-bindingcontext}
 
@@ -213,7 +213,7 @@ TextField firstNameField = new TextField("First Name");
 
 ### Reading data in the `fillForm()` method {#reading-data-in-the-fillForm()-method}
 
-Previously, in the `fillForm()` method, you initialized each component's value by manually retrieving the data from the `Customer` copy. But now, since you’re using a `BindingContext`, you can use the `read()` method. This method fills each bound component with the associated property from the data in the `Customer` copy.
+Previously, in the `fillForm()` method, you initialized each component's value by manually retrieving the data from the `Customer` copy. But now, since you're using a `BindingContext`, you can use the `read()` method. This method fills each bound component with the associated property from the data in the `Customer` copy.
 
 In the `fillForm()` method, replace the `setValue()` methods with `read()`:
 
@@ -347,6 +347,46 @@ public class FormView extends Composite<Div> implements WillEnterObserver {
 </ExpandableCode>
 <!-- vale on -->
 
+## Optional form checkpoint {#check-the-form-with-ai}
+
+With the completed form running, use craftforJ to inspect the fields and their layout. Resize the browser to check the `ColumnsLayout` at narrow and wide widths. If labels or spacing need adjustment, preview a supported property edit, then [review and apply it](/docs/craftforj/source-changes) to keep it.
+
+For a review of the binding logic, ask Claude Code:
+
+> Explain how this webforJ FormView binds Customer properties, loads a customer's values, and validates before saving. Trace BindingContext, fillForm(), and submitCustomer() in the current source. Identify which validation rules apply to each field, using the webforJ documentation. Don't change the code.
+
+Test a submission that violates one of your declared rules and check the validation feedback and submit button state. Then enter valid values and save. Repeat with an existing customer to check that validation and saving work for both paths.
+
+## Testing validation and binding {#testing-with-testbed}
+
+The [step 5 test](https://github.com/webforj/webforj-tutorial/blob/testbed/5-validating-and-binding-data/src/test/java/com/webforj/tutorial/CustomerValidationTest.java) uses the same Spring, test profile, route registration, and transaction annotations as the previous step. After navigating to `FormView`, it enters an invalid first name and checks both the field and submit button:
+
+```java title="CustomerValidationTest.java (excerpt)"
+long before = customers.getTotalCustomersCount();
+context.navigate(FormView.class);
+var firstName = ComponentLocator.of(TextField.class).byLabel("First Name").locate();
+var submit = ComponentLocator.of(Button.class).byText("Submit").locate();
+
+UserInteraction.type(firstName, "123");
+UserInteraction.type(ComponentLocator.of(TextField.class).byLabel("Last Name").locate(), "Hopper");
+verifyThat(firstName).isInvalid();
+verifyThat(submit).isDisabled();
+assertEquals(before, customers.getTotalCustomersCount());
+
+UserInteraction.type(firstName, "Grace");
+UserInteraction.type(ComponentLocator.of(TextField.class).byLabel("Company").locate(), "Compiler Systems");
+UserInteraction.selectKey(ComponentLocator.of(ChoiceBox.class).byLabel("Country").locate(), Country.USA);
+verifyThat(firstName).isValid();
+verifyThat(submit).isEnabled();
+UserInteraction.click(submit);
+
+assertEquals(before + 1, customers.getTotalCustomersCount());
+```
+
+The first assertions check the validation state without submitting invalid data. Correcting the name makes the field valid and enables submission. The complete test then reads the saved customer through `CustomerRepository` and checks the last name, company, and country, verifying that binding transferred the field values into the entity.
+
+Run `mvn test` from this step's directory using the [testing setup](/docs/introduction/tutorial/project-setup#testbed-setup). Continue checking the responsive form layout in a browser; these assertions check the Java component state and saved data.
+
 ## Next step {#next-step}
 
-The next step, [Integrating an App Layout](/docs/introduction/tutorial/integrating-an-app-layout), focuses on using an `AppLayout` to add a side menu that’s available for users on both the customer table and customer form pages. You’ll also learn about another layout tool, the `FlexLayout` component.
+The next step, [Integrating an App Layout](/docs/introduction/tutorial/integrating-an-app-layout), focuses on using an `AppLayout` to add a side menu that's available for users on both the customer table and customer form pages. You'll also learn about another layout tool, the `FlexLayout` component.

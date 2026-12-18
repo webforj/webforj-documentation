@@ -4,7 +4,7 @@ sidebar_position: 7
 description: "Tutorial step 6: bring the app together in one layout with AppLayout, AppNav, FlexLayout and route outlets, close to the SideMenu archetype."
 ---
 
-In this step, you'll pull all the parts of your app into a cohesive app layout. By the end of this step, your app’s structure will closely resemble the [SideMenu archetype](/docs/building-ui/archetypes/sidemenu), and you’ll have a better understanding of how the following components and concepts work:
+In this step, you'll pull all the parts of your app into a cohesive app layout. By the end of this step, your app's structure will closely resemble the [SideMenu archetype](/docs/building-ui/archetypes/sidemenu), and you'll have a better understanding of how the following components and concepts work:
 
 - [`FlexLayout`](/docs/components/flex-layout)
 - [Route Outlets](/docs/routing/route-hierarchy/route-outlets)
@@ -27,10 +27,10 @@ Running the app automatically opens a new browser at `http://localhost:8080`.
 ## Creating a reusable component {#creating-a-reusable-component}
 
 In a previous step, [Routing and Composites](/docs/introduction/tutorial/routing-and-composites), you created two composite components that contained the content of the customer table and the customer form.
-As part of this step, you’ll create a smaller, reusable composite component to display the app’s name inside the side menu and an about page. If you decide to change the app’s name in the future, you’d only need to update it in this component.
+As part of this step, you'll create a smaller, reusable composite component to display the app's name inside the side menu and an about page. If you decide to change the app's name in the future, you'd only need to update it in this component.
 
-In `src/main/java/com/webforj/tutorial/components`, create a class called `AppTitle`. The bound component for `AppTitle` will be a `FlexLayout`, a container component that’s used throughout this step to show you how to make more complex layouts.
-For this `FlexLayout`, you’ll arrange the items’ direction and the spacing between items. That’s done by using the `setDirection()` and `setSpacing()` methods respectively.
+In `src/main/java/com/webforj/tutorial/components`, create a class called `AppTitle`. The bound component for `AppTitle` will be a `FlexLayout`, a container component that's used throughout this step to show you how to make more complex layouts.
+For this `FlexLayout`, you'll arrange the items' direction and the spacing between items. That's done by using the `setDirection()` and `setSpacing()` methods respectively.
 
 ```java title='AppTitle.java'
 // Make the bound component a FlexLayout
@@ -123,7 +123,7 @@ The first place to add the newly created `AppTitle` component will be an about p
 
 The goal is center the content of the about page using the `FlexLayout`. The `FlexLayout` component follows the [CSS flexbox layout model](https://css-tricks.com/snippets/css/a-guide-to-flexbox/). Methods for the `FlexLayout`, like the ones used earlier to orient the items into a column, are different ways to arrange the items.
 
-The methods for arranging items in a `FlexLayout` use a relative directional system. Instead of thinking about the horizontal and vertical axes, it’s better to think about the axis parallel to the items as the main axis, and the axis perpendicular to the items as the cross axis.
+The methods for arranging items in a `FlexLayout` use a relative directional system. Instead of thinking about the horizontal and vertical axes, it's better to think about the axis parallel to the items as the main axis, and the axis perpendicular to the items as the cross axis.
 
 Setting both the `FlexJustifyContent` and the `FlexAlignment` properties to `CENTER` will center the items along both the main and cross axes in the `FlexLayout`, and making the `FlexLayout` take up the entirety of its parent container makes it centered on the page.
 
@@ -147,8 +147,8 @@ To help visualize how the different methods work, take a look at the blog post [
 
 ### Adding resources {#adding-resources}
 
-One of the items that’ll go inside the centered `FlexLayout` is an image. For this tutorial, you can view and download the [about page's image](https://github.com/webforj/webforj-tutorial/tree/main/6-integrating-an-app-layout/src/main/resources/static/images/Files.svg) on GitHub.
-Once downloaded, add it to your project’s static folder in `src/main/resources/static/images` and name it `Files.svg`.
+One of the items that'll go inside the centered `FlexLayout` is an image. For this tutorial, you can view and download the [about page's image](https://github.com/webforj/webforj-tutorial/tree/main/6-integrating-an-app-layout/src/main/resources/static/images/Files.svg) on GitHub.
+Once downloaded, add it to your project's static folder in `src/main/resources/static/images` and name it `Files.svg`.
 
 Putting this image in the static folder allows you to
 reference it using the [Webserver protocol](/docs/managing-resources/assets-protocols#the-webserver-protocol). Then, you can use it inside your app as an HTML element, like so:
@@ -161,9 +161,9 @@ private Img fileImg = new Img("ws://images/Files.svg");
 
 Like the two existing app pages, the about page will be a routable view. In `src/main/java/com/webforj/tutorial/views`, add a class named `AboutView`. Use a `FlexLayout` for the bound component, as you did for `AppTitle`.
 
-Since you’ve named the class `AboutView`, there’s no need to give a custom value for the URL mapping; this page renders at `http://localhost:8080/about` by default.
+Since you've named the class `AboutView`, there's no need to give a custom value for the URL mapping; this page renders at `http://localhost:8080/about` by default.
 
-Here’s what it looks like when you use the concepts from the previous steps with the newly created components to create a new view with centered content:
+Here's what it looks like when you use the concepts from the previous steps with the newly created components to create a new view with centered content:
 
 ```java title='AboutView.java'
 @Route()
@@ -185,13 +185,13 @@ public class AboutView extends Composite<FlexLayout> {
 
 ## Creating the `Layout` route {#creating-the-layout-route}
 
-It’s briefly mentioned in the [Routing and Composites](/docs/introduction/tutorial/routing-and-composites) step, but there are two [route types](/docs/routing/route-hierarchy/route-types). `MainView`, `FormView`, and `AboutView` are all `View` routes, while the route type you’ll use to create the side menu of the app is a `Layout` route.
+It's briefly mentioned in the [Routing and Composites](/docs/introduction/tutorial/routing-and-composites) step, but there are two [route types](/docs/routing/route-hierarchy/route-types). `MainView`, `FormView`, and `AboutView` are all `View` routes, while the route type you'll use to create the side menu of the app is a `Layout` route.
 
 Layout routes wrap child views and allow certain UI parts to persist across views, like a side menu. In `src/main/java/com/webforj/tutorial/layouts`, create a class called `MainLayout`.
 
 ### Route outlets {#route-outlets}
 
-Like the view routes, `MainLayout` needs a `@Route` annotation. However, because it has `Layout` as a suffix and layout routes don’t contribute to the URL, this annotation doesn’t need any arguments.
+Like the view routes, `MainLayout` needs a `@Route` annotation. However, because it has `Layout` as a suffix and layout routes don't contribute to the URL, this annotation doesn't need any arguments.
 
 ```java title="MainLayout.java" {1}
 @Route
@@ -203,7 +203,7 @@ public class MainLayout {
 }
 ```
 
-The app knows which views to render inside `MainLayout` by declaring the layout class as the [route outlet](/docs/routing/route-hierarchy/route-outlets) in each view. The previous steps only have a `value` property set in the `@Route` annotations, so now you’ll need to explicitly state what the `value` and `outlet` properties are for the view classes.
+The app knows which views to render inside `MainLayout` by declaring the layout class as the [route outlet](/docs/routing/route-hierarchy/route-outlets) in each view. The previous steps only have a `value` property set in the `@Route` annotations, so now you'll need to explicitly state what the `value` and `outlet` properties are for the view classes.
 
 <!-- vale Google.Quotes = NO -->
 <Tabs>
@@ -238,13 +238,13 @@ Now that your app renders the views inside `MainLayout`, you can choose where th
 For many webforJ containers, using the `add()` methods adds UI components to the main content area. In the `AppLayout` component, there are multiple areas for adding UI components, each in a separate slot.
 By marking `MainLayout` as a layout route and setting its bound component as a `AppLayout`, views automatically render in the main content slot.
 
-In this step, you’ll use the `drawer-title` and `drawer` slots to create a side menu, and the `header` slot to display which page the user’s on and a toggle for the side menu.
+In this step, you'll use the `drawer-title` and `drawer` slots to create a side menu, and the `header` slot to display which page the user's on and a toggle for the side menu.
 
 ### Making a side menu {#making-a-side-menu}
 
-When there’s enough screen room on the device, the `AppLayout` component displays a drawer. This is where you’ll add the `AppTitle` again and items that’ll allow users to navigate the app.
+When there's enough screen room on the device, the `AppLayout` component displays a drawer. This is where you'll add the `AppTitle` again and items that'll allow users to navigate the app.
 
-By default, `AppLayout` doesn’t show a drawer header, but using the `setDrawerHeaderVisible()` method allows you to show items that are inside the `drawer-title` slot, which will be the `AppTitle` with its subtitle shown.
+By default, `AppLayout` doesn't show a drawer header, but using the `setDrawerHeaderVisible()` method allows you to show items that are inside the `drawer-title` slot, which will be the `AppTitle` with its subtitle shown.
 
 ```java
 private AppLayout appLayout = new AppLayout();
@@ -404,7 +404,7 @@ As mentioned previously, the only change to `FormView` was to the `@Route` annot
 
 ## Updating `MainView` {#updating-main-view}
 
-For `MainView`, you’ll change the bound component from a `Div` to a `FlexLayout`. This allows you to center the table, while also moving specific components inside the layout. Using the `setItemAlignment()` method lets you pick a component in the layout and move it, so you can keep the table centered while anchoring the add customer button to the top right of the layout.
+For `MainView`, you'll change the bound component from a `Div` to a `FlexLayout`. This allows you to center the table, while also moving specific components inside the layout. Using the `setItemAlignment()` method lets you pick a component in the layout and move it, so you can keep the table centered while anchoring the add customer button to the top right of the layout.
 
 ```java
 // Change the bound component to a FlexLayout
@@ -494,3 +494,37 @@ public class MainView extends Composite<FlexLayout> {
 
 </ExpandableCode>
 <!-- vale on -->
+
+## Optional: review the app shell with craftforJ {#review-the-app-shell-with-craftforj}
+
+With the completed app running, open [craftforJ](/docs/craftforj) and select the header and side menu. Follow their parents in the component tree to see how `AppLayout` contains the routed views. Inspect editable layout properties and preview a small spacing adjustment where supported.
+
+In the [Theme tab](/docs/craftforj/theme#adjusting-a-theme), try a palette or typography adjustment and check its effect on the table, customer form, and about page. Property edits use the [source change review](/docs/craftforj/source-changes); theme previews are saved separately to your stylesheet as described in [Saving a theme](/docs/craftforj/theme#saving-a-theme). Review the resulting project diff before keeping either kind of change.
+
+For a final source review, ask Claude Code:
+
+> Review the completed webforJ customer app after the AppLayout changes. Trace navigation between the customer table, add/edit form, and about page. Check that the layout changes preserve route parameters, customer binding, validation, and submit/cancel behavior. Use the webforJ documentation and report findings before making changes.
+
+Navigate through all three views, add a customer, and edit that customer. Check the layout at narrow and wide browser widths and verify that any saved visual changes remain after restarting the app.
+
+## Testing the app layout {#testing-with-testbed}
+
+With the completed app, use the [step 6 test](https://github.com/webforj/webforj-tutorial/blob/testbed/6-integrating-an-app-layout/src/test/java/com/webforj/tutorial/ApplicationLayoutTest.java) to check navigation within the shared layout. This test uses `@WebforjTest(app = Application.class)` with `@SpringBootTest`, `@ActiveProfiles("test")`, and `@Transactional`. Starting the app includes the routes discovered by `@Routify` and their `MainLayout` outlet.
+
+```java title="ApplicationLayoutTest.java (excerpt)"
+context.navigate(MainView.class);
+var layout = ComponentLocator.of(MainLayout.class).locate();
+verifyThat(ComponentLocator.of(H1.class).within(layout).locate()).hasText("Customer Table");
+
+UserInteraction.click(ComponentLocator.of(AppNavItem.class).byText("About").locate());
+verifyThat(ComponentLocator.of(H1.class).within(layout).locate()).hasText("About");
+verifyThat(layout).isAttached();
+
+UserInteraction.click(ComponentLocator.of(AppNavItem.class).byText("Dashboard").locate());
+verifyThat(ComponentLocator.of(H1.class).within(layout).locate()).hasText("Customer Table");
+verifyThat(ComponentLocator.of(Table.class).locate()).isAttached();
+```
+
+`within(layout)` scopes the heading locator to the shared layout. Clicking **About** changes that heading while the same layout remains attached. Clicking **Dashboard** restores the customer heading and table.
+
+Run `mvn test` from this step's directory using the [testing setup](/docs/introduction/tutorial/project-setup#testbed-setup). This checks route and component behavior; use the running app to check the header, drawer, theme, and responsive layout in a browser.
