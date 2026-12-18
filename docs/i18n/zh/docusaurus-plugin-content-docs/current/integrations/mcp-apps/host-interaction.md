@@ -1,5 +1,6 @@
 ---
 title: 使用 MCP 客户端
+title_meta: Work with the MCP client from Java
 sidebar_position: 25
 description: 让已渲染的 webforJ MCP App 与客户端协同工作：向对话发送消息、让模型及时了解情况、离开嵌入视图并跟踪变更。
 _i18n_title_hash: 24fff6ea770815c5a817375183dc0393

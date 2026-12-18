@@ -1,5 +1,6 @@
 ---
 title: Install Plugin
+title_meta: "webforJ install plugin options for BBjServices"
 sidebar_position: 3
 displayed_sidebar: documentationSidebar
 description: Configure the webforJ install Maven plugin with deploy URL, class name, publish name, and debug flags for BBjServices deployments.

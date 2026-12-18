@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 测试
+title_meta: 'Java web app testing: unit, browserless and E2E'
 description: 结合 JUnit 单元测试与 Selenium 或 Playwright 端到端测试，验证 webforJ 组件、逻辑和完整用户流程。
 hide_table_of_contents: true
 hide_giscus_comments: true

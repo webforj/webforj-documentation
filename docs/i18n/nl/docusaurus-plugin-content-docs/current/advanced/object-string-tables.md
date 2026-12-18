@@ -1,5 +1,6 @@
 ---
 title: Object- en string-tabellen
+title_meta: Store objects app-wide or per session in Java
 sidebar_position: 45
 description: >-
   Sla gedeelde Java-objecten en tekenreekswaarden app-breed of per HTTP-sessie

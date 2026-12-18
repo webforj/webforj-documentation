@@ -1,5 +1,6 @@
 ---
 title: 应用更改
+title_meta: Apply source changes with craftforJ
 sidebar_position: 4
 sidebar_class_name: new-content
 description: 以差异形式查看你在 craftforJ 中所做的更改，选择每项更改的写入位置，并将其应用到 Java 源代码中。

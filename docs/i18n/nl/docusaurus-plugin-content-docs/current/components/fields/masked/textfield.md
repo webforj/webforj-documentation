@@ -1,5 +1,6 @@
 ---
 title: MaskedTextField
+title_meta: 'Java text input mask for IDs, codes and phones'
 sidebar_position: 15
 description: >-
   Dwing invoer in een vast tekstformaat af met MaskedTextField, met maskertekens

@@ -1,5 +1,6 @@
 ---
 title: MCP-sovelluksen määrittäminen
+title_meta: Configure an MCP App in webforJ
 sidebar_position: 30
 description: >-
   Määritä MCP App tiedostossa application.properties tai webforj.conf:

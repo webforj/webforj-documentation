@@ -1,5 +1,6 @@
 ---
 title: Browser History
+title_meta: "Control browser history and the URL from Java"
 sidebar_position: 30
 description: Navigate, push, and replace browser history entries from Java to control back, forward, and URL state without page reloads.
 ---

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Trigger
+title_meta: Validate Java form fields on change or on blur
 description: >-
   Legen Sie fest, wann webforJ Bindings validiert: automatische Validierung ein-
   oder ausschalten, ValueChangeMode verwenden oder manuell erneut validieren.

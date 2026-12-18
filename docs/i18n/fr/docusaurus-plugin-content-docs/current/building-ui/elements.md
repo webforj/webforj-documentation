@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Éléments
+title_meta: Use HTML tags and custom elements in Java
 description: >-
   Intégrez des balises HTML brutes et des composants web personnalisés dans
   webforJ avec la classe Element pour ajouter des enfants, définir le contenu et

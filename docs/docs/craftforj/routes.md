@@ -1,5 +1,6 @@
 ---
 title: Routes
+title_meta: "Browse app routes with craftforJ"
 sidebar_position: 5
 description: See every registered route in a running webforJ app, navigate to it from craftforJ, and change the access rules declared on it.
 ---

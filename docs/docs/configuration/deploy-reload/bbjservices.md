@@ -1,5 +1,6 @@
 ---
 title: BBjServices
+title_meta: "Live reload and hotswap with BBjServices"
 sidebar_position: 45
 sidebar_class_name: new-content
 description: Set up live reload and hotswap for a webforJ app that runs in the BBjServices of your own machine through BBjShip.

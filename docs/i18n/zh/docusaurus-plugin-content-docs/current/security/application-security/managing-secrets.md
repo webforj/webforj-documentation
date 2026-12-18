@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: 密钥管理
+title_meta: Keep passwords and API keys out of Java code
 description: 在运行时解析数据库密码、API 密钥和其他机密，避免将它们存放在 webforJ 源代码树和配置文件中。
 _i18n_title_hash: 5b750c6625464d4376d77d8495173d45
 _i18n_description_hash: 8d59287c4a268f383d320a083ca67267

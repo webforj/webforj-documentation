@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Understanding Components
+title_meta: "Component fundamentals in webforJ"
 description: Understand the webforJ component hierarchy, composition over inheritance, lifecycle stages, and concern interfaces before building custom components.
 ---
 

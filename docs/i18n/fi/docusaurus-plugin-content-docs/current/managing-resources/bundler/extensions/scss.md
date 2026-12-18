@@ -1,5 +1,6 @@
 ---
 title: SCSS ja Sass
+title_meta: Compile SCSS and Sass in a Java web app
 sidebar_position: 30
 description: >-
   Käännä SCSS tai Sass CSS:ksi webforj-scss-laajennuksella, sido luokka

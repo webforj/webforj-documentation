@@ -1,5 +1,6 @@
 ---
 title: Leer
+title_meta: Blank archetype for a new webforJ app
 description: >-
   Erstelle mit dem Blank-Archetyp ein minimales webforJ-Projekt, um deine
   App-Struktur ohne vordefinierte Komponenten von Grund auf aufzubauen.

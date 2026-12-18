@@ -1,5 +1,6 @@
 ---
 title: FlexLayout
+title_meta: "Java flexbox layout: rows, columns and wrapping"
 sidebar_position: 45
 description: Arrange children in rows or columns with the FlexLayout component, controlling direction, justification, alignment, wrapping, and growth.
 ---

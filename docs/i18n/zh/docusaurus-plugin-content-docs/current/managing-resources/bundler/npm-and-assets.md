@@ -1,5 +1,6 @@
 ---
 title: 包与资源
+title_meta: Use npm packages and CSS assets in a Java web app
 sidebar_position: 30
 description: 声明 npm 包、直接从包中加载模块、安装仅用于构建的依赖、利用 tree shaking，并从组件入口导入 CSS 和资源。
 _i18n_title_hash: cac008272dedd4c9bdc7860f88782b1e

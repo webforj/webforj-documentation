@@ -1,5 +1,6 @@
 ---
 title: Befehlszeile
+title_meta: BBjShip command line reference
 sidebar_position: 7
 description: >-
   bbjship-Befehle, die BBj-Administratoren auf dem BBj-Rechner zur Verwaltung

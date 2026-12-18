@@ -1,5 +1,6 @@
 ---
 title: ColumnsLayout
+title_meta: Responsive multi-column grid layout in Java
 sidebar_position: 25
 description: >-
   Ordnen Sie untergeordnete Komponenten mit der ColumnsLayout-Komponente anhand

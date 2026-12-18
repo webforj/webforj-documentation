@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Descargando archivos
+title_meta: Download a file in the browser from Java
 description: >-
   Inicia descargas en el cliente desde webforJ mediante los métodos de descarga
   de Page, que aceptan flujos de entrada, matrices de bytes, archivos o rutas de

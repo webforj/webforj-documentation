@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Options-Dialoge
+title_meta: JOptionPane-style dialogs for Java web apps
 hide_giscus_comments: true
 description: >-
   Erstellen Sie modale Dialoge in webforJ, die die Serverausführung blockieren,

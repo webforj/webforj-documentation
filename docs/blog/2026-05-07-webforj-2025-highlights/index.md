@@ -1,6 +1,6 @@
 ---
 title: "A year of webforJ, in one video"
-description: A short walkthrough of the biggest features from the 25.x cycle and the Design System 2.0 refresh in 26.00.
+description: "Watch a short video of the biggest webforJ 25.x features, from new components to smarter AI tooling, and the Design System 2.0 refresh in version 26.00."
 slug: webforj-2025-highlights
 date: 2026-05-07
 authors: Matthew Hawkins

@@ -1,5 +1,6 @@
 ---
 title: JBang
+title_meta: Run a Java web app from one file with JBang
 sidebar_position: 15
 description: >-
   Ejecuta aplicaciones webforJ como scripts JBang de un solo archivo, sin Maven,

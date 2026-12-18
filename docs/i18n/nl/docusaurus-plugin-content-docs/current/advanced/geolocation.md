@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Geolocatie
+title_meta: Get the user's geolocation in a Java web app
 description: >-
   Vraag de geografische positie van het apparaat op en volg deze met de klasse
   Geolocation, met instellingen voor hoge nauwkeurigheid, time-out en maximale

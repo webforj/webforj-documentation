@@ -1,9 +1,10 @@
 ---
 title: 页面可见性
+title_meta: Detect when a browser tab is hidden from Java
 sidebar_position: 32
-description: 检测承载应用的标签页在前台与后台之间切换，并在 Java 中作出响应。
+description: 使用 getVisibilityState 和可见性变化监听器，在 Java 中检测用户切换到其他浏览器标签页、最小化窗口或返回页面的行为。
 _i18n_title_hash: 81265a8a403fe0ab7cad1d253e17af5b
-_i18n_description_hash: 321fc422134e216464334627cf977f82
+_i18n_description_hash: 033d50aa60a8158aab7eedfe4e059fb9
 _i18n_hash: 8382d0314f6143663c03e11409de08d5
 ---
 <DocChip chip='since' label='26.01' />

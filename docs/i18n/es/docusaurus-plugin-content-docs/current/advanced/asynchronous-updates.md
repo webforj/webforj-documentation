@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 55
 title: Actualizaciones asíncronas
+title_meta: Update a Java web UI from a background thread
 description: >-
   Ejecuta tareas en segundo plano fuera del hilo de la interfaz y envía
   actualizaciones de forma segura a los componentes de webforJ con

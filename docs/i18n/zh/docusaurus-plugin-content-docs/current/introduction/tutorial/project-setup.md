@@ -1,5 +1,6 @@
 ---
 title: 项目设置
+title_meta: 'Tutorial: webforJ project setup'
 sidebar_position: 1
 description: 从源代码、startforJ 或命令行获取 webforJ 教程项目，了解其结构和配置，并运行每个步骤中的应用。
 _i18n_title_hash: 2876afc7fdfa9650513dfc9a2ffb3a93

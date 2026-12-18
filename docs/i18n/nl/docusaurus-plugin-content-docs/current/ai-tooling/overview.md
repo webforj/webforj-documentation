@@ -1,5 +1,6 @@
 ---
 title: webforJ AI-plug-in
+title_meta: 'AI plugin for Claude Code, Copilot and Cursor'
 sidebar_position: 1
 slug: /ai-tooling
 description: >-

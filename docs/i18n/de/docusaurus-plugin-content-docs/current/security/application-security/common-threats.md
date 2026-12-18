@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Häufige Bedrohungen
+title_meta: 'Prevent XSS, CSRF and SQL injection in Java'
 description: >-
   Wie gängige Webbedrohungen wie Cross-Site-Scripting (XSS),
   Cross-Site-Request-Forgery (CSRF) und SQL-Injection eine webforJ-Anwendung

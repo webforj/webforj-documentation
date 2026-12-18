@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Komponenten verstehen
+title_meta: Component fundamentals in webforJ
 description: >-
   Verstehen Sie die webforJ-Komponenten-Hierarchie, das Kompositionsprinzip
   statt Vererbung, Lebenszyklusphasen und Schnittstellen für

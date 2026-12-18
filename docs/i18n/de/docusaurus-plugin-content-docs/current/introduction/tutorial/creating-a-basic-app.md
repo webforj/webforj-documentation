@@ -1,5 +1,6 @@
 ---
 title: Eine einfache App erstellen
+title_meta: 'Tutorial: create a basic webforJ app'
 sidebar_position: 2
 description: >-
   Tutorial Schritt 1: Erstellen Sie die Hauptklasse einer webforJ- und

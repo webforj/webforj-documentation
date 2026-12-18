@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Pruebas
+title_meta: 'Java web app testing: unit, browserless and E2E'
 description: >-
   Combina pruebas unitarias de JUnit con pruebas de extremo a extremo de
   Selenium o Playwright para validar componentes, lógica y recorridos completos

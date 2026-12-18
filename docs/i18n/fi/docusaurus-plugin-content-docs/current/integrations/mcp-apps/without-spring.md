@@ -1,11 +1,12 @@
 ---
 title: Standardi webforJ-asennus
+title_meta: MCP Apps without Spring in webforJ
 sidebar_position: 35
 description: >-
-  Kokoa MCP-palvelin ja rekisteröi webforJ MCP Apps tavallisessa
-  servlet-pohjaisessa webforJ-sovelluksessa.
+  Luo MCP-sovellus Javalla ilman Spring Bootia: lisää riippuvuudet, kirjoita
+  MCP-palvelimen käynnistävä servlet-alustaja ja rekisteröi webforJ-näkymäsi.
 _i18n_title_hash: 9df35a71000cce7561e7b362f282e9f7
-_i18n_description_hash: 185ca2cc41536027995045dfe388a5e1
+_i18n_description_hash: 278f5929c1bc9d390a78eb24b2b12591
 _i18n_hash: 0d4b2a9da02c480934e5527e0c6d4a44
 ---
 Tavanomainen asennus luo MCP-palvelimen, rekisteröi sen servletin ja asentaa webforJ-tuen itsessään.

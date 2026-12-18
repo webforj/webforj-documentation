@@ -189,6 +189,9 @@ module.exports = async function createConfig() {
             '/*/blog/**',
             '/*/cookbook',
             '/*/cookbook/**',
+            // generated reference pages, hidden from search engines
+            '/docs/client-components/**',
+            '/*/docs/client-components/**',
           ],
         },
         gtag: {

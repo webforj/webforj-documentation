@@ -1,6 +1,7 @@
 ---
 sidebar_position: 21
 title: Dynamisches Styling
+title_meta: Style Java table rows and cells from data
 slug: styling
 description: >-
   Wenden Sie datengetriebenes CSS auf Tabellenzeilen und -zellen an, indem Sie

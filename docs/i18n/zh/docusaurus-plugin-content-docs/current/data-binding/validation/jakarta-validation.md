@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Jakarta 验证
+title_meta: Jakarta Bean Validation in a Java web form
 description: >-
   将 Jakarta Bean Validation 注解应用于 bean 属性，并在 BindingContext 上启用
   JakartaValidator，以显示本地化消息。

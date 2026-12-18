@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Päivitysoppaat
+title_meta: webforJ version upgrade guides
 description: >-
   Tutustu webforJ:n pää-, ala- ja korjausversioiden julkaisurytmiin ja löydä
   ohjeet sovellusten päivittämiseen versiosta toiseen.

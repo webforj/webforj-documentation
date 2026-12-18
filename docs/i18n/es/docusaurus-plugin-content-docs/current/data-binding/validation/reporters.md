@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Reporteros
+title_meta: Show custom validation messages in a Java form
 description: >-
   Muestra los resultados de validación con DefaultBindingReporter o añade
   reporteros personalizados a las vinculaciones mediante el callback

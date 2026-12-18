@@ -1,5 +1,6 @@
 ---
 title: BBjShip 故障排除
+title_meta: BBjShip troubleshooting guide
 sidebar_label: 故障排除
 sidebar_position: 8
 description: 了解 BBjShip 各目标和 bbjship 命令行消息的含义，以及设置、部署、开发运行、命令行和 Windows 环境下的应对方法。

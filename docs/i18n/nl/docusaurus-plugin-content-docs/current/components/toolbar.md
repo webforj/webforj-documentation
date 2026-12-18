@@ -1,5 +1,6 @@
 ---
 title: Toolbar
+title_meta: Java toolbar with slots and a compact mode
 sidebar_position: 145
 description: >-
   Rangschik actieknoppen met de Toolbar-component en plaats componenten in de

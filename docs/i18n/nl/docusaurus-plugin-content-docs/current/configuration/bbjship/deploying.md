@@ -1,5 +1,6 @@
 ---
 title: Implementeren
+title_meta: Package and deploy webforJ apps with BBjShip goals
 sidebar_position: 5
 description: >-
   Verpak, implementeer en verwijder webforJ-apps in BBjServices met de

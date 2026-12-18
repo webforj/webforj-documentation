@@ -1,5 +1,6 @@
 ---
 title: 应用基础
+title_meta: 'webforJ app structure: Application and HomeView'
 description: 通过 hello-world 原型中的 Application 和 HomeView 类，了解路由、注解和视图如何构建 webforJ 应用。
 sidebar_position: 3
 _i18n_title_hash: e48edafdc7bcfdffa196d313ed92facc

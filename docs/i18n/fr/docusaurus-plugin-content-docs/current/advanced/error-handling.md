@@ -1,5 +1,6 @@
 ---
 title: Gestion des erreurs
+title_meta: Java web app error handling with custom handlers
 sidebar_position: 5
 description: >-
   Enregistrez des implémentations personnalisées de ErrorHandler via l’interface

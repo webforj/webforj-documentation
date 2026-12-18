@@ -1,5 +1,6 @@
 ---
 title: Licensing and Watermark
+title_meta: "webforJ licensing and watermark"
 sidebar_position: 45
 description: Request a webforJ trial certificate and place certificate.bls in the resources directory to remove the unlicensed runtime watermark.
 ---

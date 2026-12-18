@@ -1,5 +1,6 @@
 ---
 title: BusyIndicator
+title_meta: Java busy indicator that blocks the whole page
 sidebar_position: 10
 description: 在长时间运行的操作期间，使用 BusyIndicator 覆盖层阻止整个界面，并自定义加载动画、消息和背景遮罩。
 _i18n_title_hash: ec5a98aecd123dfd4a81662536be07f0

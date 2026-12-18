@@ -1,5 +1,6 @@
 ---
 title: BBjShip-Fehlerbehebung
+title_meta: BBjShip troubleshooting guide
 sidebar_label: Fehlerbehebung
 sidebar_position: 8
 description: >-

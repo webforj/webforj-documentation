@@ -1,5 +1,6 @@
 ---
 title: Frontend watch
+title_meta: "Frontend watch: live rebuild of frontend sources"
 sidebar_position: 20
 description: Rebuild the sources under src/main/frontend while a webforJ app runs, applying stylesheet and image output in place and reloading the view for script output.
 ---

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Bindings
+title_meta: "Bind a Java bean to UI fields with BindingContext"
 description: Link Java Bean properties to webforJ UI components through BindingContext to synchronize reads and writes between model and view.
 ---
 

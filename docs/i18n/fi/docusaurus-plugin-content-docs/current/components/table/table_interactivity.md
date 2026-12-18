@@ -1,12 +1,14 @@
 ---
 sidebar_position: 40
 title: Vuorovaikutteisuus
+title_meta: Java table keyboard navigation and shortcuts
 slug: Interactivity
 description: >-
-  Tutustu Table-komponentin pikanäppäimiin, joilla siirretään kohdistusta,
-  valitaan rivejä ja siirrytään solusta toiseen.
+  webforJ Table -taulukon näppäinoikotiet: valitse rivejä Space-näppäimellä,
+  kohdista soluihin Enter-näppäimellä ja siirry nuolinäppäimillä sekä Home-,
+  End-, Ctrl- ja Shift + Tab -näppäimillä.
 _i18n_title_hash: fcbe6546766fcb51d1197a3d75a7a7f4
-_i18n_description_hash: 84575804ecb073661d379d81f9143b66
+_i18n_description_hash: 7b6ea2ea9b4ad319793655351036a911
 _i18n_hash: 49377400524e9e1c3a25dd35cfb7750c
 ---
 `Table`-komponentti reagoi käyttäjien erilaisiin näppäimistösyötteisiin ja mahdollistaa näin tarkemman vuorovaikutuksen. Seuraavassa luettelossa kuvataan eri näppäinten painamisen vaikutukset:

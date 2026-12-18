@@ -1,5 +1,6 @@
 ---
 title: 主题
+title_meta: Edit the app theme with craftforJ
 sidebar_position: 6
 description: 调整正在运行的 webforJ 应用的 DWC 设计令牌，即时预览效果，并将其保存到样式表中。
 _i18n_title_hash: d721757161f7f70c5b0949fdb6ec2c30

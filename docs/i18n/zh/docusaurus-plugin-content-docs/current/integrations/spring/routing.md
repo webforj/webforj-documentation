@@ -1,5 +1,6 @@
 ---
 title: 使用 Spring 进行路由
+title_meta: Inject Spring beans into Java web views
 sidebar_label: 路由
 sidebar_position: 15
 description: 通过构造器注入，将 Spring 服务和存储库注入 webforJ @Route 类，同时确保每次导航都会创建全新实例。

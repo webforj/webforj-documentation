@@ -1,5 +1,6 @@
 ---
 title: Prerequisites
+title_meta: "Prerequisites for webforJ development"
 description: What a webforJ development environment needs, a Java 21 or higher JDK, Maven or Gradle, and an editor with Java support.
 sidebar_position: 1
 ---

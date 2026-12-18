@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Nested Routes
+title_meta: "Nested routes in Java: share layouts across views"
 description: Compose parent-child route hierarchies with the @Route outlet parameter to share layouts and reuse UI across views.
 ---
 

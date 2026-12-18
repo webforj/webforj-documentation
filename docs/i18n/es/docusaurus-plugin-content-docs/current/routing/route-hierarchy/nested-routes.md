@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Rutas anidadas
+title_meta: 'Nested routes in Java: share layouts across views'
 description: >-
   Crea jerarquías de rutas padre-hijo con el parámetro outlet de @Route para
   compartir diseños y reutilizar la interfaz entre vistas.

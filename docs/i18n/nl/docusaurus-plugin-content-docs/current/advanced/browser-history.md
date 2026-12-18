@@ -1,5 +1,6 @@
 ---
 title: Browsergeschiedenis
+title_meta: Control browser history and the URL from Java
 sidebar_position: 30
 description: >-
   Navigeer door de browsergeschiedenis, voeg items toe en vervang ze vanuit Java

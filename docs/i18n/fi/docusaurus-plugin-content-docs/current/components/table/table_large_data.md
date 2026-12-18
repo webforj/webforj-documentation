@@ -1,6 +1,7 @@
 ---
 sidebar_position: 25
 title: Suuret tietojoukot
+title_meta: Java table virtual scrolling for large data sets
 slug: data
 description: >-
   Käsittele suuria Table-datasettejä tehokkaasti virtuaalivierityksellä, rivien

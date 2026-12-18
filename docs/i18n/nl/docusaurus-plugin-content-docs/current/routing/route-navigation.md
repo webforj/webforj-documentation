@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Routenavigatie
+title_meta: Navigate between pages in a Java web app
 description: >-
   Activeer client-side navigatie met Router.navigate, geef parameters door en
   wissel van weergave zonder de pagina opnieuw te laden.

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Komponenttiarkkitehtuuri
+title_meta: Component architecture of webforJ
 description: >-
   Tutustu siihen, miten webforJ-komponentit rakentuvat DwcComponent-perusluokan
   varaan, miksi komponenttiluokat ovat final ja miksi kompositio korvaa

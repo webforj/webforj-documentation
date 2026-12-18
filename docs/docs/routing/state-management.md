@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: State Management
+title_meta: "Keep app state in the URL in a Java web app"
 description: Reflect app state in the URL with BrowserHistory pushState and replaceState to support bookmarks and back-button navigation.
 ---
 

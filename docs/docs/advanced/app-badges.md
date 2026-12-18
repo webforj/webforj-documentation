@@ -1,6 +1,7 @@
 ---
 sidebar_position: 38
 title: App badges
+title_meta: "Set an app icon badge from Java"
 description: "Paint notification badges on the operating system app icon with App.setBadge and on the browser tab favicon with Page.setIconBadge, and see what each needs."
 ---
 

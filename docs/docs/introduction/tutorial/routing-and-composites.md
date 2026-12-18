@@ -1,5 +1,6 @@
 ---
 title: Routing and Composites
+title_meta: "Tutorial: routing and composites"
 sidebar_position: 4
 description: "Tutorial step 3: move the UI to its own page, add a page for new customers, and connect them with routing, composite components and ColumnsLayout."
 ---

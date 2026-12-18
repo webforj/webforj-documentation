@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: 嵌套路由
+title_meta: 'Nested routes in Java: share layouts across views'
 description: 使用 @Route 的 outlet 参数构建父子路由层级，在多个视图间共享布局并复用 UI。
 _i18n_title_hash: e2119c007b50b2af6331785f9f03b752
 _i18n_description_hash: 9f67baa4b0a157ea25104063e0c0df64

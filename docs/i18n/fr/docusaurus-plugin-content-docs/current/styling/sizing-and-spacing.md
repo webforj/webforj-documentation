@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Dimensions et espacement
+title_meta: Sizing and spacing tokens in webforJ
 description: >-
   Appliquez une échelle cohérente de dimensions et d’espacement des composants
   dans toutes les mises en page grâce aux variables CSS DWC basées sur rem.

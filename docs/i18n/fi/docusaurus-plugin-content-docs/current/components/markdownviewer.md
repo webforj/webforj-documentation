@@ -1,5 +1,6 @@
 ---
 title: MarkdownViewer
+title_meta: Java markdown viewer with streaming text output
 sidebar_position: 74
 description: >-
   Renderöi Markdown HTML:ksi MarkdownViewer-komponentilla, joka tukee sisällön

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: ChoiceBox
+title_meta: Java dropdown select list with the ChoiceBox
 slug: choicebox
 description: >-
   Selecciona un único valor de un conjunto fijo con el menú desplegable

@@ -1,9 +1,12 @@
 ---
 title: 标准 webforJ 设置
+title_meta: MCP Apps without Spring in webforJ
 sidebar_position: 35
-description: 在标准的基于 servlet 的 webforJ 应用中搭建 MCP 服务器并注册 webforJ MCP Apps。
+description: >-
+  无需 Spring Boot，使用 Java 构建 MCP 应用：添加依赖项，编写用于启动 MCP 服务器的 servlet 初始化器，并注册
+  webforJ 视图。
 _i18n_title_hash: 9df35a71000cce7561e7b362f282e9f7
-_i18n_description_hash: 185ca2cc41536027995045dfe388a5e1
+_i18n_description_hash: 278f5929c1bc9d390a78eb24b2b12591
 _i18n_hash: 0d4b2a9da02c480934e5527e0c6d4a44
 ---
 标准设置创建 MCP 服务器，注册其 servlet，并安装 webforJ 支持。

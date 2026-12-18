@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Webopslag
+title_meta: 'Cookies, localStorage and sessionStorage in Java'
 description: >-
   Sla clientzijdige gegevens op via CookieStorage, SessionStorage en
   LocalStorage om voorkeuren en status te behouden tussen verzoeken en

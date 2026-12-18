@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 配置
+title_meta: 'webforJ configuration: properties, debug, deployment'
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: 通过属性、部署选项、调试、许可、资源压缩和可安装的应用配置文件来配置 webforJ 应用。

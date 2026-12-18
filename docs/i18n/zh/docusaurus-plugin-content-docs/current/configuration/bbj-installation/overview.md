@@ -1,5 +1,6 @@
 ---
 title: 使用 BBjServices 运行
+title_meta: Deprecated webforJ install plugin for BBjServices
 hide_table_of_contents: true
 description: 已弃用的 webforJ 安装插件，用于在 BBjServices 上运行应用。新项目请使用 BBjShip，并根据此处列出的更改迁移现有项目。
 _i18n_title_hash: a654f5d85c6402c6c70a268c252da9a4

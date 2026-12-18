@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: Browserconsole
+title_meta: Log to the browser console from Java
 description: >-
   Log vanuit Java berichten naar de browserconsole met getypeerde niveaus en
   gestileerde uitvoer via de BrowserConsole-utility.

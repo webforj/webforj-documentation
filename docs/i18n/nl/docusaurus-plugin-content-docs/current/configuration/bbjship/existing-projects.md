@@ -1,5 +1,6 @@
 ---
 title: Bestaande Projecten
+title_meta: Add BBjShip to an existing project
 sidebar_position: 3
 description: >-
   Migreer een bestaand webforJ-project met één OpenRewrite-run van de

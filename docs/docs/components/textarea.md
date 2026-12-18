@@ -1,5 +1,6 @@
 ---
 title: TextArea
+title_meta: "Java text area with character limits and wrapping"
 sidebar_position: 130
 description: Capture multi-line input with the TextArea component, including paragraph management, character limits, wrapping, and validation.
 ---

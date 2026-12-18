@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Componenten Samenstellen
+title_meta: Build reusable Java UI components with Composite
 description: >-
   Combineer webforJ-componenten tot herbruikbare eenheden door Composite uit te
   breiden, de gebonden component te configureren en initBoundComponent te

@@ -1,5 +1,6 @@
 ---
 title: Button
+title_meta: 'Java button with icons, themes and click events'
 sidebar_position: 15
 description: >-
   Käynnistä napsautustoimintoja webforJ:ssä Button-komponentilla ja tutustu

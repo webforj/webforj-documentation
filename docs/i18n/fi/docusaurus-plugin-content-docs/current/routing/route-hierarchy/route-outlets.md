@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Reittiulostulot
+title_meta: 'Route outlets: render child routes in a parent view'
 description: >-
   Renderöi lapsireitit ylätason säilöissä HasComponents-ulostulojen, kehysten ja
   RouteOutlet-rajapinnan avulla.

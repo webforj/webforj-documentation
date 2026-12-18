@@ -1,5 +1,6 @@
 ---
 title: File Upload
+title_meta: "Java upload dialog with type and size limits"
 sidebar_position: 20
 description: Capture client uploads with the FileUploadDialog, returning an UploadedFile that you can filter, move, and process server-side.
 ---

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Transiciones y easing
+title_meta: Transition and easing tokens in webforJ
 description: >-
   Anima los cambios de la interfaz con tokens de duración DWC coherentes y
   curvas de aceleración cubic-bezier para transiciones naturales.

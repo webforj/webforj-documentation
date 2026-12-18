@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 40
 title: Transitions de vue
+title_meta: 'View Transition API in Java: fade, slide and zoom'
 description: >-
   Animez les changements du DOM avec l’API View Transition du navigateur :
   fondu, glissement, zoom et transformation partagée entre les états des

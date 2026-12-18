@@ -1,5 +1,6 @@
 ---
 title: Spring Data JPA
+title_meta: Show Spring Data JPA entities in a web table
 sidebar_position: 20
 description: >-
   Adapta los repositorios Spring Data JPA a los componentes Table y Repository

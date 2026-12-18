@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Navigationsblockierung
+title_meta: Warn about unsaved changes before leaving a page
 description: >-
   Fangen Sie Navigationen mit WillLeaveObserver-Veto-Handlern und dem
   beforeunload-Ereignis ab, um vor ungespeicherten Änderungen zu schützen.

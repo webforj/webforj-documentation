@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Web 存储
+title_meta: 'Cookies, localStorage and sessionStorage in Java'
 description: 通过 CookieStorage、SessionStorage 和 LocalStorage 持久化客户端数据，在请求和页面重新加载后保留偏好设置与状态。
 _i18n_title_hash: 877d6d7efd2455dfe8436239803341cc
 _i18n_description_hash: f551d98193b06baf10554c11a40a4346

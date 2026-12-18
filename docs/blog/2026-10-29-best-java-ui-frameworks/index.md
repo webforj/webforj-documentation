@@ -196,7 +196,9 @@ Choose Thymeleaf when the app is mostly content and you want the smallest possib
 
 Choose webforJ when the people building the app are Java developers, the screens are forms, grids, dashboards, and workflows, and you want one language, one build, and one deployment.
 
-Whichever you choose, test it against the same requirements. They are listed in [Java framework for web applications](/blog/java-framework-for-web-applications).
+<!-- vale Google.WordListCase = NO -->
+Whichever you choose, test it against the same requirements. They are listed in [what to require from a Java web application framework](/blog/java-framework-for-web-applications).
+<!-- vale Google.WordListCase = YES -->
 
 ## Frequently asked questions {#faq}
 

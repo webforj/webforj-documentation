@@ -1,5 +1,6 @@
 ---
 title: Frontend bewaken
+title_meta: 'Frontend watch: live rebuild of frontend sources'
 sidebar_position: 20
 description: >-
   Bouw de bronnen onder src/main/frontend opnieuw op terwijl een webforJ-app

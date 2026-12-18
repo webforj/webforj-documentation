@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Common Threats
+title_meta: "Prevent XSS, CSRF and SQL injection in Java"
 description: How common web threats such as cross-site scripting (XSS), cross-site request forgery (CSRF), and SQL injection apply to a webforJ app, what the framework handles, and where you stay responsible.
 ---
 

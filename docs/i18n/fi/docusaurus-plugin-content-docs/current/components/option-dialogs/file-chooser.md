@@ -1,5 +1,6 @@
 ---
 title: Tiedostovalitsin
+title_meta: Java file chooser dialog for files on the server
 sidebar_position: 10
 description: >-
   Avaa suorituksen estävä FileChooserDialog, jossa käyttäjät voivat valita

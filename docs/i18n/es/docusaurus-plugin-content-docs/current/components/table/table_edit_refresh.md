@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: Edición y actualización
+title_meta: Edit Java table rows and refresh the data
 slug: refreshing
 description: >-
   Edita las filas de Table modificando el Repository vinculado y llama a commit

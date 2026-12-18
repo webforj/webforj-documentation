@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Routen-Outlets
+title_meta: 'Route outlets: render child routes in a parent view'
 description: >-
   Kindrouten in übergeordneten Containern mit HasComponents-Outlets, Frames und
   der RouteOutlet-Schnittstelle rendern.

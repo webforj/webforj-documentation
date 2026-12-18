@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Kleuren
+title_meta: Change the color palette of a Java web app
 description: >-
   Stel DWC-kleurenpaletten in met kleurtoon- en verzadigingswaarden als basis
   voor consistente nuances in primaire, status- en neutrale kleuren.

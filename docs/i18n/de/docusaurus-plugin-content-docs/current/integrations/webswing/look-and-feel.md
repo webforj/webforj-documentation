@@ -1,5 +1,6 @@
 ---
 title: Erscheinungsbild von Swing
+title_meta: Swing look and feel that matches your web app
 sidebar_position: 5
 description: >-
   Verleihen Sie einer eingebetteten Swing-App mit dem DWC Look and Feel for

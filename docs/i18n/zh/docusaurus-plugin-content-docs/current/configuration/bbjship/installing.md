@@ -1,5 +1,6 @@
 ---
 title: 安装 BBjShip
+title_meta: Install BBjShip for webforJ apps
 sidebar_position: 4
 description: 使用 webforJ Maven 插件在自己的计算机上安装 BBjShip，或使用 BBj Plugin Manager 在共享的 BBj 服务器上安装。
 _i18n_title_hash: 15b144f47750a67569617d0c0d2680b3

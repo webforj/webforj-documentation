@@ -1,5 +1,6 @@
 ---
 title: 回顾
+title_meta: Pull to refresh in a Java web app
 sidebar_position: 101
 description: 使用 Refresher 组件在可滚动区域启用下拉刷新，支持下拉、释放和刷新状态以及 i18n 标签。
 _i18n_title_hash: 0bdb4a2e7c3469c1f5e907b4cdfbadff

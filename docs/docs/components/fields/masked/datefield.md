@@ -1,5 +1,6 @@
 ---
 title: MaskedDateField
+title_meta: "Java date input mask with localized formats"
 sidebar_position: 5
 description: Capture localized date input with the MaskedDateField, applying configurable masks, format indicators, parsing rules, and validation.
 ---

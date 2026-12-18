@@ -1,5 +1,6 @@
 ---
 title: Toast
+title_meta: Java toast notifications with actions and stacking
 sidebar_position: 140
 description: >-
   Näytä tilapäisiä ilmoituksia Toast-komponentilla ja määritä kesto, teema ja

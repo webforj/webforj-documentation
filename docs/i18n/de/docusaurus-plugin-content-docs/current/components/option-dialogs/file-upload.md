@@ -1,5 +1,6 @@
 ---
 title: Datei-Upload
+title_meta: Java upload dialog with type and size limits
 sidebar_position: 20
 description: >-
   Erfassen Sie Client-Uploads mit dem FileUploadDialog und erhalten Sie eine

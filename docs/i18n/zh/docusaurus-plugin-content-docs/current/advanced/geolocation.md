@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: 地理位置
+title_meta: Get the user's geolocation in a Java web app
 description: 使用 Geolocation 类请求并监视设备的地理位置，并控制高精度、超时和最大缓存时长。
 _i18n_title_hash: 323d4eb70b252acb4a04eaf9e0882597
 _i18n_description_hash: 21bd5be822268c6333ce2e132facd7c8

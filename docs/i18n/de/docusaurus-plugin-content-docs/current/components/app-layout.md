@@ -1,5 +1,6 @@
 ---
 title: AppLayout
+title_meta: 'Java app layout with header, footer and drawer'
 sidebar_position: 5
 description: >-
   Erstellen Sie Dashboards und Admin-Layouts mit der AppLayout-Komponente – mit

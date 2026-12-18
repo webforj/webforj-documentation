@@ -1,5 +1,6 @@
 ---
 title: MaskedTextField
+title_meta: 'Java text input mask for IDs, codes and phones'
 sidebar_position: 15
 description: >-
   Imposez la saisie de texte formatée avec MaskedTextField, qui prend en charge

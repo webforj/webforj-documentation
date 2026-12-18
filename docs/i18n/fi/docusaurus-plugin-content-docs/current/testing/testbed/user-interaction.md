@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Käyttäjän vuorovaikutus
+title_meta: Simulate user interaction in TestBed
 description: >-
   Käytä TestBed-testin komponentteja samoilla eleillä kuin käyttäjä ja
   vastaanota samat käyttäjän aiheuttamat tapahtumat.

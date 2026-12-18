@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Route Patterns
+title_meta: "Java route parameters, wildcards and regex"
 description: Define dynamic URL segments, optional parameters, wildcards, and regex constraints to match webforJ routes precisely.
 ---
 

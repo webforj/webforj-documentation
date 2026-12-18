@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 掩码字段
+title_meta: 'Java input masks for dates, times and numbers'
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: 通过掩码字段组件及其共享格式规则，强制日期、时间、数字和标识符采用结构化输入。

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: 排序
+title_meta: Java table sorting by one or multiple columns
 slug: sorting
 description: 为 Table 启用按列排序、配置多列排序，并以编程方式设置排序优先级。
 _i18n_title_hash: 2808a34767e19b842d906ab8ab6264c6

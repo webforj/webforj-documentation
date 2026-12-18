@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Sombras
+title_meta: Shadow tokens for Java web app styling
 description: >-
   Añade profundidad a los elementos con la escala box-shadow de DWC, de xs a
   2xl, con sombras que se adaptan automáticamente a los modos claro y oscuro.

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Custom Evaluators
+title_meta: "Ownership checks for routes in a Java web app"
 description: Write custom RouteSecurityEvaluators for context-aware checks like ownership verification beyond role-based permissions.
 ---
 

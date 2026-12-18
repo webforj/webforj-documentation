@@ -1,5 +1,6 @@
 ---
 title: Drawer
+title_meta: 'Java drawer: slide-in panels from any screen edge'
 sidebar_position: 35
 description: >-
   Schuif panelen vanaf elke schermrand naar binnen met de Drawer-component,

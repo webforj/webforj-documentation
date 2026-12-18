@@ -1,5 +1,6 @@
 ---
 title: App Info
+title_meta: "App info panel in the craftforJ tool"
 sidebar_position: 10
 description: "craftforJ App Info shows what your app really runs with: the webforJ and BBj Services versions, the Java runtime, the operating system and the project root."
 ---

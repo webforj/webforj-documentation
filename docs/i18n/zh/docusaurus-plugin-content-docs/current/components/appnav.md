@@ -1,5 +1,6 @@
 ---
 title: AppNav
+title_meta: Java side navigation menu with nested items
 sidebar_position: 6
 description: 使用 AppNav 和 AppNavItem 构建分层侧边导航菜单，并链接到路由、已注册视图或外部 URL。
 _i18n_title_hash: 2247fdd8bd3cfaf0536a2ccdfd9338c3

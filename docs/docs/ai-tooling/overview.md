@@ -1,5 +1,6 @@
 ---
 title: webforJ AI Plugin
+title_meta: "AI plugin for Claude Code, Copilot and Cursor"
 sidebar_position: 1
 slug: /ai-tooling
 description: Install the webforJ AI plugin to add the MCP server and Agent Skills to Claude Code, Copilot, Cursor, Gemini, and Codex in one step.

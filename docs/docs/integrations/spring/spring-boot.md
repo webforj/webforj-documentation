@@ -1,5 +1,6 @@
 ---
 title: Spring Boot
+title_meta: "Add a Java web UI to a Spring Boot app"
 sidebar_position: 10
 description: Generate a Spring Boot webforJ project with startforJ or Maven archetypes, or convert an existing WAR project to an embedded Tomcat JAR.
 ---

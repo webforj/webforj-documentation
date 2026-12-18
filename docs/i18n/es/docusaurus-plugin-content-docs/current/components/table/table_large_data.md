@@ -1,6 +1,7 @@
 ---
 sidebar_position: 25
 title: Grandes conjuntos de datos
+title_meta: Java table virtual scrolling for large data sets
 slug: data
 description: >-
   Gestiona eficientemente grandes conjuntos de datos en Table mediante

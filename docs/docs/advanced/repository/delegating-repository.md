@@ -1,5 +1,6 @@
 ---
 title: Custom data sources
+title_meta: "Connect a REST API or database to a Java UI"
 sidebar_position: 4
 description: Wire REST APIs, databases, or external services to webforJ components by supplying find, count, and key-lookup functions to DelegatingRepository.
 ---

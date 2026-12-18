@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Boîtes de dialogue d'options
+title_meta: JOptionPane-style dialogs for Java web apps
 hide_giscus_comments: true
 description: >-
   Créez des boîtes de dialogue modales dans webforJ qui bloquent l’exécution du

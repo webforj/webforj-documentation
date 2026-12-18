@@ -1,5 +1,6 @@
 ---
 title: Muutosten soveltaminen
+title_meta: Apply source changes with craftforJ
 sidebar_position: 4
 sidebar_class_name: new-content
 description: >-

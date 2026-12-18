@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Renforcement pour la production
+title_meta: Harden a Java web app for production
 description: >-
   Conseils pratiques pour exécuter une application webforJ en toute sécurité en
   production, du chiffrement des communications et de la mise à jour des

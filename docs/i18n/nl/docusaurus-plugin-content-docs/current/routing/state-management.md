@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Statusbeheer
+title_meta: Keep app state in the URL in a Java web app
 description: >-
   Geef de app-status weer in de URL met BrowserHistory pushState en
   replaceState, voor bladwijzers en navigatie met de terugknop.

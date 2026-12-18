@@ -1,5 +1,6 @@
 ---
 title: AppNav
+title_meta: "Java side navigation menu with nested items"
 sidebar_position: 6
 description: Build hierarchical side navigation menus with AppNav and AppNavItem, linking to routes, registered views, or external URLs.
 ---

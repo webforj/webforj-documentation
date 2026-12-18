@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: Sorteren
+title_meta: Java table sorting by one or multiple columns
 slug: sorting
 description: >-
   Schakel sorteren per kolom in voor Table, configureer sortering op meerdere

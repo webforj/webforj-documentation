@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Validation
+title_meta: "Java form validation: rules, triggers and errors"
 hide_giscus_comments: true
 hide_table_of_contents: true
 description: Enforce business rules in webforJ data bindings using validators, triggers, reporters, Jakarta Validation, and context results.

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Secrets beheren
+title_meta: Keep passwords and API keys out of Java code
 description: >-
   Houd databasewachtwoorden, API-sleutels en andere geheimen buiten je
   webforJ-broncode en configuratiebestanden door ze tijdens runtime op te halen.

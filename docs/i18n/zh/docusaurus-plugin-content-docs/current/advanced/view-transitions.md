@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 40
 title: 视图过渡
+title_meta: 'View Transition API in Java: fade, slide and zoom'
 description: 为 DOM 变化添加动画，利用浏览器 View Transition API 在组件状态间实现淡入淡出、滑动、缩放及共享形变效果。
 _i18n_title_hash: 649968b224df3ec9d6f81f66ca245e03
 _i18n_description_hash: d609022b4c4300896558734622593f10

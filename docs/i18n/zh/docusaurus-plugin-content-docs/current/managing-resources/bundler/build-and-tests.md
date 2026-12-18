@@ -1,5 +1,6 @@
 ---
 title: 构建与测试
+title_meta: 'Build, watch and test frontend code in webforJ'
 sidebar_position: 40
 description: 了解打包器在构建、开发监视、运行前端测试、调整编译器以及生成压缩版生产包时的作用。
 _i18n_title_hash: 7ebb84344b819b0bf4de3f1294d8256d

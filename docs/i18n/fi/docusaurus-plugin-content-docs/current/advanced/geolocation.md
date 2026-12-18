@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Sijaintitiedot
+title_meta: Get the user's geolocation in a Java web app
 description: >-
   Pyydä laitteen maantieteellinen sijainti ja seuraa sitä Geolocation-luokalla.
   Säädä paikannuksen tarkkuutta, aikakatkaisua ja sijaintitiedon enimmäisikää.

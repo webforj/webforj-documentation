@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Verslaggevers
+title_meta: Show custom validation messages in a Java form
 description: >-
   Toon validatieresultaten via DefaultBindingReporter of koppel aangepaste
   reporters aan bindings met de useReporter-callback.

@@ -1,5 +1,6 @@
 ---
 title: Coming from Swing
+title_meta: "Swing to web: JFrame, layouts and events mapped"
 sidebar_position: 5
 description: Map Java Swing concepts such as JFrame, layout managers, listeners, the event dispatch thread, table models, JOptionPane, and CardLayout to their webforJ counterparts.
 ---

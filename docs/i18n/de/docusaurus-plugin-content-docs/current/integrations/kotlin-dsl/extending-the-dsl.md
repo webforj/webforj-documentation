@@ -1,5 +1,6 @@
 ---
 title: Die DSL erweitern
+title_meta: Extend the webforJ Kotlin DSL
 sidebar_position: 20
 description: >-
   Erweitern Sie die webforJ-Kotlin-DSL um benutzerdefinierte Komponenten und

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Overgangen en easing
+title_meta: Transition and easing tokens in webforJ
 description: >-
   Animeer UI-wijzigingen met consistente DWC-duurtokens en
   cubic-bezier-easingcurves voor natuurlijk aanvoelende overgangen.

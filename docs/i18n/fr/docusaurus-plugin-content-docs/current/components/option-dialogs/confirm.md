@@ -1,5 +1,6 @@
 ---
 title: Confirmer
+title_meta: 'Java confirm dialog with yes, no and cancel'
 sidebar_position: 5
 description: >-
   Affichez une ConfirmDialog bloquante avec jusqu’à trois options, des jeux de

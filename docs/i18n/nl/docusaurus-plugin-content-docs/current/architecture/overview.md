@@ -1,5 +1,6 @@
 ---
 title: Architectuur
+title_meta: Architecture of the webforJ framework
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: >-

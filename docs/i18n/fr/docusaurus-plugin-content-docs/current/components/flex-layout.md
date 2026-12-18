@@ -1,5 +1,6 @@
 ---
 title: FlexLayout
+title_meta: 'Java flexbox layout: rows, columns and wrapping'
 sidebar_position: 45
 description: >-
   Organisez les éléments enfants en lignes ou en colonnes avec le composant

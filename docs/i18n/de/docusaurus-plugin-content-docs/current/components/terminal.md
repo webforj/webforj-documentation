@@ -1,5 +1,6 @@
 ---
 title: Terminal
+title_meta: Java web terminal emulator for the browser
 sidebar_position: 126
 description: >-
   Integrieren Sie mit der Terminal-Komponente einen interaktiven

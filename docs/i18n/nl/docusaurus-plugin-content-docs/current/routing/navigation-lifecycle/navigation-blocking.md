@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Navigatieblokkering
+title_meta: Warn about unsaved changes before leaving a page
 description: >-
   Onderschep navigatie met veto-handlers van WillLeaveObserver en het
   beforeunload-event om verlies van niet-opgeslagen wijzigingen te voorkomen.

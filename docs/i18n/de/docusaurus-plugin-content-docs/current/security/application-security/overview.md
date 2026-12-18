@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Anwendungssicherheit
+title_meta: 'Java web application security: what to protect'
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: >-

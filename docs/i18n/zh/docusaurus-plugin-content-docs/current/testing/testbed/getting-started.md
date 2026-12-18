@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 入门
+title_meta: Write a Java UI test with JUnit and no browser
 description: >-
   添加 webforJ TestBed 依赖，编写首个无浏览器 JUnit 测试，通过 ComponentLocator 和 UserInteraction
   添加视图并与之交互，然后运行测试。

@@ -1,5 +1,6 @@
 ---
 title: Running with BBjServices
+title_meta: "Deprecated webforJ install plugin for BBjServices"
 hide_table_of_contents: true
 description: "The deprecated webforJ install plugin for running apps on BBjServices. Start new projects with BBjShip, and move existing ones with the changes listed here."
 ---

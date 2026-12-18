@@ -1,5 +1,6 @@
 ---
 title: ProgressBar
+title_meta: 'Java progress bar: determinate and indeterminate'
 sidebar_position: 90
 description: 使用 ProgressBar 组件直观展示任务完成情况，支持确定和不确定模式、方向设置及主题。
 _i18n_title_hash: 0af8128a43d9b5e2b1d76084b5163ce4

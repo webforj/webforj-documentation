@@ -1,5 +1,6 @@
 ---
 title: Ouvrir une vue avec une entrée
+title_meta: Open an MCP App view with input
 sidebar_position: 15
 description: >-
   Acceptez des données d’ouverture structurées dans une application MCP avec

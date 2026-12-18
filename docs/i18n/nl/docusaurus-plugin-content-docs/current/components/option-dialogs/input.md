@@ -1,5 +1,6 @@
 ---
 title: Invoerdialoog
+title_meta: 'Java input dialog for text, numbers and dates'
 sidebar_position: 25
 description: >-
   Vraag gebruikers om tekst, getallen, datums, kleuren of andere getypte waarden

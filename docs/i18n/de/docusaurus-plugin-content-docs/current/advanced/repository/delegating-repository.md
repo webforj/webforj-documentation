@@ -1,5 +1,6 @@
 ---
 title: Benutzerdefinierte Datenquellen
+title_meta: Connect a REST API or database to a Java UI
 sidebar_position: 4
 description: >-
   Verbinden Sie REST-APIs, Datenbanken oder externe Dienste mit

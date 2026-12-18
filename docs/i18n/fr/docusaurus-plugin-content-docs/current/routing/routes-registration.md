@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: Enregistrement des routes
+title_meta: Register and remove routes at runtime in Java
 description: >-
   Enregistrez, mettez à jour et supprimez des routes à l’exécution via l’API
   RouteRegistry pour une navigation dynamique adaptée aux rôles.

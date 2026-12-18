@@ -1,5 +1,6 @@
 ---
 title: Pakketten en assets
+title_meta: Use npm packages and CSS assets in a Java web app
 sidebar_position: 30
 description: >-
   npm-pakketten declareren, modules rechtstreeks laden, alleen

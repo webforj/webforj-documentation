@@ -1,5 +1,6 @@
 ---
 title: Extensies
+title_meta: 'Bundler extensions in webforJ: bun.config.ts setup'
 hide_giscus_comments: true
 description: >-
   Leer hoe een bundlerextensie een compiler toevoegt, op welke drie manieren ze

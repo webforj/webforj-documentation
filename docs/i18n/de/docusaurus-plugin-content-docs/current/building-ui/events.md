@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Ereignisse
+title_meta: 'Java UI events: listeners, payloads, custom events'
 description: >-
   Auf Komponentenereignisse hören, Ereignis-Payloads auslesen, Elementereignisse
   konfigurieren und mit dem EventDispatcher eigene benutzerdefinierte Ereignisse

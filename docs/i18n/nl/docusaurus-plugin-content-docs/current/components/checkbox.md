@@ -1,5 +1,6 @@
 ---
 title: CheckBox
+title_meta: Java checkbox with labels and indeterminate state
 sidebar_position: 20
 description: >-
   Schakel afzonderlijke instellingen in of uit of selecteer meerdere opties met

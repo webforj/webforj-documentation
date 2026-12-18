@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: ChoiceBox
+title_meta: Java dropdown select list with the ChoiceBox
 slug: choicebox
 description: >-
   Choisissez une valeur parmi un ensemble prédéfini avec la liste déroulante

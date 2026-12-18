@@ -1,6 +1,7 @@
 ---
 sidebar_position: 40
 title: Complemento de minificación
+title_meta: Minifier plugin for webforJ assets
 description: >-
   Detecta y minifica los recursos CSS y JavaScript referenciados por las
   anotaciones de webforJ durante la compilación de producción con Maven o

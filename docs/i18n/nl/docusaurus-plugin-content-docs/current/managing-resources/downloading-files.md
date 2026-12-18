@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Bestanden downloaden
+title_meta: Download a file in the browser from Java
 description: >-
   Start client-side downloads in webforJ met de downloadmethoden van Page, die
   inputstreams, bytearrays, bestanden of resourcepaden accepteren.

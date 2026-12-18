@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: Execute JavaScript
+title_meta: "Execute JavaScript from Java and read the result"
 description: Run client-side JavaScript from Java with executeJs, executeJsAsync, and executeJsVoidAsync at the app or element level.
 slug: execute-javascript
 ---

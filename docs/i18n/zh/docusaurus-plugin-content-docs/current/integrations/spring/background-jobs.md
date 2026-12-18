@@ -1,5 +1,6 @@
 ---
 title: 后台任务
+title_meta: Spring @Async jobs with live UI progress in Java
 sidebar_position: 25
 description: 在 webforJ 视图中运行 Spring @Async 服务，并使用 Environment.runLater 将进度和结果调度回 UI 线程。
 _i18n_title_hash: dab970e99be91f87ed9529a337f3f1e7

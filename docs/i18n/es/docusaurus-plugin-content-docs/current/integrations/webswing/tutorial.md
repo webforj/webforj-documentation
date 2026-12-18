@@ -1,5 +1,6 @@
 ---
 title: Tutorial de modernización
+title_meta: 'Modernize a Java Swing app for the web: tutorial'
 sidebar_position: 4
 description: >-
   Moderniza paso a paso una aplicación Swing de gestión de clientes, intégrala

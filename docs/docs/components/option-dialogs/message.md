@@ -1,7 +1,8 @@
 ---
 title: Message
+title_meta: "Java message dialog that waits for the user"
 sidebar_position: 30
-description: Show a blocking MessageDialog with an OK button, configurable message types, alignment, blur, and timeout.
+description: "Show a modal message with an OK button in a Java web app and wait for the user: info, warning and error types, button text, alignment, blur and timeout."
 ---
 
 <DocChip chip='shadow' />

@@ -1,5 +1,6 @@
 ---
 title: Línea de comandos
+title_meta: BBjShip command line reference
 sidebar_position: 7
 description: >-
   Comandos bbjship para gestionar en la máquina BBj el endpoint de despliegue,

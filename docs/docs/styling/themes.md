@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Themes
+title_meta: "Dark mode and custom themes in a Java web app"
 description: Apply built-in light, dark, and dark-pure themes with @AppTheme or define custom themes through data-app-theme selectors.
 ---
 

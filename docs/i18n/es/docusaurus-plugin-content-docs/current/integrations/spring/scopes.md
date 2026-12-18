@@ -1,5 +1,6 @@
 ---
 title: Ámbitos
+title_meta: 'Spring session, tab and route scopes for web UIs'
 sidebar_position: 16
 description: >-
   Usa WebforjSessionScope, EnvironmentScope y RouteScope para controlar el ciclo

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1000
 title: 术语表
+title_meta: 'webforJ glossary: DOM, Shadow DOM and web terms'
 sidebar_class_name: sidebar--item__hidden
 slug: glossary
 description: webforJ 文档中使用的术语定义，包括 DOM、Shadow DOM 以及其他 Web 平台和框架概念。

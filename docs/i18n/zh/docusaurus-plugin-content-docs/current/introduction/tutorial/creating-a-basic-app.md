@@ -1,5 +1,6 @@
 ---
 title: 创建基础应用
+title_meta: 'Tutorial: create a basic webforJ app'
 sidebar_position: 2
 description: >-
   教程第 1 步：创建 webforJ 和 Spring Boot 应用的主类，添加交互式 webforJ 和 HTML 元素组件，并使用 CSS

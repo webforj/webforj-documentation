@@ -1,5 +1,6 @@
 ---
 title: Tabs
+title_meta: Tabs archetype for a new webforJ app
 description: >-
   Luo webforJ-projektin runko Tabs-arkkityypistä ja järjestä useita näkymiä tai
   osioita selkeän välilehtikäyttöliittymän taakse.

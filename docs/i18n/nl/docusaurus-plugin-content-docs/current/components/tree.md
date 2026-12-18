@@ -1,5 +1,6 @@
 ---
 title: Tree
+title_meta: Java tree view with icons and lazy loaded nodes
 sidebar_position: 150
 description: >-
   Toon hiërarchische gegevens met de Tree-component via TreeNode-koppelingen

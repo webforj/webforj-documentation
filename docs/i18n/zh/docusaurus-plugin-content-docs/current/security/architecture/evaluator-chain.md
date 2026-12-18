@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: 评估器链
+title_meta: Security evaluator chain in webforJ
 description: 使用责任链模式，通过按优先级排序的评估器链评估路由访问权限。
 _i18n_title_hash: 98d72d3934038a7ee7ef067eee69dbc3
 _i18n_description_hash: 2ae51d5a0da5489be4b483fff2637312

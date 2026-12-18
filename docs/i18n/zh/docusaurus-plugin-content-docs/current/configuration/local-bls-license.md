@@ -1,5 +1,6 @@
 ---
 title: 本地 BLS 许可证
+title_meta: Local BLS license setup for webforJ
 sidebar_position: 25
 description: 使用 blsclient 文件、序列号和授权号，将 webforJ 项目配置为从本地 BASIS 许可证服务请求许可证。
 _i18n_title_hash: e0df507559b37b2389f67cc3b3430cb6

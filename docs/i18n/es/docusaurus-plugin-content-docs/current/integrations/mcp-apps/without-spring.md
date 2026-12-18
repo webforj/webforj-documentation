@@ -1,11 +1,13 @@
 ---
 title: Configuración estándar de webforJ
+title_meta: MCP Apps without Spring in webforJ
 sidebar_position: 35
 description: >-
-  Crea un servidor MCP y registra aplicaciones MCP de webforJ en una aplicación
-  webforJ estándar basada en servlets.
+  Crea una aplicación MCP en Java sin Spring Boot: añade las dependencias,
+  escribe un inicializador de servlet que inicie el servidor MCP y registra tus
+  vistas de webforJ.
 _i18n_title_hash: 9df35a71000cce7561e7b362f282e9f7
-_i18n_description_hash: 185ca2cc41536027995045dfe388a5e1
+_i18n_description_hash: 278f5929c1bc9d390a78eb24b2b12591
 _i18n_hash: 0d4b2a9da02c480934e5527e0c6d4a44
 ---
 La configuración estándar crea el servidor MCP, registra su servlet e instala el soporte de webforJ.

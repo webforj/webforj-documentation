@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Kyselyparametrit
+title_meta: Read URL query parameters in a Java web app
 description: >-
   Lue URL:n kyselymerkkijonon arvoja, muunna ne tyyppeihin ja käy ne läpi
   webforJ-näkymissä ParametersBag- ja Location-rajapintojen avulla.

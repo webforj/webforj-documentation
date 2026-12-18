@@ -1,5 +1,6 @@
 ---
 title: De DSL gebruiken
+title_meta: Build UIs with the webforJ Kotlin DSL
 sidebar_position: 10
 description: >-
   Combineer webforJ-componenten met de Kotlin-DSL via camelCase-builderfuncties,

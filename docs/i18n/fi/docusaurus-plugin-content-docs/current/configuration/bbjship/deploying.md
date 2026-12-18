@@ -1,5 +1,6 @@
 ---
 title: Käyttöönotto
+title_meta: Package and deploy webforJ apps with BBjShip goals
 sidebar_position: 5
 description: >-
   Paketoi, ota käyttöön ja poista käytöstä webforJ-sovelluksia

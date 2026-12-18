@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Koot ja välit
+title_meta: Sizing and spacing tokens in webforJ
 description: >-
   Sovella asetteluissa yhdenmukaista komponenttien koko- ja välitysskaalaa DWC:n
   rem-pohjaisilla koko- ja välimuuttujilla.

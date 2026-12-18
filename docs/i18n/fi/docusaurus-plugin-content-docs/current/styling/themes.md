@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Teemat
+title_meta: Dark mode and custom themes in a Java web app
 description: >-
   Ota käyttöön sisäänrakennetut vaalea, tumma ja dark-pure-teema
   @AppTheme-annotaatiolla tai määritä mukautettuja teemoja

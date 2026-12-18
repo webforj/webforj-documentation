@@ -1,6 +1,7 @@
 ---
 sidebar_position: 8
 title: Surfaces
+title_meta: Surface tokens for Java web app styling
 description: >-
   Hiérarchisez l’interface avec trois jetons de surface DWC adaptés au mode :
   arrière-plans de page, cartes et fenêtres contextuelles ou boîtes de dialogue.

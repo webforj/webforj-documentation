@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Tiedostojen lataaminen
+title_meta: Download a file in the browser from Java
 description: >-
   Käynnistä selaimessa tapahtuvat lataukset webforJ:n Page-latausmetodeilla,
   jotka hyväksyvät syötevirtoja, tavutaulukoita, tiedostoja tai resurssipolkuja.

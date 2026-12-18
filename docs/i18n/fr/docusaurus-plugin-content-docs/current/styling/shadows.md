@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Ombres
+title_meta: Shadow tokens for Java web app styling
 description: >-
   Superposez les éléments avec l’échelle box-shadow de DWC, de xs à 2xl, et des
   ombres qui s’adaptent automatiquement aux modes clair et sombre.

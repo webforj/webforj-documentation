@@ -1,5 +1,6 @@
 ---
 title: Routage et Composites
+title_meta: 'Tutorial: routing and composites'
 sidebar_position: 4
 description: >-
   Étape 3 : créez une page dédiée à l’interface et une page pour les nouveaux

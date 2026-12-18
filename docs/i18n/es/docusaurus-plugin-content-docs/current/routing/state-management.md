@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Gestión de estado
+title_meta: Keep app state in the URL in a Java web app
 description: >-
   Refleja el estado de la aplicación en la URL con BrowserHistory pushState y
   replaceState para admitir favoritos y la navegación con el botón Atrás.

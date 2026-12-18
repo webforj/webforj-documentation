@@ -1,6 +1,7 @@
 ---
 sidebar_position: 12
 title: Käännös
+title_meta: 'Java i18n: translate a web app with bundles'
 description: >-
   Ratkaise lokalisoidut merkkijonot resurssipaketeista tai mukautetuista
   lähteistä t()-metodilla, MessageFormat-paikkamerkeillä ja selaimen kielialueen

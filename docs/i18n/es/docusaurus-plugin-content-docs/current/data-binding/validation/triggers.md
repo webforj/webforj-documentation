@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Disparadores
+title_meta: Validate Java form fields on change or on blur
 description: >-
   Controla cuándo webforJ valida las vinculaciones: activa o desactiva la
   validación automática, usa ValueChangeMode y fuerza la revalidación

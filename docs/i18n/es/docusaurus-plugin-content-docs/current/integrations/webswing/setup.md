@@ -1,5 +1,6 @@
 ---
 title: Instalación y configuración
+title_meta: 'Webswing setup: run a Swing app in a web page'
 sidebar_position: 2
 description: >-
   Instala el servidor Webswing, registra una aplicación Swing en la consola de

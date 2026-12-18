@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: Reittien rekisteröinti
+title_meta: Register and remove routes at runtime in Java
 description: >-
   Rekisteröi, päivitä ja poista reittejä ajon aikana RouteRegistry API:n avulla
   dynaamista, roolit huomioivaa navigointia varten.

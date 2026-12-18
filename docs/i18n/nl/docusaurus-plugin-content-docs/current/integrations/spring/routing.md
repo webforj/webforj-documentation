@@ -1,5 +1,6 @@
 ---
 title: Routering met Spring
+title_meta: Inject Spring beans into Java web views
 sidebar_label: Routering
 sidebar_position: 15
 description: >-

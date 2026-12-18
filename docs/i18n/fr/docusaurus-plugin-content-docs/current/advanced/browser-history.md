@@ -1,5 +1,6 @@
 ---
 title: Historique du navigateur
+title_meta: Control browser history and the URL from Java
 sidebar_position: 30
 description: >-
   Naviguez dans l’historique du navigateur, ajoutez ou remplacez des entrées

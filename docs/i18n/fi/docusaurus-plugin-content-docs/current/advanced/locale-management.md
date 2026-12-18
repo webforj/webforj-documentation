@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: Kieliasetusten hallinta
+title_meta: 'Set, detect and switch the locale in a Java app'
 description: >-
   Määritä sovelluksen lokaali, tunnista se automaattisesti selaimesta ja reagoi
   ajonaikaisiin kielenvaihtoihin LocaleObserver-rajapinnan avulla.

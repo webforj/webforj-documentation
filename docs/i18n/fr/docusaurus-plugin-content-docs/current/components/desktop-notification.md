@@ -1,6 +1,7 @@
 ---
 sidebar_class_name: experimental-content
 title: DesktopNotification
+title_meta: Send desktop notifications from a Java web app
 sidebar_position: 29
 description: >-
   Envoyez des notifications natives du système hors du navigateur avec le

@@ -1,5 +1,6 @@
 ---
 title: Käyttöliittymän rakentaminen
+title_meta: Build a web UI in Java with components and events
 description: >-
   Rakenna webforJ-käyttöliittymiä Javalla yhdistelemällä komponentteja,
   asetteluja, tapahtumia ja komposiitteja tai käärimällä web-komponentteja

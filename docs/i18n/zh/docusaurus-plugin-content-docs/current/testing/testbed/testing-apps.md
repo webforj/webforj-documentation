@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: 测试应用程序
+title_meta: Test whole apps with TestBed
 description: 使用路由或整个应用启动 TestBed 测试，执行导航、测试受保护路由、响应对话框、控制计时器，并模拟浏览器响应。
 _i18n_title_hash: 2b27784755b2277a897d0e090935069a
 _i18n_description_hash: 86e54866c6ec66c419b5c8aafddfe5db

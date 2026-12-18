@@ -1,5 +1,6 @@
 ---
 title: Terminal
+title_meta: Java web terminal emulator for the browser
 sidebar_position: 126
 description: 使用 Terminal 组件嵌入交互式终端模拟器，适用于 Shell、仪表板、调试控制台和远程访问工具。
 _i18n_title_hash: 514d8a494f087c0d549b9536c2ef3bd9

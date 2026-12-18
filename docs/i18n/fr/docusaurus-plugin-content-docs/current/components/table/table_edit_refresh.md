@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: Modification et actualisation
+title_meta: Edit Java table rows and refresh the data
 slug: refreshing
 description: >-
   Modifiez les lignes de Table en modifiant le Repository associé, puis appelez

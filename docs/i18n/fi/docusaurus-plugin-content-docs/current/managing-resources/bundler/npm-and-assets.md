@@ -1,5 +1,6 @@
 ---
 title: Paketit ja resurssit
+title_meta: Use npm packages and CSS assets in a Java web app
 sidebar_position: 30
 description: >-
   Määritä npm-paketit, lataa moduuli suoraan paketista, asenna vain koonnissa

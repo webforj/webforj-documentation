@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Zustandsverwaltung
+title_meta: Keep app state in the URL in a Java web app
 description: >-
   Bilden Sie den App-Status mit BrowserHistory pushState und replaceState in der
   URL ab, um Lesezeichen und die Zurück-Navigation zu ermöglichen.

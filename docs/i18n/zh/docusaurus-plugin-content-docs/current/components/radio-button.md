@@ -1,5 +1,6 @@
 ---
 title: RadioButton
+title_meta: Java radio button with switch style and labels
 slug: radiobutton
 sidebar_position: 95
 description: 添加单选 RadioButton，支持文本位置设置、激活模式和分组，实现互斥选择。

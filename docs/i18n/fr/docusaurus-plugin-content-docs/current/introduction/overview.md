@@ -1,5 +1,6 @@
 ---
 title: Introduction Aperçu
+title_meta: Get started with the webforJ Java web framework
 description: >-
   Commencez avec webforJ en vérifiant les prérequis, en créant un projet, en
   explorant les bases d’une application et en suivant le tutoriel Spring Boot.

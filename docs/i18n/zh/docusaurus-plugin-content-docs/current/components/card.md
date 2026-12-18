@@ -1,5 +1,6 @@
 ---
 title: Card
+title_meta: 'Java card layout with header, body and footer'
 sidebar_position: 17
 description: 使用 Card 组件（包括插槽区域）对相关内容和操作进行分组，并配置方向、阴影、分隔线和点击处理。
 _i18n_title_hash: 1d565b9e5303987bb1b1938d5d458bca

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Evaluator Chain
+title_meta: "Security evaluator chain in webforJ"
 description: Evaluate route access through a priority-ordered chain of evaluators using the chain of responsibility pattern.
 ---
 

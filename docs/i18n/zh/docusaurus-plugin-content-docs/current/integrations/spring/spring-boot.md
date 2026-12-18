@@ -1,5 +1,6 @@
 ---
 title: Spring Boot
+title_meta: Add a Java web UI to a Spring Boot app
 sidebar_position: 10
 description: >-
   使用 startforJ 或 Maven 原型创建 Spring Boot webforJ 项目，或将现有 WAR 项目转换为内嵌 Tomcat 的

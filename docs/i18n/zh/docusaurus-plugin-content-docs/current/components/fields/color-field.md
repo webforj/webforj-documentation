@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: ColorField
+title_meta: Java color picker field for web forms
 slug: colorfield
 description: 提供浏览器默认颜色选择器的组件，允许用户通过输入字段选择颜色。
 _i18n_title_hash: 60d529aefd9dd4631e2611d1e2420ab9

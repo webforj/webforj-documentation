@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Downloading Files
+title_meta: "Download a file in the browser from Java"
 description: Trigger client-side downloads from webforJ using the Page download methods that accept input streams, byte arrays, files, or resource paths.
 ---
 

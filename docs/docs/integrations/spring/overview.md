@@ -1,5 +1,6 @@
 ---
 title: Spring
+title_meta: "Spring Boot UI framework: build screens in Java"
 sidebar_position: 0
 hide_table_of_contents: true
 hide_giscus_comments: true

@@ -1,5 +1,6 @@
 ---
 title: Dépôt
+title_meta: 'Java repository: bind data collections to the UI'
 sidebar_position: 1
 description: >-
   Reliez les collections de données aux composants d’interface avec

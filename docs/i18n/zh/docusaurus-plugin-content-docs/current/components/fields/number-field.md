@@ -1,6 +1,7 @@
 ---
 sidebar_position: 25
 title: NumberField
+title_meta: 'Java number field with min, max and step values'
 slug: numberfield
 description: 一个提供默认浏览器数值输入框的组件，内置用于增加或减少数值的控件。
 _i18n_title_hash: f6346c367156dac84a3977a5e41783ea

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 导入资源
+title_meta: Add CSS and JavaScript files to a Java web app
 description: >-
   使用 JavaScript、InlineJavaScript、StyleSheet 和 InlineStyleSheet 注解，将 JavaScript 和
   CSS 附加到 webforJ 组件或应用程序。

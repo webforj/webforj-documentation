@@ -1,5 +1,6 @@
 ---
 title: Sarakeryhmät
+title_meta: Java table column groups and multi-row headers
 sidebar_position: 7
 description: >-
   Ryhmittele taulukon sarakkeet yhteisten, sisäkkäisten monirivisten otsikoiden

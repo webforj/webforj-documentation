@@ -1,5 +1,6 @@
 ---
 title: Vide
+title_meta: Blank archetype for a new webforJ app
 description: >-
   Générez un projet webforJ minimal à partir de l’archétype vierge pour créer la
   structure de votre application de zéro, sans composants prédéfinis.

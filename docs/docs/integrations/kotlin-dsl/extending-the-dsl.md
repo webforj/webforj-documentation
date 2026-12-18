@@ -1,5 +1,6 @@
 ---
 title: Extending the DSL
+title_meta: "Extend the webforJ Kotlin DSL"
 sidebar_position: 20
 description: Add custom components and composite widgets to the webforJ Kotlin DSL with HasComponents extension functions and the init helper.
 ---

@@ -1,5 +1,6 @@
 ---
 title: Icon
+title_meta: 'Java SVG icons from Tabler, Feather, Font Awesome'
 sidebar_position: 55
 description: 使用 Icon 组件渲染可缩放的 SVG 图标，图标可来自 Tabler、Feather、Font Awesome，或按需从 CDN 加载的自定义图标集。
 _i18n_title_hash: 817434295a673aed431435658b65d9a7

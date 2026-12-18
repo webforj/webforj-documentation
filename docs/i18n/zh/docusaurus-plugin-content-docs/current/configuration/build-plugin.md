@@ -1,5 +1,6 @@
 ---
 title: webforJ 构建插件
+title_meta: 'webforJ Maven and Gradle plugin: goals and options'
 sidebar_position: 5
 sidebar_class_name: updated-content
 description: 将 webforJ Maven 或 Gradle 插件添加到构建中，了解它绑定到各阶段的目标及支持的选项。

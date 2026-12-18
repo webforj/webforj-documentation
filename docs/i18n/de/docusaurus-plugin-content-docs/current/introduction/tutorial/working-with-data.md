@@ -1,5 +1,6 @@
 ---
 title: Arbeiten mit Daten
+title_meta: 'Tutorial: work with data in webforJ'
 sidebar_position: 3
 description: >-
   Tutorial Schritt 2: Erstellen Sie ein Kunden-Datenmodell mit

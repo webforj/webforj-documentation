@@ -1,5 +1,6 @@
 ---
 title: Asistente de IA
+title_meta: 'craftforJ AI assistant: steps, approvals and models'
 sidebar_position: 7
 description: >-
   Un agente de programación que trabaja dentro de tu aplicación webforJ en

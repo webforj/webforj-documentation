@@ -1,5 +1,6 @@
 ---
 title: Exécuter avec BBjServices
+title_meta: Deprecated webforJ install plugin for BBjServices
 hide_table_of_contents: true
 description: >-
   Plugin webforJ obsolète pour exécuter des applications sur BBjServices.

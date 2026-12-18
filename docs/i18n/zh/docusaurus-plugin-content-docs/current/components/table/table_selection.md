@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: 选择
+title_meta: Java table row selection with checkboxes
 slug: selection
 description: 在 Table 上配置单选、多选或无选择模式，并使用相应的监听器响应行选择事件。
 _i18n_title_hash: 6ff9dd0d34f65181173c1e4bc39939de

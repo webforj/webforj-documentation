@@ -1,5 +1,6 @@
 ---
 title: Paquetes y recursos
+title_meta: Use npm packages and CSS assets in a Java web app
 sidebar_position: 30
 description: >-
   Declara paquetes npm, carga módulos directamente de ellos, instala

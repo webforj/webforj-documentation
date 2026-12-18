@@ -1,5 +1,6 @@
 ---
 title: Navigator
+title_meta: "Java pagination bar with page numbers and layouts"
 sidebar_position: 75
 description: Add pagination controls with the Navigator component, binding to a Paginator or Repository to drive page size, navigation, and labels.
 ---

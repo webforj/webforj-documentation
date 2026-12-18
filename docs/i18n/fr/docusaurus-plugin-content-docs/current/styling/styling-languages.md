@@ -1,5 +1,6 @@
 ---
 title: Langages de style
+title_meta: 'CSS, Sass, Less or Tailwind in a Java web app'
 sidebar_position: 11
 description: >-
   Écrivez vos styles en CSS, compilez-les avec Sass ou Less, ou générez-les avec

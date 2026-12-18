@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Elementit
+title_meta: Use HTML tags and custom elements in Java
 description: >-
   Integroi raakaa HTML:ää ja mukautettuja verkkokomponentteja webforJ:ssä
   Element-luokan avulla: lisää lapsielementtejä, aseta sisältöä ja kutsu

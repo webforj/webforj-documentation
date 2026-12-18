@@ -1,5 +1,6 @@
 ---
 title: 自定义数据源
+title_meta: Connect a REST API or database to a Java UI
 sidebar_position: 4
 description: 通过向 DelegatingRepository 提供查找、计数和按键查找函数，将 REST API、数据库或外部服务接入 webforJ 组件。
 _i18n_title_hash: fef40af7c35e0f087a78842487f49e67

@@ -1,5 +1,6 @@
 ---
 title: Utiliser la DSL
+title_meta: Build UIs with the webforJ Kotlin DSL
 sidebar_position: 10
 description: >-
   Composez des composants webforJ avec le DSL Kotlin à l’aide de fonctions de

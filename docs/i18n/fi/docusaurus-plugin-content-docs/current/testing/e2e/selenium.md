@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Testaus Seleniumilla
+title_meta: Selenium WebDriver tests with JUnit for Java apps
 description: >-
   Ohjaa webforJ-sovellusta JUnitista Selenium WebDriverin ja WebDriverManagerin
   avulla simuloidaksesi käyttäjän toimintoja ja tarkistaaksesi käyttöliittymän

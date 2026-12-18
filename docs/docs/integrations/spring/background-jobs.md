@@ -1,5 +1,6 @@
 ---
 title: Background Jobs
+title_meta: "Spring @Async jobs with live UI progress in Java"
 sidebar_position: 25
 description: Run Spring @Async services from webforJ views and marshal progress and results back to the UI thread with Environment.runLater.
 ---

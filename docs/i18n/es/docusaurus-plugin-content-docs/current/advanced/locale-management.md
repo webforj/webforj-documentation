@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: Gestión de configuración regional
+title_meta: 'Set, detect and switch the locale in a Java app'
 description: >-
   Configura la configuración regional de la aplicación, detecta automáticamente
   el idioma del navegador y responde a cambios de idioma en tiempo de ejecución

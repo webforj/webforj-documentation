@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Configuration
+title_meta: "webforJ configuration: properties, debug, deployment"
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: Configure webforJ apps with properties, deployment options, debugging, licensing, asset minification, and installable app profiles.

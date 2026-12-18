@@ -1,11 +1,13 @@
 ---
 title: Seiten-Sichtbarkeit
+title_meta: Detect when a browser tab is hidden from Java
 sidebar_position: 32
 description: >-
-  Erkennen Sie, wenn der Tab mit Ihrer App zwischen Vorder- und Hintergrund
-  wechselt, und reagieren Sie in Java.
+  Erkennen Sie in Java, wenn Nutzer den Tab wechseln, das Fenster minimieren
+  oder zurückkehren – mit getVisibilityState und einem Listener für
+  Sichtbarkeitsänderungen.
 _i18n_title_hash: 81265a8a403fe0ab7cad1d253e17af5b
-_i18n_description_hash: 321fc422134e216464334627cf977f82
+_i18n_description_hash: 033d50aa60a8158aab7eedfe4e059fb9
 _i18n_hash: 8382d0314f6143663c03e11409de08d5
 ---
 <DocChip chip='since' label='26.01' />

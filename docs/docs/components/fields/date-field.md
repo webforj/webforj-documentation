@@ -1,8 +1,9 @@
 ---
 sidebar_position: 10
 title: DateField
+title_meta: "Java date picker with LocalDate and min/max"
 slug: datefield
-description: A component that provides a default browser-based date picker for selecting a date through an input field.
+description: "Let users type or pick a date with the webforJ DateField: read and set LocalDate values in Java, and limit the range with minimum and maximum dates."
 ---
 
 <DocChip chip='shadow' />

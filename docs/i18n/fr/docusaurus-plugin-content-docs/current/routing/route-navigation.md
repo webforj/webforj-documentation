@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Navigation entre routes
+title_meta: Navigate between pages in a Java web app
 description: >-
   Déclenchez la navigation côté client par programmation avec Router.navigate,
   transmettez des paramètres et changez de vue sans rechargement.

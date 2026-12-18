@@ -1,6 +1,7 @@
 ---
 sidebar_position: 12
 title: Übersetzung
+title_meta: 'Java i18n: translate a web app with bundles'
 description: >-
   Lokalisierte Zeichenfolgen aus Ressourcenbündeln oder benutzerdefinierten
   Quellen mithilfe der t()-Methode, MessageFormat-Platzhaltern und automatischer

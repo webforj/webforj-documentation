@@ -1,5 +1,6 @@
 ---
 title: Spring Data JPA
+title_meta: "Show Spring Data JPA entities in a web table"
 sidebar_position: 20
 description: Adapt Spring Data JPA repositories to webforJ Table and Repository components with SpringDataRepository, pagination, sorting, and Specifications.
 ---

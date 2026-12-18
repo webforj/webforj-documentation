@@ -1,5 +1,6 @@
 ---
 title: Applying Changes
+title_meta: "Apply source changes with craftforJ"
 sidebar_position: 4
 sidebar_class_name: new-content
 description: Review the changes you made in craftforJ as a diff, choose where each one is written, and apply them to your Java source.

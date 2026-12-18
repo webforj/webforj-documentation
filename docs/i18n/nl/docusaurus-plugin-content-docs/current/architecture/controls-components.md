@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Componentarchitectuur
+title_meta: Component architecture of webforJ
 description: >-
   Ontdek hoe webforJ-componenten zijn gebouwd op de basisklasse DwcComponent,
   waarom componentklassen final zijn en waarom compositie overerving vervangt.

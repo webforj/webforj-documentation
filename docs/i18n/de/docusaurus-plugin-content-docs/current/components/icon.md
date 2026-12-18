@@ -1,5 +1,6 @@
 ---
 title: Icon
+title_meta: 'Java SVG icons from Tabler, Feather, Font Awesome'
 sidebar_position: 55
 description: >-
   Skalierbare SVG-Icons mit der Icon-Komponente von Tabler, Feather, Font

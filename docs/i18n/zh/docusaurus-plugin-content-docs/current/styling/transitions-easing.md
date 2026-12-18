@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: 过渡与缓动
+title_meta: Transition and easing tokens in webforJ
 description: 使用统一的 DWC 时长令牌和 cubic-bezier 缓动曲线，为 UI 变化添加动画，打造自然流畅的过渡效果。
 _i18n_title_hash: 69a0b34a7d2c7891737bf58cf112d3c3
 _i18n_description_hash: 1ac2b00435c458a52a4b623472fb3b34

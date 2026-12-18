@@ -1,5 +1,6 @@
 ---
 title: Historial del navegador
+title_meta: Control browser history and the URL from Java
 sidebar_position: 30
 description: >-
   Navega, añade y reemplaza entradas del historial del navegador desde Java para

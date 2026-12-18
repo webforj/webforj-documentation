@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 安全
+title_meta: 'Java route security: authentication and roles'
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: 使用声明式注解，并通过集中机制实施身份验证和授权，保护 webforJ 路由。

@@ -1,5 +1,6 @@
 ---
 title: End-to-endtesten (E2E)
+title_meta: End-to-end testing for Java web apps
 description: >-
   Voer end-to-endtests uit voor webforJ-apps met browserautomatiseringstools
   zoals Selenium en Playwright om realistische gebruikersstromen te simuleren.

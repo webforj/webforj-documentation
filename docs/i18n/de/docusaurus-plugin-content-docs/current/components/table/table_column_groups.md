@@ -1,5 +1,6 @@
 ---
 title: Spaltengruppen
+title_meta: Java table column groups and multi-row headers
 sidebar_position: 7
 description: >-
   Tabellenspalten mit ColumnGroup.of und setColumnGroups unter gemeinsamen,

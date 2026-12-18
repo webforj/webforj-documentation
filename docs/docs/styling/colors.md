@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Colors
+title_meta: "Change the color palette of a Java web app"
 description: Configure DWC color palettes through hue and saturation seeds that generate consistent shades for primary, status, and neutral tones.
 ---
 

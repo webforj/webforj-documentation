@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Erste Schritte
+title_meta: Write a Java UI test with JUnit and no browser
 description: >-
   Fügen Sie die webforJ TestBed-Abhängigkeit hinzu, schreiben Sie einen ersten
   browserlosen JUnit-Test, der eine Ansicht hinzufügt und mit ComponentLocator

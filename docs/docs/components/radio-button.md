@@ -1,5 +1,6 @@
 ---
 title: RadioButton
+title_meta: "Java radio button with switch style and labels"
 slug: radiobutton
 sidebar_position: 95
 description: Add a single-choice RadioButton with text positioning, activation modes, and grouping for mutually exclusive selections.

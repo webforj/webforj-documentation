@@ -1,9 +1,10 @@
 ---
 title: 消息
+title_meta: Java message dialog that waits for the user
 sidebar_position: 30
-description: 显示带有 OK 按钮的阻塞式 MessageDialog，并可配置消息类型、对齐方式、模糊效果和超时时间。
+description: 在 Java Web 应用中显示带“确定”按钮的模态消息并等待用户操作：支持信息、警告和错误类型，以及按钮文本、对齐方式、模糊效果和超时设置。
 _i18n_title_hash: 4c2a8fe7eaf24721cc7a9f0175115bd4
-_i18n_description_hash: ac7c6261e4ef79ecfd41ab04576792c9
+_i18n_description_hash: 631ff8f3f1a8a4c5b7b7fc25f45ca442
 _i18n_hash: b90d101884ed5ce8f6be2604ec637aee
 ---
 <DocChip chip='shadow' />

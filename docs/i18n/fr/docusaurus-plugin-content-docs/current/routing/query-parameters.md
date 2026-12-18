@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Paramètres de requête
+title_meta: Read URL query parameters in a Java web app
 description: >-
   Lisez, convertissez et parcourez les valeurs des paramètres de requête URL
   dans les vues webforJ avec les API ParametersBag et Location.

@@ -1,5 +1,6 @@
 ---
 title: Deploying
+title_meta: "Package and deploy webforJ apps with BBjShip goals"
 sidebar_position: 5
 description: Package, deploy and undeploy webforJ apps in BBjServices with the bbj-package, bbj-deploy and bbj-undeploy goals of the webforJ Maven plugin.
 ---

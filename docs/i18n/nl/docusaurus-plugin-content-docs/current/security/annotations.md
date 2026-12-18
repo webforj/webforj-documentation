@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Beveiligingsannotaties
+title_meta: '@RolesAllowed and @PermitAll on Java web routes'
 description: >-
   Beperk webforJ-routes declaratief met de annotaties @AnonymousAccess,
   @PermitAll, @RolesAllowed en @DenyAll.

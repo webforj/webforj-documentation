@@ -1,5 +1,6 @@
 ---
 title: 使用 DSL
+title_meta: Build UIs with the webforJ Kotlin DSL
 sidebar_position: 10
 description: 使用 Kotlin DSL 组合 webforJ 组件，通过 camelCase 构建函数、嵌套代码块和接收者作用域配置。
 _i18n_title_hash: 19889ee2d799cdb3e9247afdc3b75822

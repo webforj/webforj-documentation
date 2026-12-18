@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Renderizado
+title_meta: 'Java table cell renderers: badges, icons, links'
 slug: rendering
 description: >-
   Transforma las celdas de Table en texto, insignias, iconos, enlaces o HTML

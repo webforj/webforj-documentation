@@ -1,5 +1,6 @@
 ---
 title: Alert
+title_meta: "Java alert messages with themes and close events"
 sidebar_position: 5
 description: Display contextual feedback messages with the Alert component, including themes, expanses, dismissible close events, and rich content.
 ---

@@ -1,5 +1,6 @@
 ---
 title: Aspecto y comportamiento de Swing
+title_meta: Swing look and feel that matches your web app
 sidebar_position: 5
 description: >-
   Aplica a una aplicación Swing integrada los colores, fuentes, botones y

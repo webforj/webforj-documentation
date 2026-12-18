@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: 常见威胁
+title_meta: 'Prevent XSS, CSRF and SQL injection in Java'
 description: 跨站脚本攻击（XSS）、跨站请求伪造（CSRF）和 SQL 注入等常见网络威胁如何影响 webforJ 应用，框架会处理哪些问题，以及哪些责任仍由你承担。
 _i18n_title_hash: 8b4d1efc268346c8ba8112962bcc171f
 _i18n_description_hash: 2c7e5b606d702abcaeca6493759538d7

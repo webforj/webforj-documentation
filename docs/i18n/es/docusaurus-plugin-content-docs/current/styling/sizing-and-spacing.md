@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Tamaños y espaciado
+title_meta: Sizing and spacing tokens in webforJ
 description: >-
   Aplica una escala coherente de tamaños y espaciado de componentes en todos los
   diseños mediante las variables CSS de tamaño y espacio de DWC basadas en rem.

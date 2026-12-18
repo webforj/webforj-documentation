@@ -1,5 +1,6 @@
 ---
 title: Opdrachtregel
+title_meta: BBjShip command line reference
 sidebar_position: 7
 description: >-
   De bbjship-opdrachten die een BBj-beheerder op de BBj-machine uitvoert om het

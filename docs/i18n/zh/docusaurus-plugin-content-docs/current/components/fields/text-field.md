@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: TextField
+title_meta: 'Java text field for email, phone, URL and search'
 slug: textfield
 description: 使用 webforJ TextField 让用户输入和编辑单行文本，并支持电子邮件、电话、URL 和搜索类型、正则模式、占位符及长度限制。
 _i18n_title_hash: f0bfb289e820988a0d3e577bed6156a8

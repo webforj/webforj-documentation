@@ -1,5 +1,6 @@
 ---
 title: 调试
+title_meta: 'Debug a Java web app in IntelliJ, VS Code, Eclipse'
 sidebar_position: 15
 description: >-
   使用 Visual Studio Code、IntelliJ IDEA 或 Eclipse，通过 Jetty 在 8000 端口连接正在运行的

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: JavaScript uitvoeren
+title_meta: Execute JavaScript from Java and read the result
 description: >-
   Voer client-side JavaScript vanuit Java uit met executeJs, executeJsAsync en
   executeJsVoidAsync op app- of elementniveau.

@@ -1,5 +1,6 @@
 ---
 title: 空白
+title_meta: Blank archetype for a new webforJ app
 description: 使用空白原型创建精简的 webforJ 项目，从零开始构建应用结构，不包含预定义组件。
 sidebar_position: 1
 hide_table_of_contents: true

@@ -1,12 +1,14 @@
 ---
 sidebar_position: 10
 title: DateField
+title_meta: Java date picker with LocalDate and min/max
 slug: datefield
 description: >-
-  Un composant qui fournit un sélecteur de date intégré au navigateur pour
-  choisir une date dans un champ de saisie.
+  Laissez les utilisateurs saisir ou choisir une date avec DateField de webforJ,
+  lire et définir des valeurs LocalDate en Java, et limiter la plage par des
+  dates minimale et maximale.
 _i18n_title_hash: b499b8faa9f8e4e7037e2720e4af216e
-_i18n_description_hash: 238653416ff3af7d9a9105dc7d262bc8
+_i18n_description_hash: 217c58759fc9ceffad7247ce691582fd
 _i18n_hash: 173c4a1d080dc6e0c01828131af61c08
 ---
 <DocChip chip='shadow' />

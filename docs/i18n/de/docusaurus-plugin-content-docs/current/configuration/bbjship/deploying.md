@@ -1,5 +1,6 @@
 ---
 title: Bereitstellung
+title_meta: Package and deploy webforJ apps with BBjShip goals
 sidebar_position: 5
 description: >-
   Paketieren, bereitstellen und entfernen Sie webforJ-Apps in BBjServices mit

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Actualizaciones Automatizadas
+title_meta: Automated webforJ upgrades with OpenRewrite
 description: >-
   Migra automáticamente proyectos de webforJ entre versiones con recetas de
   OpenRewrite que renombran las API, actualizan dependencias y señalan ajustes

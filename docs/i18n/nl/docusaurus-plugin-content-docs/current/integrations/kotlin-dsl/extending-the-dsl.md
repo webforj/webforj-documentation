@@ -1,5 +1,6 @@
 ---
 title: De DSL uitbreiden
+title_meta: Extend the webforJ Kotlin DSL
 sidebar_position: 20
 description: >-
   Voeg aangepaste componenten en samengestelde widgets toe aan de webforJ Kotlin

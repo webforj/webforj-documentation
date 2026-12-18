@@ -1,5 +1,6 @@
 ---
 title: Repaso
+title_meta: Pull to refresh in a Java web app
 sidebar_position: 101
 description: >-
   Activa la actualización al deslizar hacia abajo en áreas desplazables con el

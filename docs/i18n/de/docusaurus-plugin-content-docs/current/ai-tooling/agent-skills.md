@@ -1,5 +1,6 @@
 ---
 title: Agentenfähigkeiten
+title_meta: Agent Skills for webforJ AI coding
 sidebar_position: 10
 description: >-
   Installieren Sie Agent Skills, damit KI-Assistenten webforJ-Workflows für

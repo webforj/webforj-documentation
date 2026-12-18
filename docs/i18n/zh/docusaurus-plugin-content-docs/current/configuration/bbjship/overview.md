@@ -1,5 +1,6 @@
 ---
 title: BBjShip
+title_meta: BBjShip deployment for webforJ apps
 sidebar_position: 1
 hide_table_of_contents: true
 description: 使用 BBjShip 和 webforJ Maven 插件将 webforJ 应用部署到 BBjServices，并在开发期间通过本地 BBj 运行应用。

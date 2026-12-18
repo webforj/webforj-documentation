@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Routetypen
+title_meta: View routes vs layout routes in a Java web app
 description: >-
   Maak onderscheid tussen webforJ-weergaveroutes die URL-segmenten
   vertegenwoordigen en lay-outroutes die gedeelde UI omhullen zonder het pad te

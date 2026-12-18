@@ -1,5 +1,6 @@
 ---
 title: Projekteinrichtung
+title_meta: 'Tutorial: webforJ project setup'
 sidebar_position: 1
 description: >-
   Holen Sie das webforJ-Tutorialprojekt per Quellcode, startforJ oder

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: 上下文结果
+title_meta: Show form errors and focus invalid fields in Java
 description: >-
   检查 BindingContext 写入后的 ValidationResult，响应
   BindingContextValidateEvent，并自动聚焦首个验证错误。

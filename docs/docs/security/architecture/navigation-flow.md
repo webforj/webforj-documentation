@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Navigation Flow
+title_meta: "Secured navigation flow in webforJ"
 description: Trace how RouteSecurityObserver intercepts navigation, runs evaluators, and redirects users before any view renders.
 ---
 

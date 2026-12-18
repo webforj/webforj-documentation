@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Reititettävät sovellukset
+title_meta: Enable routing in a Java app with @Routify
 description: >-
   Ota webforJ-reititys käyttöön @Routify-annotaatiolla pakettien skannaamiseen,
   kehysten hallintaan ja selaimen historian ohjaamiseen.

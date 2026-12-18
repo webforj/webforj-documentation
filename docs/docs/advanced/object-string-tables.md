@@ -1,5 +1,6 @@
 ---
 title: Object and String Tables
+title_meta: "Store objects app-wide or per session in Java"
 sidebar_position: 45
 description: Store shared Java objects and string values app-wide or per HTTP session with ObjectTable, SessionObjectTable, and StringTable.
 ---

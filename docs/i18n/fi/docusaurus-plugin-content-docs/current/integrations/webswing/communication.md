@@ -1,5 +1,6 @@
 ---
 title: Viestintä
+title_meta: Connect a Swing app to a web app with Webswing
 sidebar_position: 3
 description: >-
   Välitä toimintoja ja tapahtumia webforJ-sovelluksen ja upotetun

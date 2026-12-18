@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Routehiërarchie
+title_meta: Organize Java routes into parent-child trees
 hide_giscus_comments: true
 description: >-
   Organiseer webforJ-routes in ouder-kindstructuren met weergaveroutes,

@@ -1,5 +1,6 @@
 ---
 title: Objekt- und Zeichenketten-Tabellen
+title_meta: Store objects app-wide or per session in Java
 sidebar_position: 45
 description: >-
   Speichern Sie gemeinsam genutzte Java-Objekte und Zeichenfolgenwerte

@@ -1,5 +1,6 @@
 ---
 title: Tables d'objets et de chaînes
+title_meta: Store objects app-wide or per session in Java
 sidebar_position: 45
 description: >-
   Stockez des objets Java partagés et des chaînes à l’échelle de l’application

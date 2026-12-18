@@ -1,5 +1,6 @@
 ---
 title: Routing und Composites
+title_meta: 'Tutorial: routing and composites'
 sidebar_position: 4
 description: >-
   Tutorial, Schritt 3: Verlagern Sie die Benutzeroberfläche auf eine eigene

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: 阴影
+title_meta: Shadow tokens for Java web app styling
 description: 使用 DWC box-shadow 阴影等级为元素分层，从 xs 到 2xl，并自动适配浅色和深色模式。
 _i18n_title_hash: dde98fa66ef8081029ffb8f24d643c89
 _i18n_description_hash: 7df2812ce68443fa138e9f5942ad4039

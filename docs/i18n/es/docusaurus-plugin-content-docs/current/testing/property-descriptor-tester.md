@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 4
 title: PropertyDescriptorTester
+title_meta: PropertyDescriptorTester for components
 description: >-
   Valida los campos de PropertyDescriptor en componentes web envueltos
   comprobando getters, setters y valores predeterminados con

@@ -1,5 +1,6 @@
 ---
 title: Fournisseur de registre de routes
+title_meta: 'Custom route registry provider for Spring, CDI, OSGi'
 sidebar_position: 60
 description: >-
   Remplacez l’analyse des routes par défaut par un fournisseur SPI personnalisé

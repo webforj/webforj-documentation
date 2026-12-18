@@ -1,6 +1,7 @@
 ---
 sidebar_position: 40
 title: 压缩插件
+title_meta: Minifier plugin for webforJ assets
 description: 在 Maven 或 Gradle 生产构建期间，发现并压缩 webforJ 注解引用的 CSS 和 JavaScript 资源。
 _i18n_title_hash: ce0a54c72328ba87c49f170cd4776dbb
 _i18n_description_hash: e55310fa8ef52e6699f57b08e42f2333

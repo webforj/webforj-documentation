@@ -1,5 +1,6 @@
 ---
 title: Namensräume
+title_meta: Share state between sessions in a Java web app
 sidebar_position: 40
 description: >-
   Teilen Sie threadsichere Schlüssel-Wert-Daten über Sitzungen, Thread-Gruppen

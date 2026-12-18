@@ -1,6 +1,7 @@
 ---
 sidebar_position: 25
 title: NumberField
+title_meta: "Java number field with min, max and step values"
 slug: numberfield
 description: A component that provides a default browser-based input field for entering numeric values, with built-in controls for incrementing or decrementing the value.
 ---

@@ -1,5 +1,6 @@
 ---
 title: Configuration du projet
+title_meta: 'Tutorial: webforJ project setup'
 sidebar_position: 1
 description: >-
   Obtenez le projet tutoriel webforJ via son code source, startforJ ou la ligne

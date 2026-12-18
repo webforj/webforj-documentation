@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Yleiset uhat
+title_meta: 'Prevent XSS, CSRF and SQL injection in Java'
 description: >-
   Miten yleiset verkkouhat, kuten XSS, CSRF ja SQL-injektio, vaikuttavat
   webforJ-sovellukseen, mitä kehys hoitaa ja mistä vastaat itse.

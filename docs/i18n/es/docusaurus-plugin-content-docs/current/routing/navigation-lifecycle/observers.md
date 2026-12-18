@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Observadores de ciclo de vida
+title_meta: Run Java code when a route is entered or left
 description: >-
   Conéctate a las etapas del ciclo de vida de las rutas implementando las
   interfaces observadoras WillEnter, DidEnter, WillLeave, DidLeave y Activate.

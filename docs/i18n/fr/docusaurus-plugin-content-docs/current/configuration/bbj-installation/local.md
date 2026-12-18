@@ -1,4 +1,5 @@
 ---
+title_meta: Local BBjServices installation for webforJ
 sidebar_position: 4
 description: >-
   Installez BBj localement et utilisez le gestionnaire de plugins pour

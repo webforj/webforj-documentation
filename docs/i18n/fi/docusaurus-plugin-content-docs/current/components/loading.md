@@ -1,5 +1,6 @@
 ---
 title: Lataaminen
+title_meta: Java loading overlay with spinner and backdrop
 sidebar_position: 65
 description: >-
   Peitä vanhempisäilö Loading-komponentilla ja estä vuorovaikutus asynkronisten

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Campos
+title_meta: 'Java form fields: labels, helper text, required'
 hide_giscus_comments: true
 description: >-
   Comparte propiedades comunes de campo entre los componentes de entrada de

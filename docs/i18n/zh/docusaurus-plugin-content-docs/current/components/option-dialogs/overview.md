@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: 选项对话框
+title_meta: JOptionPane-style dialogs for Java web apps
 hide_giscus_comments: true
 description: 在 webforJ 中构建模态对话框，在用户响应前阻止服务器执行，沿用 Swing 的 JOptionPane 模式。
 _i18n_title_hash: bb95c24008fccb9eb46dea4c70a999a2

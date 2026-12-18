@@ -1,5 +1,6 @@
 ---
 title: Tekoälyavustaja
+title_meta: 'craftforJ AI assistant: steps, approvals and models'
 sidebar_position: 7
 description: >-
   Koodausagentti, joka toimii käynnissä olevassa webforJ-sovelluksessasi,

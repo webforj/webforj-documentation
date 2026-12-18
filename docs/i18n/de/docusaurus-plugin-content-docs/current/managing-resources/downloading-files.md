@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Dateien herunterladen
+title_meta: Download a file in the browser from Java
 description: >-
   Starten Sie clientseitige Downloads in webforJ mit den Download-Methoden von
   Page, die Eingabestreams, Byte-Arrays, Dateien oder Ressourcenpfade

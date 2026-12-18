@@ -1,5 +1,6 @@
 ---
 title: Geltungsbereiche
+title_meta: 'Spring session, tab and route scopes for web UIs'
 sidebar_position: 16
 description: >-
   Steuern Sie mit WebforjSessionScope, EnvironmentScope und RouteScope die

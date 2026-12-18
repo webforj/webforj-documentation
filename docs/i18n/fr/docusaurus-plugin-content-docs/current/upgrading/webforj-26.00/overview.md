@@ -1,5 +1,6 @@
 ---
 title: Mise à niveau vers 26.00
+title_meta: Upgrade guide to webforJ 26.00
 description: >-
   Mettez à niveau une application webforJ de 25.00 vers 26.00 : Java 21 ou 25,
   nouvelle URL du dépôt Maven, changements de Spring Boot, des API Table et

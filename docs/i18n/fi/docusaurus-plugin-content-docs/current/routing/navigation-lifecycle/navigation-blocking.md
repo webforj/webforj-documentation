@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Navigoinnin estäminen
+title_meta: Warn about unsaved changes before leaving a page
 description: >-
   Sieppaa navigointi WillLeaveObserverin estokäsittelijöillä ja
   beforeunload-tapahtumalla suojataksesi tallentamattomat muutokset.

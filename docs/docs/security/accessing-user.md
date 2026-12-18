@@ -1,5 +1,6 @@
 ---
 title: Accessing User
+title_meta: "Get the current Spring Security user in a Java UI"
 sidebar_position: 4
 description: Read the current user, roles, and authorities from Spring Security's SecurityContextHolder inside webforJ views.
 ---

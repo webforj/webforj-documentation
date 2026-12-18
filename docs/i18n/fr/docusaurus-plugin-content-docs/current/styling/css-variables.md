@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Variables CSS
+title_meta: CSS variables in webforJ apps
 description: >-
   Définissez, gérez la portée et utilisez des propriétés CSS personnalisées pour
   contrôler le style des composants webforJ à l’exécution, sans préprocesseur.

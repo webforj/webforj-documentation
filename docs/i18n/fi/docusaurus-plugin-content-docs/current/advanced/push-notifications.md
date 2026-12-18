@@ -1,6 +1,7 @@
 ---
 sidebar_position: 39
 title: Push-ilmoitukset
+title_meta: 'Java web push notifications: subscribe and send'
 description: >-
   Käytä luokkia Push, PushSender ja PushMessage selainten tilaamiseen ja
   ilmoitusten lähettämiseen palvelimelta, vaikka sovellus ei olisi auki.

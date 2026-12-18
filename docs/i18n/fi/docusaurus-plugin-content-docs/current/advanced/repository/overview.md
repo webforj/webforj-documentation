@@ -1,5 +1,6 @@
 ---
 title: Tietovarasto
+title_meta: 'Java repository: bind data collections to the UI'
 sidebar_position: 1
 description: >-
   Yhdistä tietokokoelmat käyttöliittymäkomponentteihin CollectionRepositoryn

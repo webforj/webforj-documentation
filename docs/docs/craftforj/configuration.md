@@ -1,5 +1,6 @@
 ---
 title: "craftforJ configuration"
+title_meta: "Configure the craftforJ development tool"
 sidebar_label: "Configuration"
 sidebar_position: 8
 description: "Every craftforJ property for webforj.conf or application.properties, with its type and default, and what changes when you turn each feature off."

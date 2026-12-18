@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: User interaction
+title_meta: "Simulate user interaction in TestBed"
 description: Act on the components of a TestBed test through the same gestures a user makes, and get the same events a user causes.
 ---
 

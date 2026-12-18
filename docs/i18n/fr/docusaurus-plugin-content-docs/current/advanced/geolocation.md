@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Géolocalisation
+title_meta: Get the user's geolocation in a Java web app
 description: >-
   Demandez et suivez la position géographique de l’appareil avec la classe
   Geolocation, en réglant la haute précision, le délai d’expiration et l’âge

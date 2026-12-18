@@ -1,5 +1,6 @@
 ---
 title: Tietojen käsittely
+title_meta: 'Tutorial: work with data in webforJ'
 sidebar_position: 3
 description: >-
   Opetusohjelman vaihe 2: luo asiakastietomalli Spring-annotaatioilla, hallitse

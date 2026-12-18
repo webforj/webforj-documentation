@@ -1,5 +1,6 @@
 ---
 title: 样式设置
+title_meta: 'Style a Java web app: CSS, themes and Figma kit'
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: 使用 DWC 设计系统为 webforJ 应用设置样式，利用 CSS 自定义属性、调色板、Shadow Parts 和 Figma 套件。

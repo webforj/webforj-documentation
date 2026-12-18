@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Elementtiyhdistelmä
+title_meta: 'Wrap a web component in Java: ElementComposite'
 description: >-
   Tuo mukautetun HTML-elementin tai kolmannen osapuolen web-komponentin
   ominaisuudet, attribuutit ja tapahtumat Java-rajapintaan

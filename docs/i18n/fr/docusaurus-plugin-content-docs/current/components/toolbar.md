@@ -1,5 +1,6 @@
 ---
 title: Toolbar
+title_meta: Java toolbar with slots and a compact mode
 sidebar_position: 145
 description: >-
   Organisez les commandes d’action avec le composant Toolbar, en plaçant les

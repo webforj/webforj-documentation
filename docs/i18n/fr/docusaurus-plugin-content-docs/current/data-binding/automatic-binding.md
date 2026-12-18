@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Liaison automatique
+title_meta: Bind form fields to Java bean properties by name
 description: >-
   Liez automatiquement les champs de l’interface utilisateur aux propriétés d’un
   bean avec BindingContext.of et les annotations UseProperty, BindingExclude et

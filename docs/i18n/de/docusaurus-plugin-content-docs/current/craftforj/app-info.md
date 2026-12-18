@@ -1,5 +1,6 @@
 ---
 title: App-Info
+title_meta: App info panel in the craftforJ tool
 sidebar_position: 10
 description: >-
   craftforJ App-Info zeigt, womit Ihre App tatsächlich läuft: die Versionen von

@@ -1,5 +1,6 @@
 ---
 title: Open a view with input
+title_meta: "Open an MCP App view with input"
 sidebar_position: 15
 description: "Accept structured opening input in a routed MCP App so the AI picks the initial state of the view, and choose the display mode the client uses to show it."
 ---

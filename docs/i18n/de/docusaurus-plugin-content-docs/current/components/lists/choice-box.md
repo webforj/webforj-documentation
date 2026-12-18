@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: ChoiceBox
+title_meta: Java dropdown select list with the ChoiceBox
 slug: choicebox
 description: >-
   Wählen Sie mit dem ChoiceBox-Dropdown einen einzelnen Wert aus einer

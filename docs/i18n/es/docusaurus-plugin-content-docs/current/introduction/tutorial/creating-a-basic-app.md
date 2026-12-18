@@ -1,5 +1,6 @@
 ---
 title: Creando una app básica
+title_meta: 'Tutorial: create a basic webforJ app'
 sidebar_position: 2
 description: >-
   Paso 1 del tutorial: crea la clase principal de una aplicación de webforJ y

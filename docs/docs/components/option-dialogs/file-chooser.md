@@ -1,5 +1,6 @@
 ---
 title: File Chooser
+title_meta: "Java file chooser dialog for files on the server"
 sidebar_position: 10
 description: Open a blocking FileChooserDialog to let users pick files or directories from the server, with selection modes and initial paths.
 ---

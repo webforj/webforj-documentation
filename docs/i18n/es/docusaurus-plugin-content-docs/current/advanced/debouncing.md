@@ -1,6 +1,7 @@
 ---
 sidebar_position: 21
 title: Antirrebote
+title_meta: Java debounce for search as you type and autosave
 slug: debouncing
 description: >-
   Retrasa las acciones hasta que la actividad se estabilice con la clase

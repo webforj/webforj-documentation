@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Contextresultaten
+title_meta: Show form errors and focus invalid fields in Java
 description: >-
   Controleer ValidationResult na een schrijfactie van BindingContext, reageer op
   BindingContextValidateEvent en focus automatisch op de eerste validatiefout.

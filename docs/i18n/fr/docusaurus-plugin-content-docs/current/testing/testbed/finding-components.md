@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Trouver des composants
+title_meta: Find components in TestBed UI tests
 description: >-
   Décrivez les composants ciblés par un test TestBed comme un utilisateur les
   identifierait sur la page : par type, texte, libellé et contenu.

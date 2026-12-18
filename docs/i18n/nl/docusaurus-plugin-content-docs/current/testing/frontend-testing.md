@@ -1,5 +1,6 @@
 ---
 title: Frontend-testen
+title_meta: Frontend testing for webforJ apps
 sidebar_position: 5
 description: >-
   Test de TypeScript-broncode en clientlogica van een webforJ-app met de

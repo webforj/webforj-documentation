@@ -1,6 +1,7 @@
 ---
 sidebar_position: 8
 title: Pinnat
+title_meta: Surface tokens for Java web app styling
 description: >-
   Jäsennä käyttöliittymän hierarkiaa kolmella tilan mukaan mukautuvalla
   DWC-pintatokenilla sivujen taustoille, korteille sekä ponnahdusikkunoille tai

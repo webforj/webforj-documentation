@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Validatoren
+title_meta: Custom validators for Java form fields
 description: >-
   Koppel validators aan bindings met useValidator, implementeer herbruikbare
   Validator-klassen en overschrijf berichten per UI-veld.

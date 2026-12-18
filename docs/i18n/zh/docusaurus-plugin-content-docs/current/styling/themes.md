@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: 主题
+title_meta: Dark mode and custom themes in a Java web app
 description: 使用 @AppTheme 应用内置的浅色、深色和纯深色主题，或通过 data-app-theme 选择器定义自定义主题。
 _i18n_title_hash: 83915d1254927f41241e8630890bec6e
 _i18n_description_hash: 1368c75dc54022ae158f6ea3e7ffd22e

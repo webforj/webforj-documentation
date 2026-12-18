@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: PasswordField
+title_meta: "Java password field with show and hide toggle"
 slug: passwordfield
 description: "Let users enter a password securely with the webforJ PasswordField: masked input, a visibility toggle, pattern matching, and minimum and maximum length."
 ---

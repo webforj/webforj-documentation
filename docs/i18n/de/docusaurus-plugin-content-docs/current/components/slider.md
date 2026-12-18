@@ -1,5 +1,6 @@
 ---
 title: Slider
+title_meta: 'Java slider with min, max, ticks and tooltips'
 sidebar_position: 101
 description: >-
   Lassen Sie Nutzer mit der Slider-Komponente einen Zahlenwert auswählen – mit

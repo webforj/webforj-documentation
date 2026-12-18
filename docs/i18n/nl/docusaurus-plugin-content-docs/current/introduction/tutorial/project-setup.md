@@ -1,5 +1,6 @@
 ---
 title: Project instellen
+title_meta: 'Tutorial: webforJ project setup'
 sidebar_position: 1
 description: >-
   Haal het webforJ-tutorialproject op via de broncode, startforJ of de

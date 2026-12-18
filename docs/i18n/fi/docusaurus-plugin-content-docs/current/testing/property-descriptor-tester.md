@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 4
 title: PropertyDescriptorTester
+title_meta: PropertyDescriptorTester for components
 description: >-
   Varmista käärittyjen web-komponenttien PropertyDescriptor-kentät tarkistamalla
   getterit, setterit ja oletusarvot PropertyDescriptorTesterillä.

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: 字段
+title_meta: 'Java form fields: labels, helper text, required'
 hide_giscus_comments: true
 description: 在 webforJ 输入组件间共享通用字段属性，包括标签、辅助文本、必填状态、拼写检查以及前缀或后缀插槽。
 _i18n_title_hash: a4ca5edd20d0b5d502ebece575681f58

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: 可路由应用
+title_meta: Enable routing in a Java app with @Routify
 description: 使用 @Routify 注解启用 webforJ 路由，扫描软件包、管理框架并控制浏览器历史记录。
 _i18n_title_hash: afbbb0ecce6720c310b7f377107a8c4b
 _i18n_description_hash: 706242abdbb1742879ab084137767921

@@ -1,5 +1,6 @@
 ---
 title: 升级到 26.00
+title_meta: Upgrade guide to webforJ 26.00
 description: >-
   将 webforJ 应用从 25.00 升级到 26.00：Java 21 或 25、新 Maven 仓库 URL、Spring Boot、Table 和
   Repository API 变更，以及 DWC 26。

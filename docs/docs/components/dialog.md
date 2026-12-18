@@ -1,5 +1,6 @@
 ---
 title: Dialog
+title_meta: "Java modal dialog: draggable, full screen, themed"
 sidebar_position: 30
 description: Open modal popups with the Dialog component, including header, content, and footer sections, backdrop blur, and configurable close behavior.
 ---

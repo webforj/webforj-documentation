@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Shadow-Bereiche
+title_meta: 'CSS ::part() selector: style shadow DOM elements'
 description: >-
   Greifen Sie mit dem CSS-Selektor ::part() auf das Shadow DOM von
   webforJ-Komponenten zu, um interne Elemente zu gestalten und die Kapselung zu

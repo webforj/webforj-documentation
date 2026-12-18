@@ -1,5 +1,6 @@
 ---
 title: CheckBox
+title_meta: Java checkbox with labels and indeterminate state
 sidebar_position: 20
 description: 使用 CheckBox 组件切换单项设置或选择多个选项，并支持文本位置调整和不确定状态。
 _i18n_title_hash: 7ea0f1332ade5b23b34502a3bfe715a2

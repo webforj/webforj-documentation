@@ -1,5 +1,6 @@
 ---
 title: 热替换
+title_meta: 'Java hotswap: apply class changes, no restart'
 sidebar_position: 10
 sidebar_class_name: new-content
 description: 无需重启，即可通过在 webforJ 构建插件中配置 HotswapAgent 或 JRebel，将编译后的类更改应用到正在运行的 webforJ 应用。

@@ -1,5 +1,6 @@
 ---
 title: Less
+title_meta: Compile Less to CSS in a Java web app
 sidebar_position: 40
 description: 使用 webforj-less 扩展将 Less 编译为 CSS，将类绑定到样式表，并通过 bun.config.ts 传递 Less 选项。
 _i18n_title_hash: 1cfdf0e8d0c87a228c1f40d9bee7888b

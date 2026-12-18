@@ -1,5 +1,6 @@
 ---
 title: Créer une app de base
+title_meta: 'Tutorial: create a basic webforJ app'
 sidebar_position: 2
 description: >-
   Étape 1 : créez la classe principale d’une application webforJ et Spring Boot,

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 16
 title: MaskDecorator
+title_meta: 'Format strings, numbers and dates with Java masks'
 description: >-
   Muotoile ja jäsennä merkkijonoja, lukuja, päivämääriä ja kellonaikoja
   syöttökenttien ulkopuolella käyttäen samaa maskisyntaksia kuin webforJ:n

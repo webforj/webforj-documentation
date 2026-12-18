@@ -1,5 +1,6 @@
 ---
 title: Querying data
+title_meta: "Filter, sort and paginate a Java repository"
 sidebar_position: 3
 description: Build typed filters, sorting, and pagination with QueryableRepository and RepositoryCriteria for in-memory collections or external sources.
 ---

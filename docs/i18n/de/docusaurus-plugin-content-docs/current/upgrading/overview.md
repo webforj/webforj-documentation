@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Upgrade-Anleitungen
+title_meta: webforJ version upgrade guides
 description: >-
   Verstehen Sie den Release-Zyklus von webforJ für Haupt-, Neben- und
   Patch-Versionen und finden Sie Anleitungen zum Upgrade von Apps zwischen

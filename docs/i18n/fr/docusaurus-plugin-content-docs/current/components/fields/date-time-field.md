@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: DateTimeField
+title_meta: Java date time picker with LocalDateTime values
 slug: datetimefield
 description: >-
   Un composant qui fournit un sélecteur de date et d’heure natif du navigateur,

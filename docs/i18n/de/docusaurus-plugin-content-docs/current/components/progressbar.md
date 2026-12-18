@@ -1,5 +1,6 @@
 ---
 title: ProgressBar
+title_meta: 'Java progress bar: determinate and indeterminate'
 sidebar_position: 90
 description: >-
   Visualisieren Sie den Aufgabenfortschritt mit der ProgressBar-Komponente, die

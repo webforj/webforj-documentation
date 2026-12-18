@@ -1,7 +1,8 @@
 ---
 title: Test an MCP App
+title_meta: "Test an MCP App built with webforJ"
 sidebar_position: 10
-description: Test a webforJ MCP App with an MCP Apps-capable host, including the Codex app, Claude Desktop, and MCPJam.
+description: "Test a webforJ MCP App in the Codex app, Claude Desktop and MCPJam: expose a local app over HTTPS, connect the client, and check that the view renders."
 ---
 
 webforJ MCP Apps can run in any MCP Apps-capable host. The instructions here cover the Codex app and Claude Desktop through a reachable HTTPS endpoint, and MCPJam through localhost. The minimal no-input `inventory` tool from the [Spring Boot setup](./spring) is enough to confirm that a host can discover the tool and render the Inventory view.

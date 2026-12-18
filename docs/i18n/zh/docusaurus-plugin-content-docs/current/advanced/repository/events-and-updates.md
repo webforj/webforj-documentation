@@ -1,5 +1,6 @@
 ---
 title: 事件与更新
+title_meta: 'Java repository events: refresh the UI on commit'
 sidebar_position: 5
 description: 通过 RepositoryCommitEvent 监听器响应仓库提交，选择单实体或批量更新，并管理监听器注册。
 _i18n_title_hash: 24390d42536d1e902ce18deff9a6b0eb

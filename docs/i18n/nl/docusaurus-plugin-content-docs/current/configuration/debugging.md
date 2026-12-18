@@ -1,5 +1,6 @@
 ---
 title: Foutopsporing
+title_meta: 'Debug a Java web app in IntelliJ, VS Code, Eclipse'
 sidebar_position: 15
 description: >-
   Koppel vanuit Visual Studio Code, IntelliJ IDEA of Eclipse een externe

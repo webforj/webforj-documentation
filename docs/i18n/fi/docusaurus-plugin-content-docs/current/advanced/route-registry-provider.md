@@ -1,5 +1,6 @@
 ---
 title: Reittirekisterin tarjoaja
+title_meta: 'Custom route registry provider for Spring, CDI, OSGi'
 sidebar_position: 60
 description: >-
   Ohita oletusreittien skannaus mukautetulla SPI-tarjoajalla ja yhdistä

@@ -1,5 +1,6 @@
 ---
 title: Extensions
+title_meta: "Bundler extensions in webforJ: bun.config.ts setup"
 hide_giscus_comments: true
 description: Understand how a bundler extension contributes a compiler, the three ways an extension activates, how to configure one through bun.config.ts, and how to write your own.
 ---

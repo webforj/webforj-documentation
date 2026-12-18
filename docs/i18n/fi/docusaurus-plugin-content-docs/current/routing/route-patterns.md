@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Reittimallit
+title_meta: 'Java route parameters, wildcards and regex'
 description: >-
   Määritä dynaamiset URL-segmentit, valinnaiset parametrit, jokerimerkit ja
   säännöllisten lausekkeiden ehdot webforJ-reittien tarkkaan täsmäytykseen.

@@ -1,5 +1,6 @@
 ---
 title: Dialog
+title_meta: 'Java modal dialog: draggable, full screen, themed'
 sidebar_position: 30
 description: 使用 Dialog 组件打开模态弹窗，包含标题、内容和页脚区域、背景模糊效果及可配置的关闭行为。
 _i18n_title_hash: d2ab42830caa7a02b36d96a46dd44b8d

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Schatten
+title_meta: Shadow tokens for Java web app styling
 description: >-
   Staffeln Sie Elemente mit der DWC-Box-Shadow-Skala von xs bis 2xl und
   Schatten, die sich automatisch an den Hell- und Dunkelmodus anpassen.

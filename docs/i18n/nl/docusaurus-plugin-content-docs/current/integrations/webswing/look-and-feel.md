@@ -1,5 +1,6 @@
 ---
 title: Swing-uiterlijk en -gevoel
+title_meta: Swing look and feel that matches your web app
 sidebar_position: 5
 description: >-
   Geef een ingebedde Swing-app de kleuren, lettertypen, knoppen en focusranden

@@ -1,5 +1,6 @@
 ---
 title: BBjShip installeren
+title_meta: Install BBjShip for webforJ apps
 sidebar_position: 4
 description: >-
   Installeer BBjShip op je eigen machine met de webforJ Maven-plugin, of op een

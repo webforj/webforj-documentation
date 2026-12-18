@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: Exécuter JavaScript
+title_meta: Execute JavaScript from Java and read the result
 description: >-
   Exécutez du JavaScript côté client depuis Java avec executeJs, executeJsAsync
   et executeJsVoidAsync, au niveau de l’application ou de l’élément.

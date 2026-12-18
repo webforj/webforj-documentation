@@ -1,5 +1,6 @@
 ---
 title: TabbedPane
+title_meta: Java tabbed pane with closable tabs and icons
 slug: tabbedpane
 sidebar_position: 125
 description: 使用 TabbedPane 组件将内容整理到可切换的 Tab 区段中，并支持图标和可自定义的选项卡属性。

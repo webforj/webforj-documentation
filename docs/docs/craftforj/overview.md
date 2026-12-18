@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: craftforJ
+title_meta: "craftforJ development tool for webforJ"
 slug: /craftforj
 hide_table_of_contents: true
 hide_giscus_comments: true

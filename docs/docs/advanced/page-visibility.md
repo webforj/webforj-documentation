@@ -1,7 +1,8 @@
 ---
 title: Page Visibility
+title_meta: "Detect when a browser tab is hidden from Java"
 sidebar_position: 32
-description: Detect when the tab hosting your app moves between the foreground and the background, and react in Java.
+description: "Detect in Java when a user switches to another browser tab, minimizes the window or comes back, with getVisibilityState and a visibility change listener."
 ---
 
 <DocChip chip='since' label='26.01' />

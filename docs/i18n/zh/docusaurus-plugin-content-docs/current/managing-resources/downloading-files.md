@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: 下载文件
+title_meta: Download a file in the browser from Java
 description: 使用 webforJ 的 Page 下载方法触发客户端侧下载，支持输入流、字节数组、文件或资源路径。
 _i18n_title_hash: 333738631384ca07eb5b6c1647d48255
 _i18n_description_hash: 818049041c516aae899204589b855bac

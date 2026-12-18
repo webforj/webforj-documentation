@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Liaisons
+title_meta: Bind a Java bean to UI fields with BindingContext
 description: >-
   Liez les propriétés des JavaBeans aux composants d’interface de webforJ via
   BindingContext pour synchroniser les lectures et écritures entre le modèle et

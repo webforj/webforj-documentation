@@ -1,5 +1,6 @@
 ---
 title: JBang
+title_meta: Run a Java web app from one file with JBang
 sidebar_position: 15
 description: 无需 Maven、Gradle 或项目结构，即可将 webforJ 应用作为单文件 JBang 脚本运行，快速进行原型开发和演示。
 _i18n_title_hash: 2447157c0aaf3e6cc88df8314f66e3ea

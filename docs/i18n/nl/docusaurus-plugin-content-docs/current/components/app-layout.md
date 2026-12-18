@@ -1,5 +1,6 @@
 ---
 title: AppLayout
+title_meta: 'Java app layout with header, footer and drawer'
 sidebar_position: 5
 description: >-
   Bouw dashboards en beheerschermen met de AppLayout-component, met een vaste

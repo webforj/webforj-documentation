@@ -1,5 +1,6 @@
 ---
 title: Een eenvoudige app maken
+title_meta: 'Tutorial: create a basic webforJ app'
 sidebar_position: 2
 description: >-
   Tutorialstap 1: maak de hoofdklasse van een webforJ- en Spring Boot-app, voeg

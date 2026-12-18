@@ -1,5 +1,6 @@
 ---
 title: 现有项目
+title_meta: Add BBjShip to an existing project
 sidebar_position: 3
 description: 通过一次 OpenRewrite 运行，将现有 webforJ 项目从 webforJ 安装插件迁移到 BBjShip，并了解迁移对构建和配置的影响。
 _i18n_title_hash: 75633561a836e8bea083d17c962c72c0

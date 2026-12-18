@@ -1,10 +1,11 @@
 ---
 sidebar_position: 10
 title: DateField
+title_meta: Java date picker with LocalDate and min/max
 slug: datefield
-description: 一个组件，提供默认的浏览器日期选择器，方便通过输入框选择日期。
+description: 使用 webforJ DateField 让用户输入或选择日期：在 Java 中读取和设置 LocalDate 值，并通过最小和最大日期限制范围。
 _i18n_title_hash: b499b8faa9f8e4e7037e2720e4af216e
-_i18n_description_hash: 238653416ff3af7d9a9105dc7d262bc8
+_i18n_description_hash: 217c58759fc9ceffad7247ce691582fd
 _i18n_hash: 173c4a1d080dc6e0c01828131af61c08
 ---
 <DocChip chip='shadow' />

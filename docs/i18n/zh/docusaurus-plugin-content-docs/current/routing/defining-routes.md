@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: 定义路由
+title_meta: 'Java @Route annotation: map URLs to views'
 description: 使用 @Route 注解将 URL 映射到 webforJ 组件，并通过 @RouteAlias 为同一视图定义多个路径。
 _i18n_title_hash: 2d0483918fc7d51246d68af1677b6b67
 _i18n_description_hash: 7b8fcb2501a652a3bec3f747bc28428b

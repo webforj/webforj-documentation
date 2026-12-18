@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Routes imbriquées
+title_meta: 'Nested routes in Java: share layouts across views'
 description: >-
   Composez des hiérarchies de routes parent-enfant avec le paramètre outlet de
   @Route pour partager des mises en page et réutiliser l’interface entre les

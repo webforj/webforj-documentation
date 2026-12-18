@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: 触发器
+title_meta: Validate Java form fields on change or on blur
 description: 通过切换 auto-validate、使用 ValueChangeMode 并手动触发重新验证，控制 webforJ 何时验证绑定。
 _i18n_title_hash: 84ff23e034dfdf2b03ed32a46c01b3a1
 _i18n_description_hash: b2ae28f54011b30985d64a98dd939423

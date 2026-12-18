@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Pruebas con Selenium
+title_meta: Selenium WebDriver tests with JUnit for Java apps
 description: >-
   Controla una aplicación webforJ desde JUnit con Selenium WebDriver y
   WebDriverManager para simular interacciones de usuario y verificar el estado

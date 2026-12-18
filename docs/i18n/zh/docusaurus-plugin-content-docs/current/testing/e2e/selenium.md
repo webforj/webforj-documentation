@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: 使用 Selenium 进行测试
+title_meta: Selenium WebDriver tests with JUnit for Java apps
 description: 使用 Selenium WebDriver 和 WebDriverManager 从 JUnit 驱动 webforJ 应用，模拟用户交互并断言界面状态。
 _i18n_title_hash: 64f6818b97b27c8eecd829fdffbc9da9
 _i18n_description_hash: 2dd665b81033474f039db9312b37da7d

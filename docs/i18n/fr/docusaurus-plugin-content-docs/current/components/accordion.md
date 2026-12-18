@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Accordion
+title_meta: 'Accordion in Java: expand, collapse and nest panels'
 description: >-
   Regroupez des panneaux repliables avec les composants Accordion et
   AccordionPanel pour gérer leur visibilité et coordonner leur ouverture ou leur

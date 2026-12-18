@@ -1,5 +1,6 @@
 ---
 title: Créer un projet
+title_meta: Create a Java web app project with Maven
 description: >-
   Créez un nouveau projet webforJ à partir d’un archétype avec l’assistant web
   startforJ ou un générateur Maven en ligne de commande.

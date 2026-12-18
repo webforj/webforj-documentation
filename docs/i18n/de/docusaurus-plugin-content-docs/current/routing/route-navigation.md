@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Routen-Navigation
+title_meta: Navigate between pages in a Java web app
 description: >-
   Lösen Sie die clientseitige Navigation mit Router.navigate programmgesteuert
   aus, übergeben Sie Parameter und wechseln Sie Ansichten ohne Neuladen.

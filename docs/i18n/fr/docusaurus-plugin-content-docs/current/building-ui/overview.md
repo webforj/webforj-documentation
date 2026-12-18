@@ -1,5 +1,6 @@
 ---
 title: Création d'UI
+title_meta: Build a web UI in Java with components and events
 description: >-
   Créez des interfaces utilisateur webforJ en Java en combinant composants,
   mises en page, événements et composites, ou en encapsulant des composants web

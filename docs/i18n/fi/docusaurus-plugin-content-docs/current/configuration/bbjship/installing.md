@@ -1,5 +1,6 @@
 ---
 title: BBjShipin asentaminen
+title_meta: Install BBjShip for webforJ apps
 sidebar_position: 4
 description: >-
   Asenna BBjShip omalle koneellesi webforJ Maven -liitännäisellä tai jaetulle

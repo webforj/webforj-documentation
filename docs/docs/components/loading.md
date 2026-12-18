@@ -1,5 +1,6 @@
 ---
 title: Loading
+title_meta: "Java loading overlay with spinner and backdrop"
 sidebar_position: 65
 description: Overlay a parent container with the Loading component to block interaction during async tasks, with backdrop and spinner customization.
 ---

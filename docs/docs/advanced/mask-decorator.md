@@ -1,6 +1,7 @@
 ---
 sidebar_position: 16
 title: MaskDecorator
+title_meta: "Format strings, numbers and dates with Java masks"
 description: Format and parse strings, numbers, dates, and times outside input fields using the same mask syntax as webforJ masked fields.
 ---
 

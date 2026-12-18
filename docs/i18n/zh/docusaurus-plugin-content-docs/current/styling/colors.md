@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: 颜色
+title_meta: Change the color palette of a Java web app
 description: 通过色相和饱和度种子配置 DWC 调色板，为主色、状态色和中性色生成协调一致的深浅色阶。
 _i18n_title_hash: 5d50889672f6f860d14f502de3de1957
 _i18n_description_hash: ca4b83cfb72b17ff6d45c7160386764c

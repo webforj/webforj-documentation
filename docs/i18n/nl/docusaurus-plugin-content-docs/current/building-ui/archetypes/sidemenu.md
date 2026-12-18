@@ -1,5 +1,6 @@
 ---
 title: SideMenu
+title_meta: SideMenu archetype for a new webforJ app
 description: >-
   Genereer de basisstructuur voor een webforJ-app met meerdere pagina's vanuit
   het SideMenu-archetype, met een navigatiezijbalk en een gerouteerd

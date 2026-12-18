@@ -1,5 +1,6 @@
 ---
 title: Working with Data
+title_meta: "Tutorial: work with data in webforJ"
 sidebar_position: 3
 description: "Tutorial step 2: create a customer data model with Spring annotations, manage the data, and show it in the webforJ Table component."
 ---

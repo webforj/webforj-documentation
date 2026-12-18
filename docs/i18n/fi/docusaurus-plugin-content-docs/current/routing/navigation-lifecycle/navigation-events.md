@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Navigointitapahtumat
+title_meta: 'Java router events: WillEnter, DidLeave and Navigate'
 description: >-
   Rekisteröi globaalit reitittimen kuuntelijat WillEnter-, DidEnter-,
   WillLeave-, DidLeave-, Navigate- ja Activate-elinkaaritapahtumille.

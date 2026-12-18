@@ -1,5 +1,6 @@
 ---
 title: Tree
+title_meta: "Java tree view with icons and lazy loaded nodes"
 sidebar_position: 150
 description: Display hierarchical data with the Tree component, using TreeNode parent-child links, expand or collapse, icons, and selection.
 ---

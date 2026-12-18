@@ -1,5 +1,6 @@
 ---
 title: Bestandskiezer
+title_meta: Java file chooser dialog for files on the server
 sidebar_position: 10
 description: >-
   Open een blokkerende FileChooserDialog waarmee gebruikers bestanden of mappen

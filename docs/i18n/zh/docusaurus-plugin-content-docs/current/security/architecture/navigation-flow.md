@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: 导航流程
+title_meta: Secured navigation flow in webforJ
 description: 了解 RouteSecurityObserver 如何拦截导航、运行评估器，并在任何视图渲染前重定向用户。
 _i18n_title_hash: 6badde74c2e26d4f0486f2b4b491745a
 _i18n_description_hash: b801bb30c1fa7b39e5cc2ec5cb3f60bd

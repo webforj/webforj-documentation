@@ -1,5 +1,6 @@
 ---
 title: Een view met invoer openen
+title_meta: Open an MCP App view with input
 sidebar_position: 15
 description: >-
   Accepteer gestructureerde initiële invoer in een gerouteerde MCP App, zodat de

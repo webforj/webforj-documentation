@@ -1,5 +1,6 @@
 ---
 title: craftforJ-assistent
+title_meta: 'craftforJ Assistant: coding agent for a running app'
 sidebar_position: 2
 description: >-
   Een codeeragent in je draaiende webforJ-app die vrij Java schrijft, compileert

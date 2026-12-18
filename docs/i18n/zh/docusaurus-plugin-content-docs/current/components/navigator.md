@@ -1,5 +1,6 @@
 ---
 title: Navigator
+title_meta: Java pagination bar with page numbers and layouts
 sidebar_position: 75
 description: 使用 Navigator 组件添加分页控件，并绑定到 Paginator 或 Repository，以控制每页大小、导航和标签。
 _i18n_title_hash: 7392e5a07cc56647b45a9598ce4d646d

@@ -1,5 +1,6 @@
 ---
 title: Bundler frontend
+title_meta: Frontend bundler for webforJ apps
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: >-

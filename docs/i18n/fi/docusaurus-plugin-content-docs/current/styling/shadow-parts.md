@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Varjo-osat
+title_meta: 'CSS ::part() selector: style shadow DOM elements'
 description: >-
   Muotoile webforJ-komponentin shadow DOMin sisäisiä elementtejä CSS:n
   ::part()-valitsimella kapseloinnin säilyttäen.

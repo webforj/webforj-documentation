@@ -1,5 +1,6 @@
 ---
 title: Thema
+title_meta: Edit the app theme with craftforJ
 sidebar_position: 6
 description: >-
   Pas de DWC-designtokens van een actieve webforJ-app aan, bekijk het resultaat

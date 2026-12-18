@@ -1,5 +1,6 @@
 ---
 title: 扩展
+title_meta: 'Bundler extensions in webforJ: bun.config.ts setup'
 hide_giscus_comments: true
 description: 了解打包器扩展如何提供编译器、扩展激活的三种方式、如何通过 bun.config.ts 配置扩展，以及如何编写自己的扩展。
 _i18n_title_hash: 5e2f5f3c24ae8c6ab3eca618826b0e23

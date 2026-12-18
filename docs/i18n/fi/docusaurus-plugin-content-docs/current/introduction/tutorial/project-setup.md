@@ -1,5 +1,6 @@
 ---
 title: Projektin käyttöönotto
+title_meta: 'Tutorial: webforJ project setup'
 sidebar_position: 1
 description: >-
   Hanki webforJ-tutoriaaliprojekti lähdekoodista, startforJ:stä tai

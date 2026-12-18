@@ -1,5 +1,6 @@
 ---
 title: Consulta de datos
+title_meta: 'Filter, sort and paginate a Java repository'
 sidebar_position: 3
 description: >-
   Crea filtros tipados, ordenación y paginación con QueryableRepository y

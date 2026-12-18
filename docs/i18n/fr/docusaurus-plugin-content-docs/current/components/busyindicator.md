@@ -1,5 +1,6 @@
 ---
 title: BusyIndicator
+title_meta: Java busy indicator that blocks the whole page
 sidebar_position: 10
 description: >-
   Bloquez toute l’interface pendant les opérations de longue durée avec la

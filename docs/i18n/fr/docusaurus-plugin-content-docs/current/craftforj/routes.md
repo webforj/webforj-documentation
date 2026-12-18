@@ -1,5 +1,6 @@
 ---
 title: Routes
+title_meta: Browse app routes with craftforJ
 sidebar_position: 5
 description: >-
   Affichez toutes les routes enregistrées dans une application webforJ en cours

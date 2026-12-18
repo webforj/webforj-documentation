@@ -1,5 +1,6 @@
 ---
 title: 升级到 25.00
+title_meta: Upgrade guide to webforJ 25.00
 description: >-
   将 webforJ 应用从 24.00 升级到 25.00：Jetty 12 和 POM 变更、App 类 API 变更、表格排序、组件中的 HTML
   渲染及其他变更。

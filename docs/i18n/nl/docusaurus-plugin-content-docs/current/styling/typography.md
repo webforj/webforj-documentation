@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Typografie
+title_meta: Typography tokens for Java web apps
 description: >-
   Stem de lettertypefamilie, -grootte, -dikte en regelhoogte af in webforJ-apps
   met de CSS-custom properties voor typografie van DWC.

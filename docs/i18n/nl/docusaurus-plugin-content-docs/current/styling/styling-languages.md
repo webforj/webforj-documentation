@@ -1,5 +1,6 @@
 ---
 title: Styling-talen
+title_meta: 'CSS, Sass, Less or Tailwind in a Java web app'
 sidebar_position: 11
 description: >-
   Schrijf je stijlen in CSS, compileer ze vanuit Sass of Less, of genereer ze

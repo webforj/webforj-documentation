@@ -1,5 +1,6 @@
 ---
 title: CheckBox
+title_meta: Java checkbox with labels and indeterminate state
 sidebar_position: 20
 description: >-
   Mit der CheckBox-Komponente einzelne Einstellungen umschalten oder mehrere

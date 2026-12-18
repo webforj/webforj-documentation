@@ -1,5 +1,6 @@
 ---
 title: Geavanceerde Onderwerpen
+title_meta: 'Advanced webforJ features: async and repositories'
 hide_table_of_contents: true
 sidebar_class_name: has-new-content
 hide_giscus_comments: true

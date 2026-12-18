@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Événements de navigation
+title_meta: 'Java router events: WillEnter, DidLeave and Navigate'
 description: >-
   Enregistrez des écouteurs globaux du routeur pour les événements de cycle de
   vie WillEnter, DidEnter, WillLeave, DidLeave, Navigate et Activate.

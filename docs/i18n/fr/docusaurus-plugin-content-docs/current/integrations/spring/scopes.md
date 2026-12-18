@@ -1,5 +1,6 @@
 ---
 title: Portées
+title_meta: 'Spring session, tab and route scopes for web UIs'
 sidebar_position: 16
 description: >-
   Contrôlez la durée de vie des beans entre les sessions, les onglets du

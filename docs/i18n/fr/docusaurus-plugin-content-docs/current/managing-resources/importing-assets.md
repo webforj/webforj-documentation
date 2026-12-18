@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Importer des ressources
+title_meta: Add CSS and JavaScript files to a Java web app
 description: >-
   Ajoutez du JavaScript et du CSS aux composants webforJ ou à l’application à
   l’aide des annotations JavaScript, InlineJavaScript, StyleSheet et

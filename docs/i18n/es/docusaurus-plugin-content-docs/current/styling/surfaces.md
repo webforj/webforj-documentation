@@ -1,6 +1,7 @@
 ---
 sidebar_position: 8
 title: Superficies
+title_meta: Surface tokens for Java web app styling
 description: >-
   Define la jerarquía visual con tres tokens de superficie DWC que se adaptan al
   modo para fondos de página, tarjetas y ventanas emergentes o diálogos.

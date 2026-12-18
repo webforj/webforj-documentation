@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: CSS Variables
+title_meta: "CSS variables in webforJ apps"
 description: Define, scope, and consume CSS custom properties to control webforJ component styling at runtime without preprocessors.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Spring Data JPA
+title_meta: Show Spring Data JPA entities in a web table
 sidebar_position: 20
 description: >-
   将 Spring Data JPA 仓库集成到 webforJ Table 和 Repository 组件，支持

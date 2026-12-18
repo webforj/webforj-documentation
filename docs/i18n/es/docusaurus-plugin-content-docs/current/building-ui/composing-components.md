@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Composición de Componentes
+title_meta: Build reusable Java UI components with Composite
 description: >-
   Combina componentes de webforJ en unidades reutilizables al extender
   Composite, configurar el componente enlazado y sobrescribir

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Jakarta-Validierung
+title_meta: Jakarta Bean Validation in a Java web form
 description: >-
   Wenden Sie Jakarta Bean Validation-Annotationen auf Bean-Eigenschaften an und
   aktivieren Sie JakartaValidator für einen BindingContext mit sprachabhängigen

@@ -1,5 +1,6 @@
 ---
 title: Swingistä tuleville
+title_meta: 'Swing to web: JFrame, layouts and events mapped'
 sidebar_position: 5
 description: >-
   Yhdistä Swing-käsitteet: JFrame, asettelunhallinta, kuuntelijat, tapahtumien

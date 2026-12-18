@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Navegación de rutas
+title_meta: Navigate between pages in a Java web app
 description: >-
   Activa la navegación del lado del cliente con Router.navigate, pasa parámetros
   y cambia de vista sin recargar la página.

@@ -1,5 +1,6 @@
 ---
 title: 样式语言
+title_meta: 'CSS, Sass, Less or Tailwind in a Java web app'
 sidebar_position: 11
 description: 使用 CSS 编写样式，通过 Sass 或 Less 编译，或使用 Tailwind 生成样式，然后将结果加载到 webforJ 应用中。
 _i18n_title_hash: ef323f16958e1b8b7e2d2e9e170f4717

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Suojausannotaatiot
+title_meta: '@RolesAllowed and @PermitAll on Java web routes'
 description: >-
   Rajoita webforJ-reittejä deklaratiivisesti @AnonymousAccess-, @PermitAll-,
   @RolesAllowed- ja @DenyAll-annotaatioilla.

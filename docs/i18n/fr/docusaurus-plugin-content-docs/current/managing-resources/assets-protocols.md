@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Protocoles des ressources
+title_meta: 'ws://, context:// and icons:// asset URLs in webforJ'
 description: >-
   Référencez les ressources de l’application avec les protocoles ws, context et
   icons de webforJ pour charger des fichiers statiques, du contenu du classpath

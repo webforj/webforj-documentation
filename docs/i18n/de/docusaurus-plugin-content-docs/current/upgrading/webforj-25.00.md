@@ -1,5 +1,6 @@
 ---
 title: Upgrade auf 25.00
+title_meta: Upgrade guide to webforJ 25.00
 description: >-
   webforJ-App von 24.00 auf 25.00 aktualisieren: Jetty 12, POM- und
   App-Klassen-API-Änderungen, Tabellensortierung, HTML-Rendering in Komponenten

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Felder
+title_meta: 'Java form fields: labels, helper text, required'
 hide_giscus_comments: true
 description: >-
   Gemeinsame Feldeigenschaften für webforJ-Eingabekomponenten: Beschriftungen,

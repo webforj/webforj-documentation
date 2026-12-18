@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: Sortierung
+title_meta: Java table sorting by one or multiple columns
 slug: sorting
 description: >-
   Aktivieren Sie die Sortierung pro Spalte in der Table, konfigurieren Sie die

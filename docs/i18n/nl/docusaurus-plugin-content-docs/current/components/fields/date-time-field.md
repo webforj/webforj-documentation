@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: DateTimeField
+title_meta: Java date time picker with LocalDateTime values
 slug: datetimefield
 description: >-
   Een component die standaard een browsergebaseerde datum- en tijdkiezer biedt

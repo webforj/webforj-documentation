@@ -1,5 +1,6 @@
 ---
 title: Overzicht
+title_meta: Java web app tutorial with Spring Boot
 description: >-
   Volg een tutorial in zes stappen om met webforJ en Spring Boot een
   klantbeheerapp te bouwen met routing, databinding en lay-out.

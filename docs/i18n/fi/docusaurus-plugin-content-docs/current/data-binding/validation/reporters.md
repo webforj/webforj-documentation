@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Raportoijat
+title_meta: Show custom validation messages in a Java form
 description: >-
   Näytä validoinnin tulokset DefaultBindingReporterilla tai liitä sidontoihin
   mukautettuja raportointiohjelmia useReporter-callbackilla.

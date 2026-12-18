@@ -1,6 +1,7 @@
 ---
 sidebar_position: 39
 title: Push-B Benachrichtigungen
+title_meta: 'Java web push notifications: subscribe and send'
 description: >-
   Mit Push, PushSender und PushMessage können Sie Browser abonnieren und
   Benachrichtigungen vom Server senden, auch wenn die App nicht geöffnet ist.

@@ -1,5 +1,6 @@
 ---
 title: Débogage
+title_meta: 'Debug a Java web app in IntelliJ, VS Code, Eclipse'
 sidebar_position: 15
 description: >-
   Connectez un débogueur Java distant à une application webforJ en cours

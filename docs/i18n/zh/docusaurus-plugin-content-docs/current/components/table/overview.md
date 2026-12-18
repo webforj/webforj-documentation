@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Table
+title_meta: Java data table bound to entities and repositories
 hide_giscus_comments: true
 description: 使用 Table 组件展示表格数据，将实体类绑定到 Repository 以填充列并渲染行。
 _i18n_title_hash: 51c45b795d5d18a3e4e0c37e8b20a141

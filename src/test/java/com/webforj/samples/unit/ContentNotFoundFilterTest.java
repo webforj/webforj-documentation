@@ -36,12 +36,19 @@ class ContentNotFoundFilterTest {
           "de/docs/components/button.html",
           "de/docs/components/table/overview.html",
           "cookbook/theming/dark-mode.html",
+          "ai.html",
+          "blog.html",
+          "de/index.html",
           "img/logo.svg");
 
   private final ContentNotFoundFilter filter = new ContentNotFoundFilter(FILES::contains);
 
   private static Outcome pass() {
     return Outcome.pass();
+  }
+
+  private static Outcome app() {
+    return Outcome.app();
   }
 
   private static Outcome redirect(String location) {
@@ -114,16 +121,33 @@ class ContentNotFoundFilterTest {
     }
 
     @Test
-    void shouldPassPathsOutsideTheContentSections() {
+    void shouldPassBuiltPagesAndFilesOutsideTheContentSections() {
       assertEquals(pass(), filter.resolve("/"));
-      assertEquals(pass(), filter.resolve("/accordionbasic"));
-      assertEquals(pass(), filter.resolve("/webforj/accordionbasic"));
-      assertEquals(pass(), filter.resolve("/webforj/accordionbasic/"));
-      assertEquals(pass(), filter.resolve("/webapp/_lib/webapp/webapp.min.js"));
+      assertEquals(pass(), filter.resolve("/ai"));
+      assertEquals(pass(), filter.resolve("/de"));
+      assertEquals(pass(), filter.resolve("/de/"));
       assertEquals(pass(), filter.resolve("/img/logo.svg"));
-      assertEquals(pass(), filter.resolve("/xx/docs/nope"));
-      assertEquals(pass(), filter.resolve("/docsearch"));
       assertEquals(pass(), filter.resolve(null));
+    }
+
+    @Test
+    void shouldRedirectBuiltPagesWithATrailingSlashOutsideTheContentSections() {
+      assertEquals(redirect("/ai"), filter.resolve("/ai/"));
+      assertEquals(redirect("/blog"), filter.resolve("/blog/"));
+      assertEquals(redirect("/docs"), filter.resolve("/docs/"));
+      assertEquals(redirect("/de/docs"), filter.resolve("/de/docs//"));
+    }
+
+    @Test
+    void shouldHandAppPathsToTheAppOutsideTheContentSections() {
+      assertEquals(app(), filter.resolve("/accordionbasic"));
+      assertEquals(app(), filter.resolve("/webforj/accordionbasic"));
+      assertEquals(app(), filter.resolve("/webforj/accordionbasic/"));
+      assertEquals(app(), filter.resolve("/webapp/_lib/webapp/webapp.min.js"));
+      assertEquals(app(), filter.resolve("/img/logo.svg/"));
+      assertEquals(app(), filter.resolve("/xx/docs/nope"));
+      assertEquals(app(), filter.resolve("/docsearch"));
+      assertEquals(app(), filter.resolve("/nope/../ai"));
     }
 
     @Test
@@ -224,6 +248,27 @@ class ContentNotFoundFilterTest {
     }
 
     @Test
+    void shouldMarkAppResponsesAsNoindex() throws Exception {
+      get("/webforj/button");
+
+      filter.doFilter(request, response, chain);
+
+      verify(response).setHeader("X-Robots-Tag", "noindex");
+      verify(chain).doFilter(request, response);
+    }
+
+    @Test
+    void shouldRedirectBuiltPagesWithATrailingSlash() throws Exception {
+      get("/ai/");
+
+      filter.doFilter(request, response, chain);
+
+      verify(response).setStatus(301);
+      verify(response).setHeader("Location", "/ai");
+      verify(chain, never()).doFilter(request, response);
+    }
+
+    @Test
     void shouldPassExistingContentThrough() throws Exception {
       get("/docs/components/button");
 
@@ -231,6 +276,7 @@ class ContentNotFoundFilterTest {
 
       verify(chain).doFilter(request, response);
       verify(response, never()).setStatus(404);
+      verify(response, never()).setHeader("X-Robots-Tag", "noindex");
     }
 
     @Test

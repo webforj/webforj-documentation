@@ -1,5 +1,6 @@
 ---
 title: Tabs
+title_meta: Tabs archetype for a new webforJ app
 description: 使用 Tabs 原型搭建 webforJ 项目，通过简洁的选项卡界面组织多个视图或区域。
 sidebar_position: 2
 hide_table_of_contents: true

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Enlace automático
+title_meta: Bind form fields to Java bean properties by name
 description: >-
   Vincula automáticamente los campos de la interfaz con las propiedades del bean
   mediante BindingContext.of y las anotaciones UseProperty, BindingExclude y

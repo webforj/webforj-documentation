@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Reittinavigointi
+title_meta: Navigate between pages in a Java web app
 description: >-
   Käynnistä asiakaspuolen navigointi ohjelmallisesti Router.navigate-metodilla,
   välitä parametreja ja vaihda näkymiä ilman uudelleenlatauksia.

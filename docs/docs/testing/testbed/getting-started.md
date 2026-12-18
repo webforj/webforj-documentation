@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Getting started
+title_meta: "Write a Java UI test with JUnit and no browser"
 description: "Add the webforJ TestBed dependency, write a first browserless JUnit test that adds a view and acts on it with ComponentLocator and UserInteraction, and run it."
 ---
 

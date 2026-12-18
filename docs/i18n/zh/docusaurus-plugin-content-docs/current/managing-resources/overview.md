@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 资源管理
+title_meta: 'Manage JavaScript, CSS and static assets in webforJ'
 description: 在 webforJ 应用中通过声明式注解、运行时注入 API 和自定义 URL 协议管理 JavaScript、CSS 及其他资源。
 hide_table_of_contents: true
 hide_giscus_comments: true

@@ -1,5 +1,6 @@
 ---
 title: Projets Existants
+title_meta: Add BBjShip to an existing project
 sidebar_position: 3
 description: >-
   Migrez un projet webforJ du plugin d’installation webforJ vers BBjShip en une

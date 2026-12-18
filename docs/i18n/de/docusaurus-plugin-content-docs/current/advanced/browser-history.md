@@ -1,5 +1,6 @@
 ---
 title: Browser-Verlauf
+title_meta: Control browser history and the URL from Java
 sidebar_position: 30
 description: >-
   Browser-Verlaufseinträge aus Java heraus aufrufen, hinzufügen und ersetzen, um

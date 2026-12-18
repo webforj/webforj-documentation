@@ -1,5 +1,6 @@
 ---
 title: Spinner
+title_meta: 'Java loading spinner with themes, speed and pause'
 sidebar_position: 110
 description: 使用 Spinner 组件指示后台活动，可配置主题、尺寸和旋转速度，并暂停或恢复旋转。
 _i18n_title_hash: 9b2c85dd7af17d4528bd7489e72c59c5

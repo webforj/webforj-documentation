@@ -1,5 +1,6 @@
 ---
 title: Less
+title_meta: Compile Less to CSS in a Java web app
 sidebar_position: 40
 description: >-
   Compilez Less en CSS avec l’extension webforj-less, associez une classe à la

@@ -1,5 +1,6 @@
 ---
 title: Bereiken
+title_meta: 'Spring session, tab and route scopes for web UIs'
 sidebar_position: 16
 description: >-
   Beheer de levensduur van beans met WebforjSessionScope, EnvironmentScope en

@@ -1,5 +1,6 @@
 ---
 title: 可安装应用
+title_meta: Installable Java web app with a Web App Manifest
 sidebar_position: 20
 description: 使用 AppProfile 为 webforJ 应用添加注解，生成包含图标、屏幕截图和元数据的 Web 应用清单，便于在设备上安装。
 _i18n_title_hash: a5b70f9c8f9685da6dcfe93f3408df1a

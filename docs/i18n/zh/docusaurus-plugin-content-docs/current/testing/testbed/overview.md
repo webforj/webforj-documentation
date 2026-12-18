@@ -1,6 +1,7 @@
 ---
 sidebar_position: 0
 title: TestBed
+title_meta: Browserless UI testing in Java with JUnit
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: TestBed 是 webforJ 的无浏览器测试方案，可在普通 JUnit 测试中运行视图和组件，无需浏览器或服务器。

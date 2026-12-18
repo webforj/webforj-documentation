@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 校验
+title_meta: 'Java form validation: rules, triggers and errors'
 hide_giscus_comments: true
 hide_table_of_contents: true
 description: 使用验证器、触发器、报告器、Jakarta Validation 和上下文结果，在 webforJ 数据绑定中实施业务规则。

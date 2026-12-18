@@ -1,5 +1,6 @@
 ---
 title: Depuración
+title_meta: 'Debug a Java web app in IntelliJ, VS Code, Eclipse'
 sidebar_position: 15
 description: >-
   Conecta un depurador remoto de Java a una aplicación webforJ en ejecución

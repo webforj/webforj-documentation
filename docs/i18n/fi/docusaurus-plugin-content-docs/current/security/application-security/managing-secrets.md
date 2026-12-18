@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Salaisuuksien hallinta
+title_meta: Keep passwords and API keys out of Java code
 description: >-
   Pidä tietokannan salasanat, API-avaimet ja muut salaisuudet poissa
   webforJ-lähdekoodipuusta ja määritystiedostoista ratkaisemalla ne

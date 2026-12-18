@@ -1,5 +1,6 @@
 ---
 title: Namespaces
+title_meta: "Share state between sessions in a Java web app"
 sidebar_position: 40
 description: Share thread-safe key-value state across sessions, thread groups, or the entire JVM using Private, Group, and Global namespaces.
 ---

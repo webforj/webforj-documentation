@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Upgrading Guides
+title_meta: "webforJ version upgrade guides"
 description: Understand the webforJ release cadence for major, minor, and patch versions and find guidance for upgrading apps between releases.
 hide_table_of_contents: true
 hide_giscus_comments: true

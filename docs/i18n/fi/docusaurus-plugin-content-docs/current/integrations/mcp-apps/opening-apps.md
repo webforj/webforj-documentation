@@ -1,5 +1,6 @@
 ---
 title: Näkymän avaaminen syötteellä
+title_meta: Open an MCP App view with input
 sidebar_position: 15
 description: >-
   Vastaanota reititetyssä MCP Appissa rakenteinen aloitussyöte, jotta tekoäly

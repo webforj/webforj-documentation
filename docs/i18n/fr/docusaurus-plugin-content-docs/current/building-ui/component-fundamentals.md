@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Comprendre les composants
+title_meta: Component fundamentals in webforJ
 description: >-
   Comprenez la hiérarchie des composants webforJ, la composition plutôt que
   l’héritage, les étapes du cycle de vie et les interfaces transversales avant

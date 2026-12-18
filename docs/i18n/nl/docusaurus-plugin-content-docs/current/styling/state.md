@@ -1,6 +1,7 @@
 ---
 sidebar_position: 9
 title: Status
+title_meta: State tokens for Java web app styling
 description: >-
   Stijl de statussen van interactieve componenten met DWC-tokens voor dekking
   bij uitschakeling, focusringkleur en schaal bij indrukken.

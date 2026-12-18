@@ -1,5 +1,6 @@
 ---
 title: Configurer une app MCP
+title_meta: Configure an MCP App in webforJ
 sidebar_position: 30
 description: >-
   Configurez une application MCP dans application.properties ou webforj.conf :

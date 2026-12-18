@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: 路由注册
+title_meta: Register and remove routes at runtime in Java
 description: 通过 RouteRegistry API 在运行时注册、更新和移除路由，实现动态且基于角色的导航。
 _i18n_title_hash: 8a7bc298f8cb539f9cf61da9a122766e
 _i18n_description_hash: 272079001ee3337284a48bdd42c714e1

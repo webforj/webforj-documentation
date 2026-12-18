@@ -1,5 +1,6 @@
 ---
 title: Tailwind
+title_meta: Use Tailwind CSS in a Java web app
 sidebar_position: 60
 description: 启用 webforj-tailwind 扩展，在视图中应用工具类，并了解它如何生成和扫描自己的样式表。
 _i18n_title_hash: ea2ef9c01d4832a00b2c2011f7899c4b

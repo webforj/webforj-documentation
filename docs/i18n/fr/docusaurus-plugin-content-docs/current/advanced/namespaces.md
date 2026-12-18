@@ -1,5 +1,6 @@
 ---
 title: Espaces de noms
+title_meta: Share state between sessions in a Java web app
 sidebar_position: 40
 description: >-
   Partagez un état clé-valeur sûr en environnement multithread entre les

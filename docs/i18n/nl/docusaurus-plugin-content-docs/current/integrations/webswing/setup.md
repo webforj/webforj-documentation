@@ -1,5 +1,6 @@
 ---
 title: Installatie en configuratie
+title_meta: 'Webswing setup: run a Swing app in a web page'
 sidebar_position: 2
 description: >-
   Installeer de Webswing-server, registreer een Swing-app in de beheerconsole en

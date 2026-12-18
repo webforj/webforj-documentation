@@ -1,5 +1,6 @@
 ---
 title: Mit dem MCP-Client arbeiten
+title_meta: Work with the MCP client from Java
 sidebar_position: 25
 description: >-
   Verbinden Sie eine gerenderte webforJ-MCP-App mit ihrem Client: Nachrichten

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: ComboBox
+title_meta: Java combo box with custom values and placeholder
 slug: combobox
 description: >-
   Yhdistä ComboBoxissa avattava luettelo tekstikenttään, jotta käyttäjät voivat

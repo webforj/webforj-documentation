@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Jakarta Validation
+title_meta: "Jakarta Bean Validation in a Java web form"
 description: Apply Jakarta Bean Validation annotations to bean properties and activate JakartaValidator on a BindingContext with locale-aware messages.
 ---
 

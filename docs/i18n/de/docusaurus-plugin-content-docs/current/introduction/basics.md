@@ -1,5 +1,6 @@
 ---
 title: App-Grundlagen
+title_meta: 'webforJ app structure: Application and HomeView'
 description: >-
   Sehen Sie sich die Klassen Application und HomeView des hello-world-Archetyps
   an und erfahren Sie, wie Routing, Annotationen und Views eine webforJ-App

@@ -1,5 +1,6 @@
 ---
 title: Frontend testing
+title_meta: "Frontend testing for webforJ apps"
 sidebar_position: 5
 description: "Test the TypeScript sources and client logic of a webforJ app with the Bun test runner: where test files live next to the frontend sources and how to run them."
 ---

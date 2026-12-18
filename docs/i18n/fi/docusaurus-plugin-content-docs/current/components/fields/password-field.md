@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: PasswordField
+title_meta: Java password field with show and hide toggle
 slug: passwordfield
 description: >-
   Anna käyttäjien syöttää salasana turvallisesti webforJ PasswordField

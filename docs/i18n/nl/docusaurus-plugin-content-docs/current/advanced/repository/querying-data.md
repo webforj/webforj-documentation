@@ -1,5 +1,6 @@
 ---
 title: Data opvragen
+title_meta: 'Filter, sort and paginate a Java repository'
 sidebar_position: 3
 description: >-
   Bouw getypeerde filters, sortering en paginering met QueryableRepository en

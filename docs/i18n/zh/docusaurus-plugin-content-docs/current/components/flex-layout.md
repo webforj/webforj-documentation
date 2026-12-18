@@ -1,5 +1,6 @@
 ---
 title: FlexLayout
+title_meta: 'Java flexbox layout: rows, columns and wrapping'
 sidebar_position: 45
 description: 使用 FlexLayout 组件将子元素按行或列排列，并控制方向、主轴对齐、交叉轴对齐、换行和伸展。
 _i18n_title_hash: 8493a6c812bf04a03ee2b8d1b7d7aa90

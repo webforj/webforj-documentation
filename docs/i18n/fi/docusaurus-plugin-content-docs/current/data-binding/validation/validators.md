@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Validaattorit
+title_meta: Custom validators for Java form fields
 description: >-
   Liitä validoijat sidoksiin useValidator-menetelmällä, toteuta
   uudelleenkäytettäviä Validator-luokkia ja määritä viestit kenttäkohtaisesti.

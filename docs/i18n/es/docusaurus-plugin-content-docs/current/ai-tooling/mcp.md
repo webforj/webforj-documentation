@@ -1,5 +1,6 @@
 ---
 title: Servidor MCP
+title_meta: webforJ MCP server for AI coding assistants
 sidebar_position: 5
 description: >-
   Conecta asistentes de IA al servidor MCP de webforJ para consultar

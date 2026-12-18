@@ -1,6 +1,7 @@
 ---
 sidebar_position: 21
 title: 防抖
+title_meta: Java debounce for search as you type and autosave
 slug: debouncing
 description: 使用 Debouncer 类，在活动趋于稳定后再执行操作，适用于边输入边搜索、自动保存及其他需要限流的 UI 任务。
 _i18n_title_hash: 20e7f92910587581e04225888f0594df

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Patrones de ruta
+title_meta: 'Java route parameters, wildcards and regex'
 description: >-
   Define segmentos dinámicos de URL, parámetros opcionales, comodines y
   restricciones de expresiones regulares para hacer coincidir las rutas de

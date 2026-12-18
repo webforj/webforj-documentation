@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 路由类型
+title_meta: View routes vs layout routes in a Java web app
 description: 区分映射到 URL 路径段的 webforJ 视图路由，以及包装共享 UI 且不影响路径的布局路由。
 _i18n_title_hash: 97e64bd13d93989b694c20c44f94956a
 _i18n_description_hash: 6d7aa8ee37d01c55048daa3c9bc555c3

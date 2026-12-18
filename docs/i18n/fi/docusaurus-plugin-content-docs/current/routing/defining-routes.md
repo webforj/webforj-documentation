@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Reittien määrittäminen
+title_meta: 'Java @Route annotation: map URLs to views'
 description: >-
   Yhdistä URL-osoitteet webforJ-komponentteihin @Route-annotaatiolla ja määritä
   useita polkuja samaan näkymään @RouteAlias-annotaatiolla.

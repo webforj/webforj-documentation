@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Comprensión de los componentes
+title_meta: Component fundamentals in webforJ
 description: >-
   Comprende la jerarquía de componentes de webforJ, la composición frente a la
   herencia, las etapas del ciclo de vida y las interfaces de responsabilidades

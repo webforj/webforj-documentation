@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Navigationsereignisse
+title_meta: 'Java router events: WillEnter, DidLeave and Navigate'
 description: >-
   Registrieren Sie globale Router-Listener für die Lebenszyklusereignisse
   WillEnter, DidEnter, WillLeave, DidLeave, Navigate und Activate.

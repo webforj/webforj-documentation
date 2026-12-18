@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Värit
+title_meta: Change the color palette of a Java web app
 description: >-
   Määritä DWC:n väripaletit sävyn ja kylläisyyden lähtöarvoilla, jotka tuottavat
   yhtenäiset sävyt pää-, tila- ja neutraaliväreille.

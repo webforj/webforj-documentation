@@ -1,5 +1,6 @@
 ---
 title: Spring Boot MCP-Apps
+title_meta: Build an MCP App with Spring Boot and Spring AI
 sidebar_position: 5
 description: >-
   Veröffentlichen Sie eine geroutete webforJ-Ansicht über einen Spring AI

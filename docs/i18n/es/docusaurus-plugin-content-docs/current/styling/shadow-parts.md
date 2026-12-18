@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Partes de sombra
+title_meta: 'CSS ::part() selector: style shadow DOM elements'
 description: >-
   Accede al Shadow DOM de los componentes de webforJ con el selector CSS
   ::part() para dar estilo a elementos internos sin perder la encapsulación.

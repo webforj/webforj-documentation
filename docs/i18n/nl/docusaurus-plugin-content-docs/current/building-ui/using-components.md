@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Componenten gebruiken
+title_meta: 'Set text, attributes, CSS classes and styles in Java'
 description: >-
   Configureer webforJ-componenten in Java door tekst, attributen, ID's, inline
   stijlen en CSS-klassen in te stellen die het uiterlijk en gedrag bepalen.

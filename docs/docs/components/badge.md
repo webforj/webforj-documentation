@@ -1,5 +1,6 @@
 ---
 title: Badge
+title_meta: "Java badge for counts, status labels and icons"
 sidebar_position: 8
 description: Surface counts, statuses, or short labels with the Badge component, including themes, slotted icons, and attachment to buttons or tabs.
 ---

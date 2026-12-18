@@ -1,5 +1,6 @@
 ---
 title: Komentorivi
+title_meta: BBjShip command line reference
 sidebar_position: 7
 description: >-
   BBj-ylläpitäjän BBj-koneella suorittamat bbjship-komennot käyttöönoton

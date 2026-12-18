@@ -1,5 +1,6 @@
 ---
 title: 浏览器历史
+title_meta: Control browser history and the URL from Java
 sidebar_position: 30
 description: 通过 Java 导航、添加或替换浏览器历史记录条目，无需重新加载页面即可控制后退、前进及 URL 状态。
 _i18n_title_hash: d7fe7e6519c3d23bbf458b5258a0d60d

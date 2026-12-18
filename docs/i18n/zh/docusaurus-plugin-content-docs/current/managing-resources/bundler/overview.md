@@ -1,5 +1,6 @@
 ---
 title: 前端打包器
+title_meta: Frontend bundler for webforJ apps
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: 了解 webforJ 前端打包器如何将类级注解转换为编译后的路由专属前端资源、何时使用它，以及类如何绑定所需入口。

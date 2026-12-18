@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Testen
+title_meta: 'Java web app testing: unit, browserless and E2E'
 description: >-
   Combineer JUnit-unittests met Selenium- of Playwright-end-to-endtests om
   webforJ-componenten, logica en volledige gebruikersstromen te valideren.

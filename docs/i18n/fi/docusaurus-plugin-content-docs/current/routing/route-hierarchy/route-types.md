@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Reittityypit
+title_meta: View routes vs layout routes in a Java web app
 description: >-
   Erota URL-polun osia vastaavat webforJ-näkymäreitit asettelureiteistä, jotka
   tarjoavat jaetun käyttöliittymän muuttamatta polkua.

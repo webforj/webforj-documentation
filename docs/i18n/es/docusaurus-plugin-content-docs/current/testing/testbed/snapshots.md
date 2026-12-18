@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Pruebas de instantáneas
+title_meta: Snapshot testing for Java UIs with JUnit
 sidebar_label: Instantáneas
 description: >-
   Compara todo lo que muestra una vista con una descripción textual almacenada,

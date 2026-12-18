@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Schaduwen
+title_meta: Shadow tokens for Java web app styling
 description: >-
   Breng lagen aan op elementen met de DWC box-shadow-schaal van xs tot 2xl, met
   schaduwen die zich automatisch aanpassen aan lichte en donkere modus.

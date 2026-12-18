@@ -1,5 +1,6 @@
 ---
 title: Button
+title_meta: 'Java button with icons, themes and click events'
 sidebar_position: 15
 description: >-
   Activeer klikacties in webforJ met de Button-component, inclusief thema’s,

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Ciclo de vida de la navegación
+title_meta: 'Java route lifecycle: validate, load data, clean up'
 hide_giscus_comments: true
 description: >-
   Coordina la validación, la carga de datos y la limpieza durante las

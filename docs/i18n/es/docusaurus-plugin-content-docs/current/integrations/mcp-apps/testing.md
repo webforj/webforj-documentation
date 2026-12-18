@@ -1,11 +1,12 @@
 ---
 title: Probar una app MCP
+title_meta: Test an MCP App built with webforJ
 sidebar_position: 10
 description: >-
-  Prueba una aplicación MCP de webforJ en hosts compatibles con MCP Apps, como
-  la app Codex, Claude Desktop y MCPJam.
+  Prueba una app MCP de webforJ en Codex, Claude Desktop y MCPJam: expón una app
+  local por HTTPS, conecta el cliente y comprueba que se renderice la vista.
 _i18n_title_hash: 7f71eea7469350732da92cb8dbb4e4b6
-_i18n_description_hash: e20e4fdfb07d14a8402f4ac41e313b47
+_i18n_description_hash: b2558b6228e9a9d57e7f011b28497dae
 _i18n_hash: fb9683202651a3aca86843cf27c0626e
 ---
 Las aplicaciones de webforJ MCP pueden ejecutarse en cualquier host compatible con MCP Apps. Las instrucciones aquí cubren la aplicación Codex y Claude Desktop a través de un endpoint HTTPS accesible, y MCPJam a través de localhost. La herramienta mínima `inventory` sin entrada del [Spring Boot setup](./spring) es suficiente para confirmar que un host puede descubrir la herramienta y renderizar la vista de Inventario.

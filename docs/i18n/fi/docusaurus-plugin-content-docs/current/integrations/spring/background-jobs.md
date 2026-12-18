@@ -1,5 +1,6 @@
 ---
 title: Taustatyöt
+title_meta: Spring @Async jobs with live UI progress in Java
 sidebar_position: 25
 description: >-
   Suorita Spring @Async-palveluita webforJ-näkymistä ja välitä edistyminen ja

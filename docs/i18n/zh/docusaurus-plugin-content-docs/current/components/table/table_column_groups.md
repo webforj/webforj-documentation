@@ -1,5 +1,6 @@
 ---
 title: 列分组
+title_meta: Java table column groups and multi-row headers
 sidebar_position: 7
 description: 使用 ColumnGroup.of 和 setColumnGroups，将 Table 列归入共享且可嵌套的多行表头，构建复杂布局。
 _i18n_title_hash: 3c3095c926e8bc5abd72a917fb83d9fe

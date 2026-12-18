@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: 自动绑定
+title_meta: Bind form fields to Java bean properties by name
 description: >-
   使用 UseProperty、BindingExclude 和 UseValidator 注解，通过 BindingContext.of 自动将 UI
   字段绑定到 bean 属性。

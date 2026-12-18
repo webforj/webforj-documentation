@@ -1,5 +1,6 @@
 ---
 title: Badge
+title_meta: 'Java badge for counts, status labels and icons'
 sidebar_position: 8
 description: 使用 Badge 组件展示计数、状态或简短标签，并支持主题、插槽图标以及附加到按钮或选项卡上。
 _i18n_title_hash: 454a5c95c970c24b3d747b01001fd13a

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Route Types
+title_meta: "View routes vs layout routes in a Java web app"
 description: Distinguish webforJ view routes that map to URL segments from layout routes that wrap shared UI without affecting the path.
 ---
 

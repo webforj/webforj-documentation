@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Zusammengesetztes Element
+title_meta: 'Wrap a web component in Java: ElementComposite'
 description: >-
   Binde benutzerdefinierte HTML-Elemente oder Drittanbieter-Webkomponenten mit
   ElementComposite in Java ein und stelle Eigenschaften, Attribute und

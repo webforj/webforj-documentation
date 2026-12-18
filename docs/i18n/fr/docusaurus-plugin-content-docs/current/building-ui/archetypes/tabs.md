@@ -1,5 +1,6 @@
 ---
 title: Tabs
+title_meta: Tabs archetype for a new webforJ app
 description: >-
   Initialisez un projet webforJ à partir de l’archétype Tabs pour organiser
   plusieurs vues ou sections dans une interface à onglets épurée.

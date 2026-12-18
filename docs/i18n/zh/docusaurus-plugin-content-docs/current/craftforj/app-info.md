@@ -1,5 +1,6 @@
 ---
 title: 应用信息
+title_meta: App info panel in the craftforJ tool
 sidebar_position: 10
 description: craftforJ App Info 展示应用的实际运行环境：webforJ 和 BBj Services 版本、Java 运行时、操作系统及项目根目录。
 _i18n_title_hash: a98b1ca473ce24658a6b0d7e3da0ce51

@@ -1,5 +1,6 @@
 ---
 title: Dialog
+title_meta: 'Java modal dialog: draggable, full screen, themed'
 sidebar_position: 30
 description: >-
   Avaa modaalisia ponnahdusikkunoita Dialog-komponentilla, jossa on otsake-,

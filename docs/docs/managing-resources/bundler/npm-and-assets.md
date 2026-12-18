@@ -1,5 +1,6 @@
 ---
 title: Packages and assets
+title_meta: "Use npm packages and CSS assets in a Java web app"
 sidebar_position: 30
 description: Declare npm packages, load a module straight from one, install build-only dependencies, rely on tree shaking, and import CSS and assets from a component's entry.
 ---

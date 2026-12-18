@@ -1,6 +1,6 @@
 ---
 title: "Call a DOM method (like scrollIntoView) from Java"
-description: "Use executeJs and the component keyword to invoke any DOM method on a component's underlying HTML element."
+description: "Call scrollIntoView, focus, play or any other DOM method from Java in webforJ with executeJs, or pass typed arguments from Java with callJsFunction."
 tags: [javascript]
 components: []
 difficulty: intermediate

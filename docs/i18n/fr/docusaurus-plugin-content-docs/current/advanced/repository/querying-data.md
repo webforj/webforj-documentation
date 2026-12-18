@@ -1,5 +1,6 @@
 ---
 title: Interrogation des données
+title_meta: 'Filter, sort and paginate a Java repository'
 sidebar_position: 3
 description: >-
   Créez des filtres typés, le tri et la pagination avec QueryableRepository et

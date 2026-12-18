@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: ComboBox
+title_meta: "Java combo box with custom values and placeholder"
 slug: combobox
 description: Combine a dropdown list with a text input in the ComboBox to let users select preset items or type custom values with placeholder support.
 ---

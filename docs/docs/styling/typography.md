@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Typography
+title_meta: "Typography tokens for Java web apps"
 description: Tune font family, size, weight, and line height across webforJ apps with the DWC typography CSS custom properties.
 ---
 

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Chaîne d'évaluateurs
+title_meta: Security evaluator chain in webforJ
 description: >-
   Évaluez l’accès aux routes à l’aide d’une chaîne d’évaluateurs ordonnée par
   priorité, selon le modèle de chaîne de responsabilité.

@@ -1,5 +1,6 @@
 ---
 title: Compilation et tests
+title_meta: 'Build, watch and test frontend code in webforJ'
 sidebar_position: 40
 description: >-
   Ce que fait le bundler pendant le build, la surveillance en développement, les

@@ -1,5 +1,6 @@
 ---
 title: Uitvoeren met BBjServices
+title_meta: Deprecated webforJ install plugin for BBjServices
 hide_table_of_contents: true
 description: >-
   De verouderde webforJ-installatieplugin voor het uitvoeren van apps op

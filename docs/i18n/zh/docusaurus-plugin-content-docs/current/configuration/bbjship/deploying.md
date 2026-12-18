@@ -1,5 +1,6 @@
 ---
 title: 部署
+title_meta: Package and deploy webforJ apps with BBjShip goals
 sidebar_position: 5
 description: >-
   使用 webforJ Maven 插件的 bbj-package、bbj-deploy 和 bbj-undeploy 目标，在 BBjServices

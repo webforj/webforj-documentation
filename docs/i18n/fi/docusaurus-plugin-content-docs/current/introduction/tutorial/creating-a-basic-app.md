@@ -1,5 +1,6 @@
 ---
 title: Perussovelluksen luominen
+title_meta: 'Tutorial: create a basic webforJ app'
 sidebar_position: 2
 description: >-
   Tutoriaali, vaihe 1: luo webforJ- ja Spring Boot -sovelluksen pääluokka, lisää

@@ -1,5 +1,6 @@
 ---
 title: Surveillance du frontend
+title_meta: 'Frontend watch: live rebuild of frontend sources'
 sidebar_position: 20
 description: >-
   Reconstruisez les sources sous src/main/frontend pendant l’exécution d’une

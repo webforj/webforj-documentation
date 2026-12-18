@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
 title: Locale Management
+title_meta: "Set, detect and switch the locale in a Java app"
 description: Configure the app locale, auto-detect from the browser, and react to runtime language switches through the LocaleObserver interface.
 ---
 

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Benutzerdefinierte Evaluatoren
+title_meta: Ownership checks for routes in a Java web app
 description: >-
   Erstellen Sie benutzerdefinierte RouteSecurityEvaluators für kontextabhängige
   Prüfungen wie Eigentumsprüfungen über rollenbasierte Berechtigungen hinaus.

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 38
 title: 应用徽章
+title_meta: Set an app icon badge from Java
 description: >-
   使用 App.setBadge 在操作系统应用图标上显示通知徽章，并使用 Page.setIconBadge 在浏览器标签页 favicon
   上显示徽章，了解各自的要求。

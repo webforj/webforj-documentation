@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: Editing and Refreshing
+title_meta: "Edit Java table rows and refresh the data"
 slug: refreshing
 description: Edit Table rows by mutating the bound Repository and call commit to refresh the UI through RepositoryCommitEvent.
 ---

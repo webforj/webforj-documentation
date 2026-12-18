@@ -1,5 +1,6 @@
 ---
 title: Build en tests
+title_meta: 'Build, watch and test frontend code in webforJ'
 sidebar_position: 40
 description: >-
   Wat de bundler doet tijdens builds, de ontwikkel-watchmodus, het uitvoeren van

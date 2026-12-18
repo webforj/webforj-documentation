@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Samengesteld element
+title_meta: 'Wrap a web component in Java: ElementComposite'
 description: >-
   Omhul een aangepast HTML-element of webcomponent van derden in Java met
   ElementComposite en maak de eigenschappen, attributen en events beschikbaar

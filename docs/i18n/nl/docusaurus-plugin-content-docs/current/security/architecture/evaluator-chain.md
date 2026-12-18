@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Evaluatorketen
+title_meta: Security evaluator chain in webforJ
 description: >-
   Beoordeel de toegang tot routes met een op prioriteit gesorteerde keten van
   evaluators volgens het chain-of-responsibilitypatroon.

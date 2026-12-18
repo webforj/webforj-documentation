@@ -1,6 +1,7 @@
 ---
 sidebar_position: 12
 title: Vertaling
+title_meta: 'Java i18n: translate a web app with bundles'
 description: >-
   Haal gelokaliseerde strings op uit resourcebundels of aangepaste bronnen met
   de methode t(), MessageFormat-placeholders en detectie van de browserlocale.

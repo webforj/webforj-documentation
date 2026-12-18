@@ -1,5 +1,6 @@
 ---
 title: MCP Server
+title_meta: "webforJ MCP server for AI coding assistants"
 sidebar_position: 5
 description: Connect AI assistants to the webforJ MCP server for live documentation lookup, project scaffolding, theme generation, and token validation.
 ---

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Snapshottesten
+title_meta: Snapshot testing for Java UIs with JUnit
 sidebar_label: Momentopnamen
 description: >-
   Vergelijk alles wat een view weergeeft met een opgeslagen tekstuele

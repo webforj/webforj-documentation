@@ -1,5 +1,6 @@
 ---
 title: Swing 外观和感觉
+title_meta: Swing look and feel that matches your web app
 sidebar_position: 5
 description: >-
   使用 DWC Look and Feel for Swing，为嵌入式 Swing 应用赋予 webforJ

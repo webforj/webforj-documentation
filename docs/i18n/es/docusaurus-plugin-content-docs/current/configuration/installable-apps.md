@@ -1,5 +1,6 @@
 ---
 title: Aplicaciones instalables
+title_meta: Installable Java web app with a Web App Manifest
 sidebar_position: 20
 description: >-
   Anota una aplicación de webforJ con AppProfile para generar un manifiesto web

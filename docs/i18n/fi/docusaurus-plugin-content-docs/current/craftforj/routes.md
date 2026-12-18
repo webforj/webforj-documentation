@@ -1,5 +1,6 @@
 ---
 title: Reitit
+title_meta: Browse app routes with craftforJ
 sidebar_position: 5
 description: >-
   Näe kaikki käynnissä olevan webforJ-sovelluksen rekisteröidyt reitit, siirry

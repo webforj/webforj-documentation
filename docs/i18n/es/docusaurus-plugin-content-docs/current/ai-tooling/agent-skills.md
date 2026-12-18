@@ -1,5 +1,6 @@
 ---
 title: Habilidades del agente
+title_meta: Agent Skills for webforJ AI coding
 sidebar_position: 10
 description: >-
   Instala Agent Skills para que asistentes de IA sigan los flujos de trabajo de

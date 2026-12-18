@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Bronnen beheren
+title_meta: 'Manage JavaScript, CSS and static assets in webforJ'
 description: >-
   Beheer JavaScript, CSS en andere assets in webforJ-apps met declaratieve
   annotaties, runtime-injectie-API's en aangepaste URL-protocollen.

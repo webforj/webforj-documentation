@@ -1,5 +1,6 @@
 ---
 title: MCP 服务器
+title_meta: webforJ MCP server for AI coding assistants
 sidebar_position: 5
 description: 将 AI 助手连接到 webforJ MCP 服务器，实时查询文档、搭建项目、生成主题并验证令牌。
 _i18n_title_hash: 38cf1e6288c629901954d1984d7f75f7

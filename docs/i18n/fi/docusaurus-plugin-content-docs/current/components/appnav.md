@@ -1,5 +1,6 @@
 ---
 title: AppNav
+title_meta: Java side navigation menu with nested items
 sidebar_position: 6
 description: >-
   Luo hierarkkisia sivunavigointivalikoita AppNav- ja AppNavItem-komponenteilla

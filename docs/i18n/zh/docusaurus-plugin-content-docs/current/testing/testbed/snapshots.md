@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: 快照测试
+title_meta: Snapshot testing for Java UIs with JUnit
 sidebar_label: 快照
 description: 将视图显示的所有内容与其存储的文本描述进行比较，读取该描述，并将你自己的组件状态添加进去。
 _i18n_title_hash: 9580d9202c32b5f9ce00a7486a475362

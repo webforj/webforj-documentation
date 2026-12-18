@@ -1,6 +1,7 @@
 ---
 sidebar_position: 30
 title: Muokkaaminen ja päivittäminen
+title_meta: Edit Java table rows and refresh the data
 slug: refreshing
 description: >-
   Muokkaa Table-rivejä muuttamalla sidottua Repository-instanssia ja kutsumalla

@@ -1,5 +1,6 @@
 ---
 title: Compétences de l'agent
+title_meta: Agent Skills for webforJ AI coding
 sidebar_position: 10
 description: >-
   Installez Agent Skills pour que les assistants de codage IA suivent les flux

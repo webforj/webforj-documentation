@@ -1,6 +1,7 @@
 ---
 sidebar_position: 39
 title: 推送通知
+title_meta: 'Java web push notifications: subscribe and send'
 description: 使用 Push 类、PushSender 和 PushMessage 订阅浏览器并从服务器发送通知，即使应用未打开也能收到通知。
 _i18n_title_hash: 31577c8a54813edae7252a078e710d11
 _i18n_description_hash: 4d2f7572d905e17e4aef9067c26ee0dd

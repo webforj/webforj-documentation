@@ -1,5 +1,6 @@
 ---
 title: Build und Tests
+title_meta: 'Build, watch and test frontend code in webforJ'
 sidebar_position: 40
 description: >-
   Ein Überblick darüber, was der Bundler beim Build, im

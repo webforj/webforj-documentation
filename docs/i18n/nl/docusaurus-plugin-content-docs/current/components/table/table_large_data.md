@@ -1,6 +1,7 @@
 ---
 sidebar_position: 25
 title: Grote datasets
+title_meta: Java table virtual scrolling for large data sets
 slug: data
 description: >-
   Verwerk grote datasets in Table efficiënt met virtueel scrollen, dynamisch

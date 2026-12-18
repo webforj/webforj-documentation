@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: 资源协议
+title_meta: 'ws://, context:// and icons:// asset URLs in webforJ'
 description: 通过 webforJ 的 ws、context 和 icons 协议引用应用资源，加载静态文件、类路径内容和动态图标。
 _i18n_title_hash: ad36a9c9968f20e18457ef67e30389e5
 _i18n_description_hash: 9f72c9bf3d65820741fcad1244cdb710

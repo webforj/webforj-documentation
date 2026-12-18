@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Web-Speicher
+title_meta: 'Cookies, localStorage and sessionStorage in Java'
 description: >-
   Speichern Sie clientseitige Daten mit CookieStorage, SessionStorage und
   LocalStorage, um Einstellungen und Status über Anfragen und Neuladungen hinweg

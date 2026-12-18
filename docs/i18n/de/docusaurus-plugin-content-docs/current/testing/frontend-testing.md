@@ -1,5 +1,6 @@
 ---
 title: Frontend-Tests
+title_meta: Frontend testing for webforJ apps
 sidebar_position: 5
 description: >-
   Testen Sie TypeScript-Quellen und Client-Logik einer webforJ-App mit Bun: Wo

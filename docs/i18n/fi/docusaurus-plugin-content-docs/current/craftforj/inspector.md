@@ -1,5 +1,6 @@
 ---
 title: Komponenttien tarkastelu
+title_meta: Inspect components with craftforJ
 sidebar_position: 3
 sidebar_class_name: new-content
 description: >-

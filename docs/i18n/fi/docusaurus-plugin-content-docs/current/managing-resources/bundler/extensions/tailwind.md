@@ -1,5 +1,6 @@
 ---
 title: Tailwind
+title_meta: Use Tailwind CSS in a Java web app
 sidebar_position: 60
 description: >-
   Ota webforj-tailwind-laajennus käyttöön, käytä näkymässä apuluokkia ja opi,

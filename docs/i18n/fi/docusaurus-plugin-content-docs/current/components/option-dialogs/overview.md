@@ -1,6 +1,7 @@
 ---
 sidebar_position: 35
 title: Valintaikkunat
+title_meta: JOptionPane-style dialogs for Java web apps
 hide_giscus_comments: true
 description: >-
   Rakenna webforJ:ssä modaalisia valintaikkunoita, jotka keskeyttävät palvelimen

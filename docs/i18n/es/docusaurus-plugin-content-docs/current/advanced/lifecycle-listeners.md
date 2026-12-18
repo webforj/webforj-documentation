@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Listeners de ciclo de vida
+title_meta: Run code at Java web app startup and shutdown
 description: >-
   Intervén en las fases de inicio y apagado de la aplicación webforJ con
   AppLifecycleListener para inicializar servicios, modificar la configuración o

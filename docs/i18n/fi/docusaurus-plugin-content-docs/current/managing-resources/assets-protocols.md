@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Resurssien protokollat
+title_meta: 'ws://, context:// and icons:// asset URLs in webforJ'
 description: >-
   Viittaa sovelluksen resursseihin webforJ:n ws-, context- ja
   icons-protokollilla ladataksesi staattisia tiedostoja, luokkapolun sisältöä ja

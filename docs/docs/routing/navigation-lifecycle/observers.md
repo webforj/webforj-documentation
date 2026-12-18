@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Lifecycle Observers
+title_meta: "Run Java code when a route is entered or left"
 description: Hook into route lifecycle stages by implementing WillEnter, DidEnter, WillLeave, DidLeave, and Activate observer interfaces.
 ---
 

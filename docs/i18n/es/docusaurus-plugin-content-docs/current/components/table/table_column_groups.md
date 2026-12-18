@@ -1,5 +1,6 @@
 ---
 title: Grupos de columnas
+title_meta: Java table column groups and multi-row headers
 sidebar_position: 7
 description: >-
   Agrupa las columnas de Table bajo encabezados compartidos, anidables y de

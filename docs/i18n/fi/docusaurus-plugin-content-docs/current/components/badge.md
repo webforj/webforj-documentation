@@ -1,5 +1,6 @@
 ---
 title: Badge
+title_meta: 'Java badge for counts, status labels and icons'
 sidebar_position: 8
 description: >-
   Näytä lukumääriä, tiloja tai lyhyitä tunnisteita Badge-komponentilla, mukaan

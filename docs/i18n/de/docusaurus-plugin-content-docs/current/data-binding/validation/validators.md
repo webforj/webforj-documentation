@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Validatoren
+title_meta: Custom validators for Java form fields
 description: >-
   Fügen Sie Validatoren mit useValidator zu Bindings hinzu, implementieren Sie
   wiederverwendbare Validator-Klassen und überschreiben Sie Meldungen für

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Amenazas comunes
+title_meta: 'Prevent XSS, CSRF and SQL injection in Java'
 description: >-
   Cómo afectan amenazas como XSS, CSRF e inyección SQL a una app webforJ, qué
   gestiona el framework y qué sigue siendo tu responsabilidad.

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Tests
+title_meta: 'Java web app testing: unit, browserless and E2E'
 description: >-
   Combinez les tests unitaires JUnit aux tests de bout en bout avec Selenium ou
   Playwright pour valider les composants, la logique et les parcours utilisateur

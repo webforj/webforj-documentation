@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: 事件
+title_meta: 'Java UI events: listeners, payloads, custom events'
 description: 监听组件事件、读取事件负载、配置元素事件，并使用 EventDispatcher 分发自定义事件。
 slug: events
 _i18n_title_hash: 87f9f735a1d36793ceaecd4e47124b63

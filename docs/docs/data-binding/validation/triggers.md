@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Triggers
+title_meta: "Validate Java form fields on change or on blur"
 description: Control when webforJ validates bindings by toggling auto-validate, using ValueChangeMode, and triggering revalidation manually.
 ---
 

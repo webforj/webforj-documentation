@@ -1,5 +1,6 @@
 ---
 title: HelloWorld
+title_meta: HelloWorld archetype for a new webforJ app
 description: 从 HelloWorld 原型生成一个最简问候应用，了解基础 webforJ UI、布局和事件处理器如何协同工作。
 sidebar_position: 4
 hide_table_of_contents: true

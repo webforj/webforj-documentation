@@ -1,5 +1,6 @@
 ---
 title: Splitter
+title_meta: "Java split pane with resizable, nested panels"
 sidebar_position: 115
 description: Divide a layout into resizable master and detail panels with the Splitter component, with min and max sizes and orientation control.
 ---

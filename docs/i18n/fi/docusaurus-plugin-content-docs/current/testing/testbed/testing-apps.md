@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Sovellusten testaaminen
+title_meta: Test whole apps with TestBed
 description: >-
   Käynnistä TestBed-testi reiteillä tai koko sovelluksella, navigoi, testaa
   suojattuja reittejä, vastaa valintaikkunoihin, hallitse ajastimia ja vastaa

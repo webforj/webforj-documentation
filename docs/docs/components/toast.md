@@ -1,5 +1,6 @@
 ---
 title: Toast
+title_meta: "Java toast notifications with actions and stacking"
 sidebar_position: 140
 description: Show transient notifications with the Toast component, configuring duration, theme, and placement via Toast.show or open.
 ---

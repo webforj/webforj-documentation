@@ -1,5 +1,6 @@
 ---
 title: Swing Look and Feel
+title_meta: "Swing look and feel that matches your web app"
 sidebar_position: 5
 description: Give an embedded Swing app the colors, fonts, buttons, and focus outlines of webforJ with the DWC Look and Feel for Swing, in light or dark.
 ---

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: Lajittelu
+title_meta: Java table sorting by one or multiple columns
 slug: sorting
 description: >-
   Ota käyttöön sarakekohtainen lajittelu Table-komponentissa, määritä usean

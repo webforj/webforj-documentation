@@ -1,6 +1,7 @@
 ---
 sidebar_position: 15
 title: ListBox
+title_meta: Java list box with single or multiple selection
 slug: listbox
 description: >-
   Zeigen Sie mit der ListBox-Komponente eine scrollbare, stets sichtbare Liste

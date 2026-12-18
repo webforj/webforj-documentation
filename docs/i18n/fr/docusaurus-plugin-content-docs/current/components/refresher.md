@@ -1,5 +1,6 @@
 ---
 title: Révision
+title_meta: Pull to refresh in a Java web app
 sidebar_position: 101
 description: >-
   Activez l’actualisation par glissement dans les zones défilables avec

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 导航生命周期
+title_meta: 'Java route lifecycle: validate, load data, clean up'
 hide_giscus_comments: true
 description: 借助 webforJ 导航生命周期事件，协调路由切换期间的验证、数据加载和清理工作。
 _i18n_title_hash: eb500610c9232241433128cf033c935e

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Écouteurs de cycle de vie
+title_meta: Run code at Java web app startup and shutdown
 description: >-
   Intervenez lors des phases de démarrage et d’arrêt d’une application webforJ
   avec AppLifecycleListener pour initialiser des services, modifier la

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Komponenttien Koostaminen
+title_meta: Build reusable Java UI components with Composite
 description: >-
   Yhdistä webforJ-komponentteja uudelleenkäytettäviksi kokonaisuuksiksi
   laajentamalla Composite-luokkaa, määrittämällä sidottu komponentti ja

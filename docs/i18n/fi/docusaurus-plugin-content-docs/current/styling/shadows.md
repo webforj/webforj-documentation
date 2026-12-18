@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
 title: Varjot
+title_meta: Shadow tokens for Java web app styling
 description: >-
   Luo elementeille kerroksellisuutta DWC:n box-shadow-asteikolla xs:stä 2xl:ään.
   Varjot mukautuvat automaattisesti vaaleaan ja tummaan tilaan.

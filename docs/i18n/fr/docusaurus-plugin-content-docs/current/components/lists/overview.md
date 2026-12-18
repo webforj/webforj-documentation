@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Listes
+title_meta: 'Java select lists: ChoiceBox, ComboBox, ListBox'
 hide_giscus_comments: true
 description: >-
   Gérez les fonctionnalités de liste communes à ChoiceBox, ComboBox et ListBox,

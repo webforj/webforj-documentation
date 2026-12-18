@@ -1,5 +1,6 @@
 ---
 title: Travailler avec le client MCP
+title_meta: Work with the MCP client from Java
 sidebar_position: 25
 description: >-
   Permettez à une application MCP webforJ affichée de communiquer avec son

@@ -1,5 +1,6 @@
 ---
 title: Avatar
+title_meta: Java avatar with profile images and initials
 sidebar_position: 7
 description: 使用 Avatar 组件展示用户头像、自动生成的姓名首字母、自定义首字母或识别图标。
 _i18n_title_hash: 32036005d1f6ed59803ba3e13c80993e

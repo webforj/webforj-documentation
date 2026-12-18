@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Auswahl
+title_meta: Java table row selection with checkboxes
 slug: selection
 description: >-
   Legen Sie für die Table Einzel-, Mehrfach- oder keine Auswahl fest und

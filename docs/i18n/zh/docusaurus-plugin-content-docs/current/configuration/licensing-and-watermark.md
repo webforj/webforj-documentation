@@ -1,5 +1,6 @@
 ---
 title: 许可与水印
+title_meta: webforJ licensing and watermark
 sidebar_position: 45
 description: 申请 webforJ 试用证书，并将 certificate.bls 放入 resources 目录以移除未授权运行时水印。
 _i18n_title_hash: b4d1a3762b461a3aec9573e2aecf656b

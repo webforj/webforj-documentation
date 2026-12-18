@@ -1,5 +1,6 @@
 ---
 title: Google Charts
+title_meta: 'Java charts: bar, line, pie and geo Google Charts'
 sidebar_position: 50
 description: >-
   Stellen Sie Balken-, Linien-, Kreis-, Geo- und weitere Google Charts in

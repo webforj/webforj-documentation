@@ -1,5 +1,6 @@
 ---
 title: Slider
+title_meta: 'Java slider with min, max, ticks and tooltips'
 sidebar_position: 101
 description: >-
   Permite a los usuarios seleccionar un valor numérico con el componente Slider,

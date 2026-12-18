@@ -1,5 +1,6 @@
 ---
 title: Column Groups
+title_meta: "Java table column groups and multi-row headers"
 sidebar_position: 7
 description: Group Table columns under shared, nestable multi-row headers using ColumnGroup.of and setColumnGroups for complex layouts.
 ---

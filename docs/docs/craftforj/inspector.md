@@ -1,5 +1,6 @@
 ---
 title: Inspecting Components
+title_meta: "Inspect components with craftforJ"
 sidebar_position: 3
 sidebar_class_name: new-content
 description: Browse the component tree webforJ built, select components from the page, and change their properties while the app runs.

@@ -1,5 +1,6 @@
 ---
 title: Achtergrondtaken
+title_meta: Spring @Async jobs with live UI progress in Java
 sidebar_position: 25
 description: >-
   Voer Spring @Async-services uit vanuit webforJ-weergaven en stuur voortgang en

@@ -1,5 +1,6 @@
 ---
 title: Theme
+title_meta: "Edit the app theme with craftforJ"
 sidebar_position: 6
 description: Adjust the DWC design tokens of a running webforJ app, preview the result immediately, and save it into your stylesheet.
 ---

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Gestión de recursos
+title_meta: 'Manage JavaScript, CSS and static assets in webforJ'
 description: >-
   Gestiona JavaScript, CSS y otros recursos en aplicaciones webforJ mediante
   anotaciones declarativas, API de inyección en tiempo de ejecución y protocolos

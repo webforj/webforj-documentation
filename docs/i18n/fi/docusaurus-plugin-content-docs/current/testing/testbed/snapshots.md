@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Snapshot-testaus
+title_meta: Snapshot testing for Java UIs with JUnit
 sidebar_label: Tilannevedokset
 description: >-
   Vertaa kaikkea näkymässä näkyvää tallennettuun tekstikuvaukseen, lue kuvaus ja

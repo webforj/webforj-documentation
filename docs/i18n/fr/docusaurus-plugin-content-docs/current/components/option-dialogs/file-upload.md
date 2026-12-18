@@ -1,5 +1,6 @@
 ---
 title: Téléversement de fichiers
+title_meta: Java upload dialog with type and size limits
 sidebar_position: 20
 description: >-
   Récupérez les fichiers envoyés par le client avec FileUploadDialog, qui

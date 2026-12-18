@@ -1,5 +1,6 @@
 ---
 title: Objekti- ja merkkijonotaulukot
+title_meta: Store objects app-wide or per session in Java
 sidebar_position: 45
 description: >-
   Tallenna jaettuja Java-olioita ja merkkijonoarvoja sovelluksenlaajuisesti tai

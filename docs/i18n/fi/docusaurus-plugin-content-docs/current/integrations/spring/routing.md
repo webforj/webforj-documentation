@@ -1,5 +1,6 @@
 ---
 title: Reititys Springillä
+title_meta: Inject Spring beans into Java web views
 sidebar_label: Reititys
 sidebar_position: 15
 description: >-

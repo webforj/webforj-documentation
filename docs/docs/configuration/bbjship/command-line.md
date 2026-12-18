@@ -1,5 +1,6 @@
 ---
 title: Command Line
+title_meta: "BBjShip command line reference"
 sidebar_position: 7
 description: The bbjship commands a BBj administrator runs on the BBj machine to manage the deployment endpoint, deployed apps, development runs and BBjServices.
 ---

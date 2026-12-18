@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Komponenten finden
+title_meta: Find components in TestBed UI tests
 description: >-
   Beschreibt Komponenten, mit denen ein TestBed-Test interagiert, so wie Nutzer
   sie auf der Seite anhand von Typ, Text, Beschriftung und Inhalt auswählen.

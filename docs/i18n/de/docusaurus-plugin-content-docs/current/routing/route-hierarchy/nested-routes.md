@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Verschachtelte Routen
+title_meta: 'Nested routes in Java: share layouts across views'
 description: >-
   Erstellen Sie Eltern-Kind-Routenhierarchien mit dem Outlet-Parameter @Route,
   um Layouts zu teilen und UI in verschiedenen Ansichten wiederzuverwenden.

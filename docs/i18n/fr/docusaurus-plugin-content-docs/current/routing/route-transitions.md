@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 12
 title: Transitions de route
+title_meta: Animate page transitions in a Java web app
 description: >-
   Animez les changements de route avec l’annotation @RouteTransition, grâce à
   des fondus, des glissements et des zooms rendus possibles par l’API View

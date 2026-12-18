@@ -1,5 +1,6 @@
 ---
 title: Tests de bout en bout (E2E)
+title_meta: End-to-end testing for Java web apps
 description: >-
   Testez de bout en bout des applications webforJ avec des outils
   d’automatisation comme Selenium et Playwright pour simuler des parcours

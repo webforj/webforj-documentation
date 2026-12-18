@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Formaten en witruimte
+title_meta: Sizing and spacing tokens in webforJ
 description: >-
   Pas in layouts een consistente schaal voor componentgrootte en -tussenruimte
   toe met de op rem gebaseerde CSS-variabelen voor grootte en ruimte van DWC.

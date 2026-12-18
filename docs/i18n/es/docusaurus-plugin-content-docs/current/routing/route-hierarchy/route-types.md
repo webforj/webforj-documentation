@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Tipos de ruta
+title_meta: View routes vs layout routes in a Java web app
 description: >-
   Distingue las rutas de vista de webforJ, que se asignan a segmentos de URL, de
   las rutas de layout, que envuelven una interfaz compartida sin modificar la

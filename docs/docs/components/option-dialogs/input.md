@@ -1,5 +1,6 @@
 ---
 title: Input Dialog
+title_meta: "Java input dialog for text, numbers and dates"
 sidebar_position: 25
 description: Prompt users for text, numbers, dates, colors, or other typed values with the modal InputDialog and message-type styling.
 ---

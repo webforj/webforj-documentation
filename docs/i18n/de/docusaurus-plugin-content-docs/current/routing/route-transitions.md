@@ -2,6 +2,7 @@
 sidebar_class_name: experimental-content
 sidebar_position: 12
 title: Routen-Übergänge
+title_meta: Animate page transitions in a Java web app
 description: >-
   Animieren Sie Routenwechsel mit der Annotation @RouteTransition durch
   Überblenden, Verschieben und Zoomen mit der View Transitions API.

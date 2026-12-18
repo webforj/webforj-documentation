@@ -1,5 +1,6 @@
 ---
 title: Vue d'ensemble
+title_meta: Java web app tutorial with Spring Boot
 description: >-
   Suivez six étapes pour créer une application de gestion des clients avec
   webforJ et Spring Boot, avec routage, liaison de données et mise en page.

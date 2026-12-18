@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Komponenttien etsiminen
+title_meta: Find components in TestBed UI tests
 description: >-
   Kuvaile komponentteja, joihin TestBed-testi kohdistuu, kuten käyttäjä
   tunnistaa ne sivulta: tyypin, tekstin, nimikkeen ja sisällön perusteella.

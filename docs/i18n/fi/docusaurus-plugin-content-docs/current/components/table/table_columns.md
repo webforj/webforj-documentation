@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: Sarakkeet
+title_meta: 'Java table columns: size, pin, move and hide'
 slug: columns
 description: >-
   Määritä Table-sarakkeiden otsikot, arvontarjoajat, näkyvyys, navigoitavuus,

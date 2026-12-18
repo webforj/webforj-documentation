@@ -1,5 +1,6 @@
 ---
 title: Assistant craftforJ
+title_meta: 'craftforJ Assistant: coding agent for a running app'
 sidebar_position: 2
 description: >-
   Un agent de programmation intégré à votre application webforJ, qui écrit

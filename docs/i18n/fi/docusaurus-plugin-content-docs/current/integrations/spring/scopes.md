@@ -1,5 +1,6 @@
 ---
 title: Alueet
+title_meta: 'Spring session, tab and route scopes for web UIs'
 sidebar_position: 16
 description: >-
   Hallitse beanien elinkaarta istuntojen, selaimen välilehtien ja

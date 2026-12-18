@@ -1,5 +1,6 @@
 ---
 title: MarkdownViewer
+title_meta: Java markdown viewer with streaming text output
 sidebar_position: 74
 description: 使用 MarkdownViewer 组件将 Markdown 渲染为 HTML，并支持追加内容、自动滚动和渐进式打字机效果。
 _i18n_title_hash: 0ec1906d4d7506b75ef06d6be10e0aca

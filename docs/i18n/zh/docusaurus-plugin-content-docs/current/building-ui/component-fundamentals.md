@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: 理解组件
+title_meta: Component fundamentals in webforJ
 description: 构建自定义组件前，先了解 webforJ 的组件层级、组合优于继承的理念、生命周期阶段和关注点接口。
 _i18n_title_hash: 020bcc6f44ce8f4812fafcbd25fd6900
 _i18n_description_hash: a5b2b9392959180145ec2b75e5f3eb0b

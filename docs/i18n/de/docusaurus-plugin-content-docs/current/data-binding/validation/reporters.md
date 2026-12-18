@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Reporter
+title_meta: Show custom validation messages in a Java form
 description: >-
   Validierungsergebnisse mit dem DefaultBindingReporter anzeigen oder Bindings
   mithilfe des useReporter-Callbacks benutzerdefinierte Reporter zuweisen.

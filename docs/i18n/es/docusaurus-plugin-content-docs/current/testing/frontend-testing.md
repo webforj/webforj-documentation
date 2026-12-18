@@ -1,5 +1,6 @@
 ---
 title: Pruebas de frontend
+title_meta: Frontend testing for webforJ apps
 sidebar_position: 5
 description: >-
   Prueba el código TypeScript y la lógica del cliente de una app webforJ con el

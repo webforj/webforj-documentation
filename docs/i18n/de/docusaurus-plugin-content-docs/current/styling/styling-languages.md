@@ -1,5 +1,6 @@
 ---
 title: Styling-Sprachen
+title_meta: 'CSS, Sass, Less or Tailwind in a Java web app'
 sidebar_position: 11
 description: >-
   Erstellen Sie Ihre Styles in CSS, kompilieren Sie sie aus Sass oder Less oder

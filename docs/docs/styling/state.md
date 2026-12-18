@@ -1,6 +1,7 @@
 ---
 sidebar_position: 9
 title: State
+title_meta: "State tokens for Java web app styling"
 description: Style interactive component states with DWC tokens for disabled opacity, focus ring color, and press-feedback scales.
 ---
 

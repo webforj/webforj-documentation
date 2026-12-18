@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: Typografia
+title_meta: Typography tokens for Java web apps
 description: >-
   Säädä webforJ-sovellusten fonttiperhettä, kokoa, paksuutta ja rivikorkeutta
   DWC:n typografian CSS-muuttujilla.

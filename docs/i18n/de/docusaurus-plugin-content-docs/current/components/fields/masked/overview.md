@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Maskierte Felder
+title_meta: 'Java input masks for dates, times and numbers'
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: >-

@@ -1,5 +1,6 @@
 ---
 title: Tietojen kysely
+title_meta: 'Filter, sort and paginate a Java repository'
 sidebar_position: 3
 description: >-
   Toteuta tyypitetyt suodattimet, lajittelu ja sivutus QueryableRepository- ja

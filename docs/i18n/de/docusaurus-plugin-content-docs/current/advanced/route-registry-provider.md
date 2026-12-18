@@ -1,5 +1,6 @@
 ---
 title: Route-Registry-Provider
+title_meta: 'Custom route registry provider for Spring, CDI, OSGi'
 sidebar_position: 60
 description: >-
   Überschreiben Sie die standardmäßige Routensuche mit einem benutzerdefinierten

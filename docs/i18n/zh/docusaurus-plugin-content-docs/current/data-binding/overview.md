@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: 数据绑定
+title_meta: 'Java data binding: connect forms to your model'
 hide_table_of_contents: true
 hide_giscus_comments: true
 description: 通过 BindingContext 将 webforJ UI 组件与 Java 后端模型连接起来，实现双向同步、验证和转换。

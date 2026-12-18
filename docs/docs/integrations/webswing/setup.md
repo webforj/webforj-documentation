@@ -1,5 +1,6 @@
 ---
 title: Setup and Configuration
+title_meta: "Webswing setup: run a Swing app in a web page"
 sidebar_position: 2
 description: Install the Webswing server, register a Swing app in the admin console, and configure CORS so webforJ can embed it with WebswingConnector.
 ---

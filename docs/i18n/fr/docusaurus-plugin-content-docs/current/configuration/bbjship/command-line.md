@@ -1,5 +1,6 @@
 ---
 title: Ligne de commande
+title_meta: BBjShip command line reference
 sidebar_position: 7
 description: >-
   Commandes bbjship exécutées sur la machine BBj pour gérer le point d’accès de

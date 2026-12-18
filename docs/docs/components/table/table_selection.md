@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: Selection
+title_meta: "Java table row selection with checkboxes"
 slug: selection
 description: Configure single, multi, or no-selection modes on the Table and respond to row selection events with appropriate listeners.
 ---

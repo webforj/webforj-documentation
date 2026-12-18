@@ -1,5 +1,6 @@
 ---
 title: Virheenjäljitys
+title_meta: 'Debug a Java web app in IntelliJ, VS Code, Eclipse'
 sidebar_position: 15
 description: >-
   Yhdistä etä-Java-debuggeri käynnissä olevaan webforJ-sovellukseen Visual

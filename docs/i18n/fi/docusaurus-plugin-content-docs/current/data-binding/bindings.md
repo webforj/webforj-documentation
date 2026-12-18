@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Sidonnat
+title_meta: Bind a Java bean to UI fields with BindingContext
 description: >-
   Yhdistä Java Bean -ominaisuudet webforJ-komponentteihin BindingContextin
   avulla ja synkronoi mallin ja näkymän väliset luku- ja kirjoitustoiminnot.

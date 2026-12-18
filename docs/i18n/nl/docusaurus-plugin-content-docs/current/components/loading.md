@@ -1,5 +1,6 @@
 ---
 title: Laden
+title_meta: Java loading overlay with spinner and backdrop
 sidebar_position: 65
 description: >-
   Bedek een bovenliggende container met de Loading-component om interactie

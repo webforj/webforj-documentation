@@ -1,5 +1,6 @@
 ---
 title: AppLayout
+title_meta: 'Java app layout with header, footer and drawer'
 sidebar_position: 5
 description: 使用 AppLayout 组件构建仪表板和管理后台布局，提供固定页眉、页脚、滑动抽屉和可滚动的内容区域。
 _i18n_title_hash: caed3df6bafd644c975ededf83077718

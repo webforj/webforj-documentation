@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Query-parameters
+title_meta: Read URL query parameters in a Java web app
 description: >-
   Lees, cast naar het juiste type en doorloop URL-querystringwaarden in
   webforJ-weergaven met de ParametersBag- en Location-API's.

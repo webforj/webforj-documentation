@@ -1,5 +1,6 @@
 ---
 title: InfiniteScroll
+title_meta: Java infinite scroll with a loading indicator
 sidebar_position: 60
 description: >-
   Laden Sie beim Scrollen weitere Inhalte mit der InfiniteScroll-Komponente, die

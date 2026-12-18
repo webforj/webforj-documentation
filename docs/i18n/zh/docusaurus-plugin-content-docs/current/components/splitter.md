@@ -1,5 +1,6 @@
 ---
 title: Splitter
+title_meta: 'Java split pane with resizable, nested panels'
 sidebar_position: 115
 description: 使用 Splitter 组件将布局划分为可调整大小的主面板和详情面板，并控制最小和最大尺寸及方向。
 _i18n_title_hash: 41cb9b797ebc6f6f6314e3ded935f4cf

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 10
 title: ComboBox
+title_meta: Java combo box with custom values and placeholder
 slug: combobox
 description: >-
   Associez une liste déroulante à un champ de texte dans ComboBox pour choisir

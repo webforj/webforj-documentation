@@ -1,5 +1,6 @@
 ---
 title: TextArea
+title_meta: Java text area with character limits and wrapping
 sidebar_position: 130
 description: >-
   Verwerk invoer over meerdere regels met de TextArea-component, inclusief

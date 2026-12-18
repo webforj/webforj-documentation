@@ -1,5 +1,6 @@
 ---
 title: BusyIndicator
+title_meta: "Java busy indicator that blocks the whole page"
 sidebar_position: 10
 description: Block the entire interface during long-running operations using the BusyIndicator overlay with a customizable spinner, message, and backdrop.
 ---

@@ -1,5 +1,6 @@
 ---
 title: Confirm
+title_meta: "Java confirm dialog with yes, no and cancel"
 sidebar_position: 5
 description: Show a blocking ConfirmDialog with up to three options, configurable button sets, message types, and timeout behavior.
 ---

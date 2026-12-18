@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
 title: Pruebas de aplicaciones
+title_meta: Test whole apps with TestBed
 description: >-
   Inicia una prueba de TestBed con las rutas o toda la aplicación, navega,
   prueba rutas protegidas, responde a diálogos, controla temporizadores e

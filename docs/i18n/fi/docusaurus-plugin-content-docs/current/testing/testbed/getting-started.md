@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Aloittaminen
+title_meta: Write a Java UI test with JUnit and no browser
 description: >-
   Lisää webforJ TestBed -riippuvuus ja kirjoita sekä suorita ensimmäinen
   selaimeton JUnit-testi, joka lisää näkymän ja käyttää sitä

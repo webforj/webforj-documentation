@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Routbare Apps
+title_meta: Enable routing in a Java app with @Routify
 description: >-
   Aktivieren Sie das Routing in webforJ mit der @Routify-Annotation, um Pakete
   zu scannen, Frames zu verwalten und den Browserverlauf zu steuern.

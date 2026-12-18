@@ -1,5 +1,6 @@
 ---
 title: Päästä päähän -testaus (E2E)
+title_meta: End-to-end testing for Java web apps
 description: >-
   Suorita webforJ-sovellusten päästä päähän -testejä Seleniumin ja Playwrightin
   kaltaisilla selaimen automaatiotyökaluilla simuloidaksesi todellisia

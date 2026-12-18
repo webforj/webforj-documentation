@@ -1,4 +1,5 @@
 ---
+title_meta: Local BBjServices installation for webforJ
 sidebar_position: 4
 description: >-
   Asenna BBj paikallisesti ja määritä Plugin Managerilla webforJ-lisäosa, jotta

@@ -1,5 +1,6 @@
 ---
 title: Olemassa olevat projektit
+title_meta: Add BBjShip to an existing project
 sidebar_position: 3
 description: >-
   Siirrä olemassa oleva webforJ-projekti webforJ-asennusliitännäisestä

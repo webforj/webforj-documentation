@@ -1,5 +1,6 @@
 ---
 title: Eigenschap Configuratie
+title_meta: 'webforj.conf properties: entry point, debug, locales'
 sidebar_position: 1
 description: >-
   Configureer toegangspunten, debugmodus, landinstellingen, limieten voor

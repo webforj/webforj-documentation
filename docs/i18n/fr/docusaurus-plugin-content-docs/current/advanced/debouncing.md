@@ -1,6 +1,7 @@
 ---
 sidebar_position: 21
 title: Anti-rebond
+title_meta: Java debounce for search as you type and autosave
 slug: debouncing
 description: >-
   Différez les actions jusqu’à ce que l’activité se stabilise avec la classe

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Types de route
+title_meta: View routes vs layout routes in a Java web app
 description: >-
   Distinguez les routes de vue webforJ, associées à des segments d’URL, des
   routes de mise en page, qui enveloppent une interface partagée sans modifier

@@ -1,5 +1,6 @@
 ---
 title: craftforJ 助手
+title_meta: 'craftforJ Assistant: coding agent for a running app'
 sidebar_position: 2
 description: 在运行中的 webforJ 应用内自由编写 Java、编译并应用代码的编程代理，应用前由你批准。
 _i18n_title_hash: e162e407d974aae33c2366767c2cbe96

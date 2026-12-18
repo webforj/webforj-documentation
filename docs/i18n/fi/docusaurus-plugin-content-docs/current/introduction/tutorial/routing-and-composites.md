@@ -1,5 +1,6 @@
 ---
 title: Reititys ja Composites
+title_meta: 'Tutorial: routing and composites'
 sidebar_position: 4
 description: >-
   Tutoriaalin vaihe 3: siirrä käyttöliittymä omalle sivulleen, lisää sivu

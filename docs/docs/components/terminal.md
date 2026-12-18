@@ -1,5 +1,6 @@
 ---
 title: Terminal
+title_meta: "Java web terminal emulator for the browser"
 sidebar_position: 126
 description: Embed an interactive terminal emulator with the Terminal component for shells, dashboards, debug consoles, and remote access tools.
 ---

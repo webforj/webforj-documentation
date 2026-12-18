@@ -1,5 +1,6 @@
 ---
 title: KI-Assistent
+title_meta: 'craftforJ AI assistant: steps, approvals and models'
 sidebar_position: 7
 description: >-
   Ein Coding-Agent, der in Ihrer laufenden webforJ-App arbeitet, Java frei und

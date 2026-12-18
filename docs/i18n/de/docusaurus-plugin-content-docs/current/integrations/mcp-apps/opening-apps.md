@@ -1,5 +1,6 @@
 ---
 title: Eine Ansicht mit Eingabe öffnen
+title_meta: Open an MCP App view with input
 sidebar_position: 15
 description: >-
   Akzeptieren Sie strukturierte Eingaben beim Öffnen in einer gerouteten

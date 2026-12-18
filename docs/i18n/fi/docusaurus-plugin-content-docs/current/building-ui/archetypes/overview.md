@@ -1,6 +1,7 @@
 ---
 sidebar_position: 0
 title: Arkkityypit
+title_meta: Project archetypes for webforJ apps
 description: >-
   Valitse aloituspohjaksi esimerkiksi SideMenu, Tabs, Blank tai HelloWorld, niin
   saat webforJ-projektille valmiin rakenteen ja riippuvuudet.

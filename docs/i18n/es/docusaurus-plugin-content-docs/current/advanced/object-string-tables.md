@@ -1,5 +1,6 @@
 ---
 title: Tablas de objetos y cadenas
+title_meta: Store objects app-wide or per session in Java
 sidebar_position: 45
 description: >-
   Almacena objetos Java compartidos y valores de cadena en toda la aplicación o

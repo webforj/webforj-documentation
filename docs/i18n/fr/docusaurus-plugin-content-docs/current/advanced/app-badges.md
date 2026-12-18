@@ -1,6 +1,7 @@
 ---
 sidebar_position: 38
 title: Badges de l'app
+title_meta: Set an app icon badge from Java
 description: >-
   Ajoutez des badges de notification à l’icône de l’application avec
   App.setBadge et au favicon de l’onglet avec Page.setIconBadge, et découvrez
