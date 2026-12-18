@@ -99,3 +99,28 @@ BBjServices
 BBjShip
 BBj Plugin Manager
 Stylesheet
+AWS
+ECS
+NAT
+JAR
+Google Cloud
+Cloud Run
+Cloud Build
+App Engine
+Elastic Beanstalk
+Application Load Balancer
+Amazon ECS
+Express Mode
+Fargate
+Azure Container Apps
+App Service
+Red Hat OpenShift
+OpenShift
+Tomcat
+Jetty
+Heroku
+Corretto
+Lightsail
+Cloudflare
+dynos
+Deploying to the Cloud
